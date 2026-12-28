@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.netlify/
+scripts/raw_artists.json
+scripts/artists_scraped.json
+scripts/artists_checked.json
+scripts/yt_archive_raw.json
+.DS_Store

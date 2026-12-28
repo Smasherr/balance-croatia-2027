@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0e12;
+    color: #f4ede2;
+    background-image:
+      radial-gradient(ellipse 80% 45% at 15% -10%, rgba(229, 115, 72, 0.14), transparent 65%),
+      radial-gradient(ellipse 65% 40% at 88% 0%, rgba(79, 184, 169, 0.12), transparent 65%);
+    background-attachment: fixed;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Animated equalizer bars for active artist */
+@keyframes eqBounce {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.eq-bar {
+  transform-origin: bottom;
+  animation: eqBounce 0.9s ease-in-out infinite;
+}
+.eq-bar-2 { animation-delay: 0.2s; animation-duration: 0.75s; }
+.eq-bar-3 { animation-delay: 0.4s; animation-duration: 1.05s; }
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #27303c;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a4657;
+}
