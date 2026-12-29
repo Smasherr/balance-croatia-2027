@@ -17,9 +17,15 @@ import {
   ChevronDown,
   ChevronUp,
   Headphones,
+  ListMusic,
+  Download,
 } from 'lucide-react';
-import { ArchiveSet, DiscoveryStatus } from '../types';
+import { ArchiveSet, DiscoveryStatus, TracklistsBundle } from '../types';
 import { TDict } from '../i18n';
+import rawTracklists from '../data/tracklists.json';
+import { TracklistPanel } from './TracklistPanel';
+
+const TRACKLISTS = rawTracklists as TracklistsBundle;
 
 interface ArchiveSectionProps {
   sets: ArchiveSet[];
@@ -42,6 +48,7 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
 }) => {
   const [yearFilter, setYearFilter] = useState<YearFilter>('all');
   const [only2027, setOnly2027] = useState(false);
+  const [onlyTracklist, setOnlyTracklist] = useState(false);
   const [search, setSearch] = useState('');
   const [selectedSetId, setSelectedSetId] = useState<string>(sets[0]?.id ?? '');
   const [autoplay, setAutoplay] = useState(false);
@@ -52,19 +59,27 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
   const count2026 = useMemo(() => sets.filter((s) => s.year === 2026).length, [sets]);
   const count2025 = useMemo(() => sets.filter((s) => s.year === 2025).length, [sets]);
   const countIn2027 = useMemo(() => sets.filter((s) => s.in2027).length, [sets]);
+  const countWithTracklist = useMemo(
+    () => sets.filter((s) => Boolean(TRACKLISTS.youtube[s.ytId])).length,
+    [sets]
+  );
 
   const filteredSets = useMemo(() => {
     const q = search.trim().toLowerCase();
     return sets.filter((s) => {
       if (yearFilter !== 'all' && s.year !== yearFilter) return false;
       if (only2027 && !s.in2027) return false;
+      if (onlyTracklist && !TRACKLISTS.youtube[s.ytId]) return false;
       if (q) {
-        const hay = `${s.artistName} ${s.title} ${s.year} ${s.channel || ''}`.toLowerCase();
+        const tlText = (TRACKLISTS.youtube[s.ytId]?.tracks || [])
+          .map((tr) => tr.track)
+          .join(' ');
+        const hay = `${s.artistName} ${s.title} ${s.year} ${s.channel || ''} ${tlText}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [sets, yearFilter, only2027, search]);
+  }, [sets, yearFilter, only2027, onlyTracklist, search]);
 
   const activeSet = useMemo(
     () => sets.find((s) => s.id === selectedSetId) ?? filteredSets[0] ?? null,
@@ -105,6 +120,36 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
     const pick = pool[Math.floor(Math.random() * pool.length)];
     selectSet(pick, true);
   }, [filteredSets, sets, activeSet, selectSet]);
+
+  const handleDownloadAllRawTracklists = useCallback(() => {
+    const lines: string[] = [
+      'BALANCE CROATIA 2025 & 2026 — RAW LIVE SET TRACKLISTS',
+      'https://smasherr.github.io/balance-croatia-2027/',
+      '========================================================================',
+      '',
+    ];
+    sets.forEach((s) => {
+      const tl = TRACKLISTS.youtube[s.ytId];
+      if (!tl || tl.tracks.length === 0) return;
+      lines.push(`${s.artistName} — Live from Balance Croatia ${s.year} (${s.duration})`);
+      lines.push(`YouTube: https://www.youtube.com/watch?v=${s.ytId}`);
+      tl.tracks.forEach((tr, idx) => {
+        lines.push(
+          tr.timeLabel
+            ? `  ${tr.timeLabel}  ${tr.track}`
+            : `  ${String(idx + 1).padStart(2, '0')}. ${tr.track}`
+        );
+      });
+      lines.push('');
+    });
+    const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'balance-croatia-live-sets-tracklists.txt';
+    a.click();
+    URL.revokeObjectURL(url);
+  }, [sets]);
 
   const parseDurationMins = (dur: string): number => {
     const parts = dur.split(':').map(Number);
@@ -247,6 +292,19 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
               YouTube <ExternalLink className="h-3 w-3" />
             </a>
           </div>
+
+          {/* Tracklist Panel (with clickable timestamps + raw copy) */}
+          <TracklistPanel
+            tracklist={TRACKLISTS.youtube[activeSet.ytId]}
+            searchQuery={`${activeSet.artistName} Balance Croatia ${activeSet.year}`}
+            t={t}
+            defaultOpen={Boolean(TRACKLISTS.youtube[activeSet.ytId])}
+            activeSec={startSec > 0 ? startSec : null}
+            onSeekSeconds={(sec) => {
+              setStartSec(sec);
+              setAutoplay(true);
+            }}
+          />
         </div>
 
         {/* Cross-link to 2027 Lineup & Status Rating */}
@@ -424,6 +482,19 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
 
             <button
               type="button"
+              onClick={() => setOnlyTracklist((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+                onlyTracklist
+                  ? 'bg-[#4fb8a9] text-[#0b0e12] shadow-sm'
+                  : 'border border-[#4fb8a9]/35 bg-[#4fb8a9]/10 text-[#6ad6c6] hover:bg-[#4fb8a9]/20'
+              }`}
+            >
+              <ListMusic className="h-3.5 w-3.5" />
+              {t.archOnlyTracklist(countWithTracklist)}
+            </button>
+
+            <button
+              type="button"
               onClick={() => setShowScPlaylist((v) => !v)}
               className={`ml-auto inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
                 showScPlaylist
@@ -468,11 +539,21 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
         </div>
 
         {/* Counter */}
-        <div className="mb-3 flex items-center justify-between text-xs text-[#8893a3]">
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[#8893a3]">
           <span>{t.archShowing(filteredSets.length, sets.length)}</span>
-          <span className="hidden sm:inline text-[11px] text-[#6d7888]">
-            {t.archStagesHint}
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="hidden sm:inline text-[11px] text-[#6d7888]">
+              {t.archStagesHint}
+            </span>
+            <button
+              type="button"
+              onClick={handleDownloadAllRawTracklists}
+              className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#6ad6c6] hover:text-[#98ebe0] hover:underline cursor-pointer"
+            >
+              <Download className="h-3 w-3" />
+              {t.archDownloadRawTl}
+            </button>
+          </div>
         </div>
 
         {/* Grid of Live Sets */}
@@ -485,6 +566,7 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
                 setSearch('');
                 setYearFilter('all');
                 setOnly2027(false);
+                setOnlyTracklist(false);
               }}
               className="mt-4 rounded-xl bg-[#e57348] px-4 py-2 text-xs font-bold text-[#0b0e12] cursor-pointer"
             >
@@ -527,7 +609,7 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
                     <div className="absolute inset-0 bg-gradient-to-t from-[#13181f] via-transparent to-[#0b0e12]/40" />
 
                     {/* Top-left Year Badge */}
-                    <div className="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                    <div className="absolute top-2.5 left-2.5 flex flex-wrap items-center gap-1.5">
                       <span
                         className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider backdrop-blur-md border ${
                           item.year === 2026
@@ -540,6 +622,15 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
                       {item.in2027 && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-[#0b0e12]/80 backdrop-blur-md border border-[#f5c87a]/45 px-2 py-0.5 text-[10px] font-semibold text-[#f5c87a]">
                           <Sparkles className="h-2.5 w-2.5" /> 2027
+                        </span>
+                      )}
+                      {TRACKLISTS.youtube[item.ytId] && (
+                        <span
+                          title={t.tlTracksCount(TRACKLISTS.youtube[item.ytId].tracks.length)}
+                          className="inline-flex items-center gap-1 rounded-full bg-[#0b0e12]/80 backdrop-blur-md border border-[#4fb8a9]/45 px-2 py-0.5 text-[10px] font-semibold text-[#6ad6c6]"
+                        >
+                          <ListMusic className="h-2.5 w-2.5" />
+                          {TRACKLISTS.youtube[item.ytId].tracks.length}
                         </span>
                       )}
                     </div>

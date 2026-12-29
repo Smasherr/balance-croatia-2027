@@ -57,6 +57,31 @@ export interface ArchiveSet {
   channel?: string;
 }
 
+export interface TracklistItem {
+  time?: number;
+  timeLabel?: string;
+  track: string;
+}
+
+export type TracklistSource =
+  | 'youtube_chapters'
+  | 'youtube_description'
+  | 'youtube_comment'
+  | 'soundcloud_description'
+  | 'balancemusic';
+
+export interface TracklistData {
+  source: TracklistSource;
+  contributor?: string;
+  sourceUrl?: string;
+  tracks: TracklistItem[];
+}
+
+export interface TracklistsBundle {
+  youtube: Record<string, TracklistData>;
+  soundcloud: Record<string, TracklistData>;
+}
+
 export const STATUS_META: Record<
   DiscoveryStatus,
   { label: string; short: string; color: string; bg: string; border: string }

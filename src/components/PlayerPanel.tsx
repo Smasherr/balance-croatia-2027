@@ -20,8 +20,12 @@ import {
   Disc3,
   Flame,
 } from 'lucide-react';
-import { Artist, DiscoveryStatus, PlayerSource } from '../types';
+import { Artist, DiscoveryStatus, PlayerSource, TracklistsBundle } from '../types';
 import { Lang, TDict, translateCountry } from '../i18n';
+import rawTracklists from '../data/tracklists.json';
+import { TracklistPanel } from './TracklistPanel';
+
+const TRACKLISTS = rawTracklists as TracklistsBundle;
 
 declare global {
   interface Window {
@@ -579,6 +583,59 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
             />
           </div>
         )}
+
+        {/* Tracklist Panel for SoundCloud / YouTube sets */}
+        {(source === 'soundcloud' || source === 'youtube') && (() => {
+          const scTl = TRACKLISTS.soundcloud[artist.id];
+          const ytTl = artist.ytId ? TRACKLISTS.youtube[artist.ytId] : undefined;
+          const activeTl = source === 'soundcloud' ? scTl : ytTl;
+          const otherHint =
+            !activeTl && source === 'soundcloud' && ytTl && artist.ytId
+              ? {
+                  label: 'YouTube',
+                  count: ytTl.tracks.length,
+                  onSwitch: () => onSourceChange('youtube'),
+                }
+              : !activeTl && source === 'youtube' && scTl && artist.scUrl
+              ? {
+                  label: 'SoundCloud',
+                  count: scTl.tracks.length,
+                  onSwitch: () => onSourceChange('soundcloud'),
+                }
+              : null;
+
+          return (
+            <div className="mt-2.5">
+              <TracklistPanel
+                tracklist={activeTl}
+                searchQuery={
+                  source === 'youtube'
+                    ? artist.ytTitle || `${artist.name} Balance Croatia`
+                    : artist.scTitle || artist.name
+                }
+                t={t}
+                defaultOpen={false}
+                activeSec={
+                  source === 'soundcloud'
+                    ? positionMs > 0
+                      ? Math.floor(positionMs / 1000)
+                      : null
+                    : activeYtStart > 0
+                    ? activeYtStart
+                    : null
+                }
+                onSeekSeconds={
+                  source === 'youtube'
+                    ? (sec) => setYtStartOverride(sec)
+                    : source === 'soundcloud' && scReady
+                    ? (sec) => handleSeekTo(sec * 1000)
+                    : undefined
+                }
+                otherSourceHint={otherHint}
+              />
+            </div>
+          );
+        })()}
       </div>
 
       {/* Verdict / Status Selector */}
