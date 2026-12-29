@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   ListMusic,
   Copy,
@@ -8,6 +8,7 @@ import {
   ExternalLink,
   Clock,
   Play,
+  Disc3,
 } from 'lucide-react';
 import { TracklistData } from '../types';
 import { TDict } from '../i18n';
@@ -18,8 +19,20 @@ interface TracklistPanelProps {
   t: TDict;
   defaultOpen?: boolean;
   activeSec?: number | null;
+  isPlaying?: boolean;
   onSeekSeconds?: (sec: number) => void;
   otherSourceHint?: { label: string; count: number; onSwitch: () => void } | null;
+}
+
+function formatClock(sec: number): string {
+  const s = Math.max(0, Math.floor(sec));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const rem = s % 60;
+  if (h > 0) {
+    return `${h}:${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+  }
+  return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
 }
 
 export const TracklistPanel: React.FC<TracklistPanelProps> = ({
@@ -28,11 +41,14 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
   t,
   defaultOpen = false,
   activeSec = null,
+  isPlaying = false,
   onSeekSeconds,
   otherSourceHint = null,
 }) => {
   const [open, setOpen] = useState(defaultOpen);
   const [copied, setCopied] = useState(false);
+  const listRef = useRef<HTMLOListElement | null>(null);
+  const activeItemRef = useRef<HTMLLIElement | null>(null);
 
   useEffect(() => {
     setOpen(defaultOpen);
@@ -43,6 +59,42 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
     () => Boolean(tracklist?.tracks.some((tr) => typeof tr.time === 'number')),
     [tracklist]
   );
+
+  // Determine the currently active track index based on activeSec
+  const currentTrackIndex = useMemo(() => {
+    if (!tracklist || activeSec === null || activeSec < 0 || !hasTimestamps) {
+      return -1;
+    }
+    let found = -1;
+    for (let i = 0; i < tracklist.tracks.length; i++) {
+      const tm = tracklist.tracks[i].time;
+      if (typeof tm === 'number' && tm <= activeSec) {
+        found = i;
+      }
+    }
+    return found;
+  }, [tracklist, activeSec, hasTimestamps]);
+
+  const currentTrack =
+    tracklist && currentTrackIndex >= 0 ? tracklist.tracks[currentTrackIndex] : null;
+
+  // Gently keep the active track visible inside the tracklist scroll container when track changes
+  useEffect(() => {
+    if (!open || currentTrackIndex < 0) return;
+    const container = listRef.current;
+    const item = activeItemRef.current;
+    if (!container || !item) return;
+
+    const cTop = container.scrollTop;
+    const cBottom = cTop + container.clientHeight;
+    const iTop = item.offsetTop - container.offsetTop;
+    const iBottom = iTop + item.offsetHeight;
+
+    if (iTop < cTop + 12 || iBottom > cBottom - 12) {
+      const targetTop = Math.max(0, iTop - container.clientHeight / 2 + item.offsetHeight / 2);
+      container.scrollTo({ top: targetTop, behavior: 'smooth' });
+    }
+  }, [currentTrackIndex, open]);
 
   const rawText = useMemo(() => {
     if (!tracklist) return '';
@@ -63,7 +115,6 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
-      // Fallback
       const ta = document.createElement('textarea');
       ta.value = rawText;
       document.body.appendChild(ta);
@@ -107,7 +158,6 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
     }
   }, [tracklist, t]);
 
-  // Empty state: compact strip with 1001Tracklists search + optional hint if other tab has tracklist
   if (!tracklist || tracklist.tracks.length === 0) {
     return (
       <div className="rounded-xl border border-[#222b38] bg-[#141a22] px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
@@ -165,7 +215,7 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
               title={t.tlJumpHint}
             >
               <Clock className="h-2.5 w-2.5" />
-              Cue
+              {activeSec !== null ? formatClock(activeSec) : 'Cue'}
             </span>
           )}
         </div>
@@ -191,46 +241,77 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
         </div>
       </div>
 
+      {/* Live Now Playing Strip (always visible when a synced track is active!) */}
+      {currentTrack && (
+        <div
+          onClick={() => {
+            if (!open) setOpen(true);
+          }}
+          className={`flex items-center gap-2 border-t border-[#e57348]/25 bg-gradient-to-r from-[#e57348]/18 via-[#e57348]/10 to-transparent px-3 py-1.5 ${
+            !open ? 'cursor-pointer hover:from-[#e57348]/25' : ''
+          }`}
+        >
+          <Disc3
+            className={`h-3.5 w-3.5 shrink-0 text-[#ff9c6e] ${
+              isPlaying ? 'animate-spin' : ''
+            }`}
+            style={{ animationDuration: '4s' }}
+          />
+          <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider text-[#ff9c6e]">
+            {t.tlNowPlaying}:
+          </span>
+          <span className="truncate text-[11px] font-semibold text-[#fff5ec]">
+            {currentTrack.track}
+          </span>
+          {activeSec !== null && (
+            <span className="ml-auto shrink-0 font-mono text-[10px] text-[#ffb894]">
+              {formatClock(activeSec)}
+            </span>
+          )}
+        </div>
+      )}
+
       {/* Expandable Track Rows */}
       {open && (
         <div className="border-t border-white/6">
-          {hasTimestamps && onSeekSeconds && (
+          {hasTimestamps && onSeekSeconds && !currentTrack && (
             <div className="px-3 py-1.5 bg-[#0f141c] border-b border-white/5 text-[10px] text-[#8390a3] flex items-center gap-1.5">
               <Play className="h-2.5 w-2.5 text-[#e57348]" />
               <span>{t.tlJumpHint}</span>
             </div>
           )}
 
-          <ol className="max-h-64 overflow-y-auto divide-y divide-white/[0.04] px-1.5 py-1">
+          <ol
+            ref={listRef}
+            className="relative max-h-64 overflow-y-auto divide-y divide-white/[0.04] px-1.5 py-1"
+          >
             {tracklist.tracks.map((tr, idx) => {
               const clickable = typeof tr.time === 'number' && Boolean(onSeekSeconds);
-              const isCurrent =
-                activeSec !== null &&
-                typeof tr.time === 'number' &&
-                activeSec >= tr.time &&
-                (idx === tracklist.tracks.length - 1 ||
-                  typeof tracklist.tracks[idx + 1]?.time !== 'number' ||
-                  activeSec < (tracklist.tracks[idx + 1].time as number));
+              const isCurrent = idx === currentTrackIndex;
 
               return (
-                <li key={`${idx}-${tr.time ?? 'n'}-${tr.track.slice(0, 16)}`}>
+                <li
+                  key={`${idx}-${tr.time ?? 'n'}-${tr.track.slice(0, 16)}`}
+                  ref={isCurrent ? activeItemRef : null}
+                >
                   {clickable ? (
                     <button
                       type="button"
                       onClick={() => onSeekSeconds?.(tr.time as number)}
                       className={`group w-full flex items-baseline gap-2 rounded-lg px-2 py-1.5 text-left transition-colors cursor-pointer ${
                         isCurrent
-                          ? 'bg-[#e57348]/18 text-[#fff3ea]'
+                          ? 'bg-[#e57348]/22 ring-1 ring-[#e57348]/45 text-[#fff6ee] font-semibold'
                           : 'hover:bg-white/[0.05] text-[#d5cdc0]'
                       }`}
                     >
                       <span
-                        className={`shrink-0 font-mono text-[10px] px-1.5 py-0.5 rounded transition-colors ${
+                        className={`shrink-0 inline-flex items-center gap-1 font-mono text-[10px] px-1.5 py-0.5 rounded transition-colors ${
                           isCurrent
-                            ? 'bg-[#e57348] text-[#0b0e12] font-bold'
+                            ? 'bg-[#e57348] text-[#0b0e12] font-bold shadow-sm shadow-[#e57348]/30'
                             : 'bg-[#1b232f] text-[#ff9c6e] group-hover:bg-[#e57348] group-hover:text-[#0b0e12]'
                         }`}
                       >
+                        {isCurrent && <Play className="h-2 w-2 fill-current" />}
                         {tr.timeLabel}
                       </span>
                       <span className="text-[11px] leading-snug break-words min-w-0">

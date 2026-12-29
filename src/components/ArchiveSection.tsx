@@ -24,6 +24,7 @@ import { ArchiveSet, DiscoveryStatus, TracklistsBundle } from '../types';
 import { TDict } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
+import { useYoutubeBridge } from '../utils/useYoutubeBridge';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -52,7 +53,6 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
   const [search, setSearch] = useState('');
   const [selectedSetId, setSelectedSetId] = useState<string>(sets[0]?.id ?? '');
   const [autoplay, setAutoplay] = useState(false);
-  const [startSec, setStartSec] = useState(0);
   const [showScPlaylist, setShowScPlaylist] = useState(false);
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
 
@@ -86,10 +86,11 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
     [sets, selectedSetId, filteredSets]
   );
 
+  const ytBridge = useYoutubeBridge(activeSet?.ytId, 0, autoplay);
+
   const selectSet = useCallback(
     (item: ArchiveSet, openMobile = false) => {
       setSelectedSetId(item.id);
-      setStartSec(0);
       setAutoplay(true);
       if (openMobile && !isDesktop) {
         setMobileSheetOpen(true);
@@ -248,12 +249,12 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
         <div className="p-4 pt-3 space-y-2.5">
           <div className="aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black">
             <iframe
-              key={`arch-${activeSet.ytId}-${startSec}`}
+              key={`arch-${activeSet.ytId}`}
+              ref={ytBridge.iframeRef}
+              onLoad={ytBridge.onIframeLoad}
               title={activeSet.title}
               className="h-full w-full"
-              src={`https://www.youtube.com/embed/${activeSet.ytId}?start=${startSec}&autoplay=${
-                autoplay ? 1 : 0
-              }&rel=0&playsinline=1`}
+              src={ytBridge.embedSrc}
               referrerPolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
@@ -265,23 +266,32 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
             <span className="text-[10px] font-semibold uppercase tracking-wider text-[#7c8797] mr-1">
               {t.archJumpTo}
             </span>
-            {jumpMins.map((m) => (
-              <button
-                key={m}
-                type="button"
-                onClick={() => {
-                  setStartSec(m * 60);
-                  setAutoplay(true);
-                }}
-                className={`rounded-md px-2 py-1 text-[11px] font-mono transition-colors cursor-pointer ${
-                  startSec === m * 60
-                    ? 'bg-[#e57348] text-[#0b0e12] font-bold'
-                    : 'bg-[#1c232e] text-[#a5b0bf] hover:bg-[#2a3444] hover:text-white'
-                }`}
-              >
-                {m === 0 ? '0:00' : `${m}${t.minShort}`}
-              </button>
-            ))}
+            {jumpMins.map((m, idx) => {
+              const nextM = jumpMins[idx + 1] ?? Infinity;
+              const cur = ytBridge.currentSec;
+              const isSegActive =
+                cur !== null &&
+                (ytBridge.isPlaying || cur > 0) &&
+                cur >= m * 60 &&
+                cur < nextM * 60;
+              return (
+                <button
+                  key={m}
+                  type="button"
+                  onClick={() => {
+                    setAutoplay(true);
+                    ytBridge.seekTo(m * 60);
+                  }}
+                  className={`rounded-md px-2 py-1 text-[11px] font-mono transition-colors cursor-pointer ${
+                    isSegActive
+                      ? 'bg-[#e57348] text-[#0b0e12] font-bold'
+                      : 'bg-[#1c232e] text-[#a5b0bf] hover:bg-[#2a3444] hover:text-white'
+                  }`}
+                >
+                  {m === 0 ? '0:00' : `${m}${t.minShort}`}
+                </button>
+              );
+            })}
 
             <a
               href={`https://www.youtube.com/watch?v=${activeSet.ytId}`}
@@ -293,16 +303,21 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
             </a>
           </div>
 
-          {/* Tracklist Panel (with clickable timestamps + raw copy) */}
+          {/* Tracklist Panel (with live playback sync + clickable timestamps + raw copy) */}
           <TracklistPanel
             tracklist={TRACKLISTS.youtube[activeSet.ytId]}
             searchQuery={`${activeSet.artistName} Balance Croatia ${activeSet.year}`}
             t={t}
             defaultOpen={Boolean(TRACKLISTS.youtube[activeSet.ytId])}
-            activeSec={startSec > 0 ? startSec : null}
+            activeSec={
+              ytBridge.isPlaying || (ytBridge.currentSec !== null && ytBridge.currentSec > 0)
+                ? ytBridge.currentSec ?? 0
+                : null
+            }
+            isPlaying={ytBridge.isPlaying}
             onSeekSeconds={(sec) => {
-              setStartSec(sec);
               setAutoplay(true);
+              ytBridge.seekTo(sec);
             }}
           />
         </div>

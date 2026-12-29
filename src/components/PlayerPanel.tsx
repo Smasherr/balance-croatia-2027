@@ -24,6 +24,7 @@ import { Artist, DiscoveryStatus, PlayerSource, TracklistsBundle } from '../type
 import { Lang, TDict, translateCountry } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
+import { useYoutubeBridge } from '../utils/useYoutubeBridge';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -121,8 +122,19 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
   const [isPlaying, setIsPlaying] = useState(false);
   const [positionMs, setPositionMs] = useState(0);
   const [durationMs, setDurationMs] = useState(0);
-  const [ytStartOverride, setYtStartOverride] = useState<number | null>(null);
   const [bioExpanded, setBioExpanded] = useState(false);
+
+  const ytBridge = useYoutubeBridge(
+    source === 'youtube' ? artist?.ytId : null,
+    artist?.ytStart || 0,
+    autoplay
+  );
+
+  useEffect(() => {
+    if (source === 'youtube') {
+      onPlayingStateChange(ytBridge.isPlaying);
+    }
+  }, [source, ytBridge.isPlaying, onPlayingStateChange]);
 
   // Reset per-artist states
   useEffect(() => {
@@ -130,7 +142,6 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
     setIsPlaying(false);
     setPositionMs(0);
     setDurationMs(0);
-    setYtStartOverride(null);
     setBioExpanded(false);
     widgetRef.current = null;
     onPlayingStateChange(false);
@@ -249,12 +260,7 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
       )}&color=%23e57348&auto_play=${autoplay ? 'true' : 'false'}&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false`
     : null;
 
-  const activeYtStart = ytStartOverride !== null ? ytStartOverride : artist.ytStart || 0;
-  const ytIframeSrc = artist.ytId
-    ? `https://www.youtube.com/embed/${artist.ytId}?start=${activeYtStart}&autoplay=${
-        autoplay || ytStartOverride !== null ? 1 : 0
-      }&rel=0&playsinline=1`
-    : null;
+  const ytIframeSrc = artist.ytId ? ytBridge.embedSrc : null;
 
   const progressPct = durationMs > 0 ? Math.min(100, (positionMs / durationMs) * 100) : 0;
 
@@ -540,7 +546,9 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
             )}
             <div className="aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black">
               <iframe
-                key={`yt-${artist.id}-${activeYtStart}`}
+                key={`yt-${artist.id}`}
+                ref={ytBridge.iframeRef}
+                onLoad={ytBridge.onIframeLoad}
                 title={`${artist.name} YouTube Set`}
                 className="h-full w-full"
                 src={ytIframeSrc}
@@ -551,20 +559,29 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
             </div>
             <div className="flex items-center gap-1.5 flex-wrap">
               <span className="text-[10px] text-[#7c8797]">{t.ytJumpFrom}</span>
-              {[0, 15, 30, 45].map((m) => (
-                <button
-                  key={m}
-                  type="button"
-                  onClick={() => setYtStartOverride(m * 60)}
-                  className={`rounded-md px-2 py-1 text-[11px] font-mono transition-colors cursor-pointer ${
-                    activeYtStart === m * 60
-                      ? 'bg-[#e57348] text-[#0b0e12] font-bold'
-                      : 'bg-[#1c232e] text-[#a5b0bf] hover:bg-[#2a3444]'
-                  }`}
-                >
-                  {m}:00
-                </button>
-              ))}
+              {[0, 15, 30, 45].map((m, idx, arr) => {
+                const nextM = arr[idx + 1] ?? Infinity;
+                const cur = ytBridge.currentSec;
+                const isSegActive =
+                  cur !== null &&
+                  (ytBridge.isPlaying || cur > 0) &&
+                  cur >= m * 60 &&
+                  cur < nextM * 60;
+                return (
+                  <button
+                    key={m}
+                    type="button"
+                    onClick={() => ytBridge.seekTo(m * 60)}
+                    className={`rounded-md px-2 py-1 text-[11px] font-mono transition-colors cursor-pointer ${
+                      isSegActive
+                        ? 'bg-[#e57348] text-[#0b0e12] font-bold'
+                        : 'bg-[#1c232e] text-[#a5b0bf] hover:bg-[#2a3444]'
+                    }`}
+                  >
+                    {m}:00
+                  </button>
+                );
+              })}
             </div>
           </div>
         )}
@@ -604,6 +621,15 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
                 }
               : null;
 
+          const liveActiveSec =
+            source === 'soundcloud'
+              ? isPlaying || positionMs > 0
+                ? Math.floor(positionMs / 1000)
+                : null
+              : ytBridge.isPlaying || (ytBridge.currentSec !== null && ytBridge.currentSec > 0)
+              ? ytBridge.currentSec ?? 0
+              : null;
+
           return (
             <div className="mt-2.5">
               <TracklistPanel
@@ -615,18 +641,11 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
                 }
                 t={t}
                 defaultOpen={false}
-                activeSec={
-                  source === 'soundcloud'
-                    ? positionMs > 0
-                      ? Math.floor(positionMs / 1000)
-                      : null
-                    : activeYtStart > 0
-                    ? activeYtStart
-                    : null
-                }
+                activeSec={liveActiveSec}
+                isPlaying={source === 'soundcloud' ? isPlaying : ytBridge.isPlaying}
                 onSeekSeconds={
                   source === 'youtube'
-                    ? (sec) => setYtStartOverride(sec)
+                    ? (sec) => ytBridge.seekTo(sec)
                     : source === 'soundcloud' && scReady
                     ? (sec) => handleSeekTo(sec * 1000)
                     : undefined
