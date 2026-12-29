@@ -68,7 +68,8 @@ export type TracklistSource =
   | 'youtube_description'
   | 'youtube_comment'
   | 'soundcloud_description'
-  | 'balancemusic';
+  | 'balancemusic'
+  | 'set79';
 
 export interface TracklistData {
   source: TracklistSource;

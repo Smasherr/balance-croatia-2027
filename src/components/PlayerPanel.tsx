@@ -24,6 +24,7 @@ import { Artist, DiscoveryStatus, PlayerSource, TracklistsBundle } from '../type
 import { Lang, TDict, translateCountry } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
+import { buildYoutubeEmbedUrl, useYoutubeNoCookie } from '../utils/ytEmbed';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -123,6 +124,7 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
   const [durationMs, setDurationMs] = useState(0);
   const [ytStartOverride, setYtStartOverride] = useState<number | null>(null);
   const [bioExpanded, setBioExpanded] = useState(false);
+  const [ytNoCookie, toggleYtNoCookie] = useYoutubeNoCookie();
 
   // Reset per-artist states
   useEffect(() => {
@@ -251,9 +253,12 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
 
   const activeYtStart = ytStartOverride !== null ? ytStartOverride : artist.ytStart || 0;
   const ytIframeSrc = artist.ytId
-    ? `https://www.youtube-nocookie.com/embed/${artist.ytId}?start=${activeYtStart}&autoplay=${
-        autoplay || ytStartOverride !== null ? 1 : 0
-      }&rel=0&playsinline=1`
+    ? buildYoutubeEmbedUrl(
+        artist.ytId,
+        activeYtStart,
+        autoplay || ytStartOverride !== null,
+        ytNoCookie
+      )
     : null;
 
   const progressPct = durationMs > 0 ? Math.min(100, (positionMs / durationMs) * 100) : 0;
@@ -540,7 +545,7 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
             )}
             <div className="aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black">
               <iframe
-                key={`yt-${artist.id}-${activeYtStart}`}
+                key={`yt-${artist.id}-${activeYtStart}-${ytNoCookie ? 'nc' : 'std'}`}
                 title={`${artist.name} YouTube Set`}
                 className="h-full w-full"
                 src={ytIframeSrc}
@@ -565,6 +570,18 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
                   {m}:00
                 </button>
               ))}
+              <button
+                type="button"
+                onClick={toggleYtNoCookie}
+                title={t.ytNoCookieHint}
+                className={`ml-auto rounded-md border px-2 py-1 text-[10px] font-semibold transition-colors cursor-pointer ${
+                  ytNoCookie
+                    ? 'border-[#4fb8a9]/50 bg-[#4fb8a9]/15 text-[#6ad6c6]'
+                    : 'border-[#252f3d] bg-[#161c25] text-[#7f8a9b] hover:text-[#cbd3de]'
+                }`}
+              >
+                {t.ytNoCookieLabel}
+              </button>
             </div>
           </div>
         )}

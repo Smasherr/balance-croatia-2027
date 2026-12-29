@@ -182,6 +182,9 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `Комментарий YouTube (@${user})` : 'Комментарий YouTube'),
     tlSrcScDesc: 'Описание SoundCloud',
     tlSrcBalance: 'Balance Music',
+    tlSrcSet79: 'set79',
+    ytNoCookieLabel: 'No-cookie (если чёрный экран)',
+    ytNoCookieHint: 'Выключено по умолчанию, чтобы работал YouTube Premium без рекламы. Включи, если видео сворачивается в чёрный экран.',
     // Export / Share modal
     modalTitle: 'Поделиться и шортлист',
     modalSubtitle: 'Сравни свой Must-See с друзьями или перенеси на телефон',
@@ -333,6 +336,9 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `YouTube community (@${user})` : 'YouTube community'),
     tlSrcScDesc: 'SoundCloud Description',
     tlSrcBalance: 'Balance Music',
+    tlSrcSet79: 'set79',
+    ytNoCookieLabel: 'No-cookie (fix black screen)',
+    ytNoCookieHint: 'Off by default so YouTube Premium plays ad-free. Toggle on if YouTube embeds turn black in your browser.',
     // Export / Share modal
     modalTitle: 'Share & Shortlist',
     modalSubtitle: 'Compare your Must-See list with friends or move it to your phone',
@@ -484,6 +490,9 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `YouTube-Community (@${user})` : 'YouTube-Community'),
     tlSrcScDesc: 'SoundCloud-Beschreibung',
     tlSrcBalance: 'Balance Music',
+    tlSrcSet79: 'set79',
+    ytNoCookieLabel: 'No-Cookie (bei Schwarzbild)',
+    ytNoCookieHint: 'Standardmäßig aus, damit YouTube Premium werbefrei läuft. Aktivieren, falls Videos schwarz werden.',
     // Export / Share modal
     modalTitle: 'Teilen & Shortlist',
     modalSubtitle: 'Vergleiche deine Must-See-Liste mit Freunden oder übertrage sie aufs Handy',

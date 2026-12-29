@@ -1,79 +1,140 @@
 {
   "youtube": {
     "0YoNJ8EXbYw": {
-      "source": "youtube_comment",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/eelke-kleijn-live-from-balance-croatia-2025",
       "tracks": [
         {
-          "track": "RÜFÜS DU SOL - Break My Love (Samm (BE) Remix) [ROSE AVENUE]"
+          "time": 48,
+          "timeLabel": "00:48",
+          "track": "VORTEX - Circuit (Set Live)"
         },
         {
-          "track": "Tim Engelhardt - Don't Stop [WHEN STARS ALIGN]"
+          "time": 420,
+          "timeLabel": "07:00",
+          "track": "Tim Engelhardt - Don't Stop"
         },
         {
-          "track": "Pig&Dan & Ariel Eliaz - Can't Stop The Flow Of Love [BEDROCK]"
+          "time": 672,
+          "timeLabel": "11:12",
+          "track": "Tomash Kofa - FZV"
         },
         {
-          "track": "Ezequiel Arias & Durante - Dream Controller [ANJUNADEEP]"
+          "time": 900,
+          "timeLabel": "15:00",
+          "track": "Ezequiel Arias & Durante - Dream Controller"
         },
         {
-          "track": "Eelke Kleijn - Rauwdouwer [SUDBEAT]"
+          "time": 1308,
+          "timeLabel": "21:48",
+          "track": "Eelke Kleijn - Rauwdouwer"
         },
         {
-          "track": "Franky Wah ft. Kuuda - Off The Wall [CROSSTOWN REBELS]"
+          "time": 1512,
+          "timeLabel": "25:12",
+          "track": "Franky Wah - Off The Wall (feat. Kuuda) [Mixed]"
         },
         {
-          "track": "Hauswerk & Doorly - Illusionist [HOT CREATIONS]"
+          "time": 1884,
+          "timeLabel": "31:24",
+          "track": "Doorly & Hauswerks - The Illusionist"
         },
         {
-          "track": "Deomid - I'm Feeling I'm Moving [KINETIKA]"
+          "time": 2040,
+          "timeLabel": "34:00",
+          "track": "Tinlicker & Robert Miles - Children (Edit Mix)"
         },
         {
-          "track": "Fahlberg - My Confusion [WATERGATE]"
+          "time": 2160,
+          "timeLabel": "36:00",
+          "track": "David Guetta & Cedric Gervais - A Better World (Cedric Gervais & Alexander Orue Remix)"
         },
         {
-          "track": "Eelke Kleijn ft. Leo Wood - Beg You (DC Club Mix) [DAYS LIKE NIGHTS (ARMADA)]"
+          "time": 2352,
+          "timeLabel": "39:12",
+          "track": "Lloyd Barwood - Into the Portal (Extended Mix)"
         },
         {
-          "track": "Kaz James - Rocker In The Disco [KRUSHES]"
+          "time": 2700,
+          "timeLabel": "45:00",
+          "track": "Tinlicker & Robert Miles - Unknown track of Children ( )"
         },
         {
-          "track": "Kaz James - Rocker In The Disco [KRUSHES]"
+          "time": 2916,
+          "timeLabel": "48:36",
+          "track": "Fahlberg - My Confusion"
         },
         {
-          "track": "Acrobat & Vakabular - High Heat [HOLLYSTONE]"
+          "time": 3120,
+          "timeLabel": "52:00",
+          "track": "Eelke Kleijn - Beg You (feat. Leo Wood) [DC Club Mix]"
         },
         {
-          "track": "Albuquerque - Permission [SPROUT]"
+          "time": 3492,
+          "timeLabel": "58:12",
+          "track": "Kaz James - Rocker In The Disco (Extended)"
         },
         {
-          "track": "APØLLO - Innerbloom [GREAT STUFF]"
+          "time": 3840,
+          "timeLabel": "1:04:00",
+          "track": "Acrobat & Vakabular - High Heat"
         },
         {
-          "track": "Eelke Kleijn - Levensgenieter [OUTSIDE THE BOX]"
+          "time": 4162,
+          "timeLabel": "1:09:22",
+          "track": "Albuquerque - Permission"
         },
         {
-          "track": "Sonickraft - Tearing Us Apart"
+          "time": 4644,
+          "timeLabel": "1:17:24",
+          "track": "Joe Mesmar - Born Free"
         },
         {
-          "track": "Yöurr - Grit And Grind (Thodoris Triantafillou Remix) [SECRET FUSION]"
+          "time": 4728,
+          "timeLabel": "1:18:48",
+          "track": "Eelke Kleijn - Levensgenieter"
         },
         {
-          "track": "Alexander Delanois - Bits And Pieces (Instrumental) [DIYNAMIC]"
+          "time": 5064,
+          "timeLabel": "1:24:24",
+          "track": "Javi Colors & Oscar Mula - Unknown track of Keep Movin On -"
         },
         {
-          "track": "Sonickraft - ID"
+          "time": 5256,
+          "timeLabel": "1:27:36",
+          "track": "Yöurr - Grit and Grind (Thodoris Triantafillou Remix)"
         },
         {
-          "track": "Eelke Kleijn ft. ZOE ASKA - Stranger's Town (Lost Strings Version) [DAYS LIKE NIGHTS (ARMADA)]"
+          "time": 5664,
+          "timeLabel": "1:34:24",
+          "track": "Alexander Delanois - Bits and Pieces"
         },
         {
-          "track": "Enamour - Hippy Flip [Pjanoo]"
+          "time": 6132,
+          "timeLabel": "1:42:12",
+          "track": "Eelke Kleijn - Stranger's Town (feat. ZOE ASKA) [Lost Strings Version]"
         },
         {
-          "track": "Dosem - Sunsetter [ANJUNADEEP]"
+          "time": 6456,
+          "timeLabel": "1:47:36",
+          "track": "Enamour - Hippy Flip (Extended)"
+        },
+        {
+          "time": 6792,
+          "timeLabel": "1:53:12",
+          "track": "Dosem - Sunsetter"
+        },
+        {
+          "time": 6912,
+          "timeLabel": "1:55:12",
+          "track": "Axwell - Feel the Vibe (Mixed)"
+        },
+        {
+          "time": 7020,
+          "timeLabel": "1:57:00",
+          "track": "Toca me (Inpetto 2008 remix) HIGH DEFINITION - Fragma"
         }
-      ],
-      "contributor": "timbarrett1571"
+      ]
     },
     "2SZV8dkR-zM": {
       "source": "youtube_comment",
@@ -1732,31 +1793,105 @@
       "contributor": "agustincoseres"
     },
     "WvA4bS39Hg0": {
-      "source": "youtube_comment",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/john-00-fleming-live-from-balance-croatia",
       "tracks": [
         {
-          "track": "Uranus - RPO"
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Maksim Dark - Awsomer"
         },
         {
-          "track": "Knox - Juan Barrera & Shayan Pasha"
+          "time": 336,
+          "timeLabel": "05:36",
+          "track": "Second Sine - Stage 1"
         },
         {
-          "track": "Visual Language - Westerby"
+          "time": 636,
+          "timeLabel": "10:36",
+          "track": "D.J. MacIntyre, Axel Zambrano, Juan Arce & Rick Pier O'Neil - Uranus (Rick Pier O'Neil Remix)"
         },
         {
-          "track": "Humanity - Jerome Isma (AE Remix)"
+          "time": 1212,
+          "timeLabel": "20:12",
+          "track": "Juan Barrera & Shayan Pasha - Knox"
         },
         {
-          "track": "Bird in a Grave - Damen Jee and Darly"
+          "time": 1500,
+          "timeLabel": "25:00",
+          "track": "Westerby - Visual Language"
         },
         {
-          "track": "Deeper it Goes - RPO Pt 1"
+          "time": 1824,
+          "timeLabel": "30:24",
+          "track": "Byhon & Juani Bria - Vibration"
         },
         {
-          "track": "Penumbra - Charli3 Sauce"
+          "time": 2220,
+          "timeLabel": "37:00",
+          "track": "Frankie M. & Luke Hunter - Dive On (Jerome Isma-Ae Remix)"
+        },
+        {
+          "time": 2472,
+          "timeLabel": "41:12",
+          "track": "Deestopia - Humanity (Jerome Isma-Ae Remix)"
+        },
+        {
+          "time": 2700,
+          "timeLabel": "45:00",
+          "track": "APM001 & Blac - Bird in a Grave (Damon Jee & Darlyn Vlys Remix)"
+        },
+        {
+          "time": 3060,
+          "timeLabel": "51:00",
+          "track": "Rick Pier O'Neil - Deeper It Goes (RPO Part 1)"
+        },
+        {
+          "time": 3300,
+          "timeLabel": "55:00",
+          "track": "Charli3 Sauce - Penumbra"
+        },
+        {
+          "time": 4018,
+          "timeLabel": "1:06:58",
+          "track": "One Million Toys - Cosmopolitan (Sphera Remix)"
+        },
+        {
+          "time": 4872,
+          "timeLabel": "1:21:12",
+          "track": "Greenwolve & Tannko - Traum"
+        },
+        {
+          "time": 5208,
+          "timeLabel": "1:26:48",
+          "track": "Akari System - Caterpillar"
+        },
+        {
+          "time": 5508,
+          "timeLabel": "1:31:48",
+          "track": "Akari System - Examination"
+        },
+        {
+          "time": 6120,
+          "timeLabel": "1:42:00",
+          "track": "Palau & Rick Pier O'Neil - Voidwalker (RPO Remix)"
+        },
+        {
+          "time": 6336,
+          "timeLabel": "1:45:36",
+          "track": "Darlyn Vlys & Panthera - Reaction (Damon Jee Remix)"
+        },
+        {
+          "time": 6600,
+          "timeLabel": "1:50:00",
+          "track": "Victor Ruiz & Kaufmann (DE) - Don’t Mess With Us"
+        },
+        {
+          "time": 7008,
+          "timeLabel": "1:56:48",
+          "track": "Underworld - Dark & Long (Christain Smith Tronic Treatment Remix) [Mixed]"
         }
-      ],
-      "contributor": "jayfury420"
+      ]
     },
     "YTqFan7R10U": {
       "source": "youtube_comment",
@@ -2966,106 +3101,150 @@
       ]
     },
     "q36BygBeCmE": {
-      "source": "youtube_comment",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/adam-freeland-live-from-balance-croatia-2026",
       "tracks": [
         {
+          "time": 0,
+          "timeLabel": "00:00",
           "track": "Henrik Schwarz - Come Together"
         },
         {
-          "track": "Bob Ostertag & Rrose - Wack (Variation One)"
+          "time": 276,
+          "timeLabel": "04:36",
+          "track": "Bob Ostertag & Rrose - Unknown track of Wack ( Variation One )"
         },
         {
+          "time": 444,
+          "timeLabel": "07:24",
           "track": "Impérieux - Trampa"
         },
         {
+          "time": 648,
+          "timeLabel": "10:48",
           "track": "Adam Freeland & Duncan Forbes - Stop Fighting"
         },
         {
+          "time": 948,
+          "timeLabel": "15:48",
           "track": "Adam Freeland - Kiligurl"
         },
         {
+          "time": 1308,
+          "timeLabel": "21:48",
           "track": "Mathew Jonson - Marionette"
         },
         {
-          "track": "ID-ID"
+          "time": 1776,
+          "timeLabel": "29:36",
+          "track": "Mak & Pasteman - Plastic People"
         },
         {
+          "time": 1980,
+          "timeLabel": "33:00",
           "track": "Joey Beltram - Energy Flash (2023 Remasterd)"
         },
         {
-          "track": "ID-ID"
+          "time": 2328,
+          "timeLabel": "38:48",
+          "track": "Client_03 & James Shinra - Decommission Me"
         },
         {
+          "time": 2436,
+          "timeLabel": "40:36",
           "track": "Kassian - Overtone A"
         },
         {
-          "track": "Joy Orbison - flight fm"
-        },
-        {
+          "time": 2868,
+          "timeLabel": "47:48",
           "track": "Raz & Kalbata - Purple Butter"
         },
         {
-          "track": "Breaka - Desire Path"
-        },
-        {
+          "time": 3084,
+          "timeLabel": "51:24",
           "track": "Forme - Kick a Hole"
         },
         {
+          "time": 3384,
+          "timeLabel": "56:24",
           "track": "Leftfield - Phat Planet"
         },
         {
-          "track": "ID-ID"
+          "time": 3636,
+          "timeLabel": "1:00:36",
+          "track": "Adam Freeland & Duncan Forbes - Pleasure"
         },
         {
-          "track": "ID-ID"
+          "time": 4006,
+          "timeLabel": "1:06:46",
+          "track": "Jacques Greene & SAM-E - Two (ft SAM-E)"
         },
         {
-          "track": "unknown - untitled - turbo dux"
-        },
-        {
+          "time": 4199,
+          "timeLabel": "1:09:59",
           "track": "Aloka - K2"
         },
         {
+          "time": 4343,
+          "timeLabel": "1:12:23",
           "track": "Ils - Next Level"
         },
         {
+          "time": 4632,
+          "timeLabel": "1:17:12",
           "track": "Roska - T - 800"
         },
         {
-          "track": "Jon Hopkins - \"Open Eye Signal\" ID edit"
+          "time": 4980,
+          "timeLabel": "1:23:00",
+          "track": "Jon Hopkins - Open Eye Signal (George FitzGerald Remix)"
         },
         {
+          "time": 5112,
+          "timeLabel": "1:25:12",
           "track": "Adam Freeland - Twister"
         },
         {
-          "track": "ID-ID"
+          "time": 5556,
+          "timeLabel": "1:32:36",
+          "track": "Mark James - Golden"
         },
         {
-          "track": "Golden Girls - Kinetic ID edit"
-        },
-        {
+          "time": 5820,
+          "timeLabel": "1:37:00",
           "track": "Henry Greenleaf - Brawn"
         },
         {
-          "track": "Pearson Sound - Blanked ID edit"
+          "time": 6144,
+          "timeLabel": "1:42:24",
+          "track": "Pearson Sound - Blanked"
         },
         {
-          "track": "Gregor Tresher - A Thousand Nights"
+          "time": 6312,
+          "timeLabel": "1:45:12",
+          "track": "Gregor Tresher - A Thousand Nights (Part 1)"
         },
         {
+          "time": 6564,
+          "timeLabel": "1:49:24",
           "track": "Bodhi - T.O.P."
         },
         {
+          "time": 6744,
+          "timeLabel": "1:52:24",
           "track": "DJ Jackum - Step Up"
         },
         {
-          "track": "Dismantle - Grain"
+          "time": 6984,
+          "timeLabel": "1:56:24",
+          "track": "Oden & Fatzo & Camden Cox - Unknown track of Lady Love"
         },
         {
-          "track": "ID-ID"
+          "time": 7104,
+          "timeLabel": "1:58:24",
+          "track": "Cosmo Vitelli - The Cemetery of Unsigned House Tracks"
         }
-      ],
-      "contributor": "tinogero"
+      ]
     },
     "thBMNfLKtDY": {
       "source": "youtube_comment",
@@ -3762,6 +3941,2392 @@
         }
       ],
       "contributor": "krosfade"
+    },
+    "n0AdKRexups": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/karl-pilbrow-live-from-balance-croatia",
+      "tracks": [
+        {
+          "time": 60,
+          "timeLabel": "01:00",
+          "track": "EMPHI - Azur"
+        },
+        {
+          "time": 360,
+          "timeLabel": "06:00",
+          "track": "Anton Borin (RU) - Stellarnox"
+        },
+        {
+          "time": 660,
+          "timeLabel": "11:00",
+          "track": "Tantum - Oh Grey World"
+        },
+        {
+          "time": 984,
+          "timeLabel": "16:24",
+          "track": "Mike Griego - Desintegrate"
+        },
+        {
+          "time": 1380,
+          "timeLabel": "23:00",
+          "track": "Haft - Radiant"
+        },
+        {
+          "time": 1632,
+          "timeLabel": "27:12",
+          "track": "Fran Garay - Illusion"
+        },
+        {
+          "time": 1968,
+          "timeLabel": "32:48",
+          "track": "KYOTTO - District"
+        },
+        {
+          "time": 2100,
+          "timeLabel": "35:00",
+          "track": "Fran Garay - Illusion"
+        },
+        {
+          "time": 2304,
+          "timeLabel": "38:24",
+          "track": "Fran Garay & Diego R. - Dmt"
+        },
+        {
+          "time": 2472,
+          "timeLabel": "41:12",
+          "track": "Diego R. - Uberfordert"
+        },
+        {
+          "time": 2736,
+          "timeLabel": "45:36",
+          "track": "Diego R. - Emotional"
+        },
+        {
+          "time": 2916,
+          "timeLabel": "48:36",
+          "track": "Fran Garay - Illusion"
+        },
+        {
+          "time": 3036,
+          "timeLabel": "50:36",
+          "track": "Digital Mess - Mind Fluctuation"
+        },
+        {
+          "time": 3300,
+          "timeLabel": "55:00",
+          "track": "Fran Garay - Illusion"
+        },
+        {
+          "time": 3540,
+          "timeLabel": "59:00",
+          "track": "Jesse Rose & Avon Stringer - Pressure"
+        },
+        {
+          "time": 3612,
+          "timeLabel": "1:00:12",
+          "track": "EMPHI - Research Myself"
+        },
+        {
+          "time": 4042,
+          "timeLabel": "1:07:22",
+          "track": "Jesse Rose & Avon Stringer - Pressure"
+        },
+        {
+          "time": 4114,
+          "timeLabel": "1:08:34",
+          "track": "Montw & Anton Borin (RU) - Obsidian"
+        },
+        {
+          "time": 4428,
+          "timeLabel": "1:13:48",
+          "track": "EANP - Mindset"
+        },
+        {
+          "time": 5100,
+          "timeLabel": "1:25:00",
+          "track": "K Loveski & Kabi - Lost in Roses (Maezbi Remix)"
+        },
+        {
+          "time": 5352,
+          "timeLabel": "1:29:12",
+          "track": "Planet Funk & Makebo - Chase the Sun (Makebo Remix - Extended Mix)"
+        },
+        {
+          "time": 5364,
+          "timeLabel": "1:29:24",
+          "track": "K Loveski & Kabi - Lost in Roses (Maezbi Remix)"
+        },
+        {
+          "time": 5520,
+          "timeLabel": "1:32:00",
+          "track": "Montw & Anton Borin (RU) - Firebird"
+        },
+        {
+          "time": 5760,
+          "timeLabel": "1:36:00",
+          "track": "Simos Tagias - Auburn"
+        },
+        {
+          "time": 6048,
+          "timeLabel": "1:40:48",
+          "track": "Agoria, NOEMIE & Rami Khalife - Teardrops (Don't Stop The Music) [Nick Morgan Remix]"
+        },
+        {
+          "time": 6180,
+          "timeLabel": "1:43:00",
+          "track": "Sam Scheme & Jiminy Hop - Horizon Forever"
+        },
+        {
+          "time": 6432,
+          "timeLabel": "1:47:12",
+          "track": "Kasper Koman - The Observer (Mixed)"
+        },
+        {
+          "time": 6828,
+          "timeLabel": "1:53:48",
+          "track": "Kasey Taylor & Karl Pilbrow - Time Moves Still"
+        }
+      ]
+    },
+    "T_SkYuvhXOU": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/eli-nissan-live-balance-croatia",
+      "tracks": [
+        {
+          "time": 204,
+          "timeLabel": "03:24",
+          "track": "Eli Nissan - Hedonism"
+        },
+        {
+          "time": 504,
+          "timeLabel": "08:24",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 996,
+          "timeLabel": "16:36",
+          "track": "DJ Abyss - Only This Time (Edit)"
+        },
+        {
+          "time": 1092,
+          "timeLabel": "18:12",
+          "track": "Kevin Yair & Gero Pellizzon - Airport (Gero Pellizzon Remix)"
+        },
+        {
+          "time": 1824,
+          "timeLabel": "30:24",
+          "track": "Roy Rosenfeld - Seven Three Eight"
+        },
+        {
+          "time": 2088,
+          "timeLabel": "34:48",
+          "track": "Eli Nissan - Limbo (Audio Junkies Remix)"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Eli Nissan - Euphoria"
+        },
+        {
+          "time": 2952,
+          "timeLabel": "49:12",
+          "track": "Eli Nissan & Emi Galvan - Northern Star"
+        },
+        {
+          "time": 3300,
+          "timeLabel": "55:00",
+          "track": "Eli Nissan - Karnaval"
+        },
+        {
+          "time": 3768,
+          "timeLabel": "1:02:48",
+          "track": "Lopez - Giorgio (Ibiza Club Mix)"
+        },
+        {
+          "time": 4680,
+          "timeLabel": "1:18:00",
+          "track": "Eli Nissan & Emi Galvan - Padua"
+        },
+        {
+          "time": 5076,
+          "timeLabel": "1:24:36",
+          "track": "Jesuan M - Mambo"
+        },
+        {
+          "time": 5436,
+          "timeLabel": "1:30:36",
+          "track": "Makebo - Your Voice (Mixed)"
+        },
+        {
+          "time": 5712,
+          "timeLabel": "1:35:12",
+          "track": "Eli Nissan - Insanity"
+        },
+        {
+          "time": 6036,
+          "timeLabel": "1:40:36",
+          "track": "Gorge - Tiago"
+        },
+        {
+          "time": 6360,
+          "timeLabel": "1:46:00",
+          "track": "Kölsch - Unknown track of All That Matters ( feat . Troels Abrahamsen )"
+        },
+        {
+          "time": 6768,
+          "timeLabel": "1:52:48",
+          "track": "Eli Nissan - Empty Sky"
+        }
+      ]
+    },
+    "3YeUG_iRatk": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/dj-ruby-live-from-balance-croatia",
+      "tracks": [
+        {
+          "time": 12,
+          "timeLabel": "00:12",
+          "track": "The Bless, Dj Stokie & Gaba Cannal - The Music"
+        },
+        {
+          "time": 84,
+          "timeLabel": "01:24",
+          "track": "Solee - Shanti"
+        },
+        {
+          "time": 252,
+          "timeLabel": "04:12",
+          "track": "R.A.W. - Unbe (Erick 'More' Mix)"
+        },
+        {
+          "time": 264,
+          "timeLabel": "04:24",
+          "track": "Solee - Shanti"
+        },
+        {
+          "time": 276,
+          "timeLabel": "04:36",
+          "track": "R.A.W. - Unbe (Erick 'More' Mix)"
+        },
+        {
+          "time": 504,
+          "timeLabel": "08:24",
+          "track": "Agustin Petros & Yohai Mor - No Return (Yohai Mor Remix)"
+        },
+        {
+          "time": 768,
+          "timeLabel": "12:48",
+          "track": "Leonardo Britto - New Vortex"
+        },
+        {
+          "time": 1068,
+          "timeLabel": "17:48",
+          "track": "Magic Robot - Arschlochwinkel"
+        },
+        {
+          "time": 1260,
+          "timeLabel": "21:00",
+          "track": "Kazko & Supacooks - Machu Picchu (ULF034)"
+        },
+        {
+          "time": 2352,
+          "timeLabel": "39:12",
+          "track": "Nigel Dawson - East to West (Re-Mastered)"
+        },
+        {
+          "time": 3576,
+          "timeLabel": "59:36",
+          "track": "Yohai Mor - Let You Go (Extended Mix)"
+        },
+        {
+          "time": 4090,
+          "timeLabel": "1:08:10",
+          "track": "Nacres & Togni - Last Scream (Togni Remix)"
+        },
+        {
+          "time": 4800,
+          "timeLabel": "1:20:00",
+          "track": "Zee. - Copy & Paste"
+        },
+        {
+          "time": 5316,
+          "timeLabel": "1:28:36",
+          "track": "Ssanto - Undertow"
+        },
+        {
+          "time": 6840,
+          "timeLabel": "1:54:00",
+          "track": "Budi - Lubov (Just Fine Remix)"
+        }
+      ]
+    },
+    "oJFl4gy2Gnc": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/dmitry-molosh-live-from-balance-croatia",
+      "tracks": [
+        {
+          "time": 24,
+          "timeLabel": "00:24",
+          "track": "Artic White - Once We Were (Extended Mix)"
+        },
+        {
+          "time": 120,
+          "timeLabel": "02:00",
+          "track": "Cimboldo - Under the Moon"
+        },
+        {
+          "time": 408,
+          "timeLabel": "06:48",
+          "track": "Diego R. - Free Energy"
+        },
+        {
+          "time": 540,
+          "timeLabel": "09:00",
+          "track": "Bondarev, Digital Mess & Redspace - Unifo (Casnik & Redspace Remix)"
+        },
+        {
+          "time": 924,
+          "timeLabel": "15:24",
+          "track": "Mac Paez - Lost Moments"
+        },
+        {
+          "time": 1680,
+          "timeLabel": "28:00",
+          "track": "Massano - The Feeling"
+        },
+        {
+          "time": 1836,
+          "timeLabel": "30:36",
+          "track": "Underground Live Forever - ID 2 (ULF034)"
+        },
+        {
+          "time": 2496,
+          "timeLabel": "41:36",
+          "track": "Amine Edge & DANCE & Blaze (Kevin Hedge) - Lovelee Dae"
+        },
+        {
+          "time": 2556,
+          "timeLabel": "42:36",
+          "track": "Dmitry Molosh - Dilemma"
+        },
+        {
+          "time": 2748,
+          "timeLabel": "45:48",
+          "track": "Melodiam - Molicocha (Extended Mix)"
+        },
+        {
+          "time": 3156,
+          "timeLabel": "52:36",
+          "track": "Agustin Pietrocola - Dissonant"
+        },
+        {
+          "time": 3504,
+          "timeLabel": "58:24",
+          "track": "Fran Garay - Red Planet"
+        },
+        {
+          "time": 3744,
+          "timeLabel": "1:02:24",
+          "track": "Dj Meoz - Metamorphic"
+        },
+        {
+          "time": 4066,
+          "timeLabel": "1:07:46",
+          "track": "Dmitry Molosh - Finish Line (Radio Edit)"
+        },
+        {
+          "time": 4199,
+          "timeLabel": "1:09:59",
+          "track": "mostafa ryad - The Industry - Voyage, Pt.1"
+        },
+        {
+          "time": 4271,
+          "timeLabel": "1:11:11",
+          "track": "Dmitry Molosh - Finish Line (Radio Edit)"
+        },
+        {
+          "time": 4355,
+          "timeLabel": "1:12:35",
+          "track": "Dmitry Molosh - Insomnia"
+        },
+        {
+          "time": 4704,
+          "timeLabel": "1:18:24",
+          "track": "Andrés Moris - The Rage"
+        },
+        {
+          "time": 4920,
+          "timeLabel": "1:22:00",
+          "track": "Kostya Outta - Equinox"
+        },
+        {
+          "time": 5376,
+          "timeLabel": "1:29:36",
+          "track": "Dmitry Molosh - Carousel"
+        },
+        {
+          "time": 5580,
+          "timeLabel": "1:33:00",
+          "track": "Dmitry Molosh - The Moon Lights the Way"
+        },
+        {
+          "time": 6012,
+          "timeLabel": "1:40:12",
+          "track": "Lello B. - L.O.V.E (Lello B Remix)"
+        },
+        {
+          "time": 6288,
+          "timeLabel": "1:44:48",
+          "track": "Mac Paez - Fragments of Time"
+        },
+        {
+          "time": 6540,
+          "timeLabel": "1:49:00",
+          "track": "Sonicvibe & Yoni Yarchi - Solara (Extended Mix)"
+        },
+        {
+          "time": 6888,
+          "timeLabel": "1:54:48",
+          "track": "Trilucid - Too Good"
+        }
+      ]
+    },
+    "fN2y4RMY2Cw": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/elliot-moriarty-live-balance-croatia-2026",
+      "tracks": [
+        {
+          "time": 384,
+          "timeLabel": "06:24",
+          "track": "Alican - Midnight"
+        },
+        {
+          "time": 648,
+          "timeLabel": "10:48",
+          "track": "Cass & Slide, Cass & Braxton - Perception (Braxton Remix)"
+        },
+        {
+          "time": 996,
+          "timeLabel": "16:36",
+          "track": "Joseph Ray - Changing Lanes (Record of the Week) [Abgt480] [Mixed]"
+        },
+        {
+          "time": 1200,
+          "timeLabel": "20:00",
+          "track": "New World Order - Elektrodrei"
+        },
+        {
+          "time": 1296,
+          "timeLabel": "21:36",
+          "track": "Joseph Ray - Changing Lanes (Record of the Week) [Abgt480] [Mixed]"
+        },
+        {
+          "time": 1380,
+          "timeLabel": "23:00",
+          "track": "Ladytron - Destroy Everything You Touch (Sasha Involv2er Remix)"
+        },
+        {
+          "time": 1668,
+          "timeLabel": "27:48",
+          "track": "Black Circle - Inner Tension"
+        },
+        {
+          "time": 1896,
+          "timeLabel": "31:36",
+          "track": "Glenn Morrison - Circles (Extended Mix)"
+        },
+        {
+          "time": 1968,
+          "timeLabel": "32:48",
+          "track": "Lensko - Let's Go!"
+        },
+        {
+          "time": 1980,
+          "timeLabel": "33:00",
+          "track": "Glenn Morrison - Circles (Extended Mix)"
+        },
+        {
+          "time": 2280,
+          "timeLabel": "38:00",
+          "track": "Radio Slave - Unknown track of Grindhouse ( feat . Danton Eeprom ) [ Remix ]"
+        },
+        {
+          "time": 2400,
+          "timeLabel": "40:00",
+          "track": "Danny Howells - Shutdown"
+        },
+        {
+          "time": 2520,
+          "timeLabel": "42:00",
+          "track": "Makebo & Volen Sentir - Alchemist (Mixed)"
+        },
+        {
+          "time": 2616,
+          "timeLabel": "43:36",
+          "track": "Danny Howells - Shutdown"
+        },
+        {
+          "time": 2808,
+          "timeLabel": "46:48",
+          "track": "King Unique - Sugarhigh (Original Mix)"
+        },
+        {
+          "time": 3492,
+          "timeLabel": "58:12",
+          "track": "Press 2 - Unknown track of Ac / DC - X"
+        },
+        {
+          "time": 3768,
+          "timeLabel": "1:02:48",
+          "track": "Lean Robotti - Shake It (Extended Mix)"
+        },
+        {
+          "time": 3912,
+          "timeLabel": "1:05:12",
+          "track": "Press 2 - Unknown track of Ac / DC - X"
+        },
+        {
+          "time": 4126,
+          "timeLabel": "1:08:46",
+          "track": "Cllc - Together (Extended)"
+        },
+        {
+          "time": 4186,
+          "timeLabel": "1:09:46",
+          "track": "Jericho Ismael - Vibe (Nikola Dejic Remix)"
+        },
+        {
+          "time": 4307,
+          "timeLabel": "1:11:47",
+          "track": "Dua Lipa - Illusion (The Blaze Remix) [Mixed]"
+        },
+        {
+          "time": 4476,
+          "timeLabel": "1:14:36",
+          "track": "16 Bit Lolita's - Sedna"
+        },
+        {
+          "time": 4524,
+          "timeLabel": "1:15:24",
+          "track": "16 Bit Lolitas vs. Motorcycle - Deep Breath Sedna (Dave Dresden Mash-Up)"
+        },
+        {
+          "time": 4548,
+          "timeLabel": "1:15:48",
+          "track": "16 Bit Lolita's - Sedna"
+        },
+        {
+          "time": 4560,
+          "timeLabel": "1:16:00",
+          "track": "16 Bit Lolitas vs. Motorcycle - Deep Breath Sedna (Dave Dresden Mash-Up)"
+        },
+        {
+          "time": 4572,
+          "timeLabel": "1:16:12",
+          "track": "16 Bit Lolita's - Sedna"
+        },
+        {
+          "time": 4848,
+          "timeLabel": "1:20:48",
+          "track": "Alan Fitzpatrick - Unknown track of Reflections"
+        }
+      ]
+    },
+    "27lbcNYygAs": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/nicolas-rada-live-from-balance-croatia",
+      "tracks": [
+        {
+          "time": 24,
+          "timeLabel": "00:24",
+          "track": "Nicolas Rada - Only Fair (feat. Eleonora)"
+        },
+        {
+          "time": 540,
+          "timeLabel": "09:00",
+          "track": "George Kraniotakis - Machine State"
+        },
+        {
+          "time": 1260,
+          "timeLabel": "21:00",
+          "track": "DJ Maestro - He Needs Me (Gramophonedzie Remix)"
+        },
+        {
+          "time": 1344,
+          "timeLabel": "22:24",
+          "track": "AOVA - Grotto"
+        },
+        {
+          "time": 2244,
+          "timeLabel": "37:24",
+          "track": "Kevin de Vries & Mau P - Metro"
+        },
+        {
+          "time": 2652,
+          "timeLabel": "44:12",
+          "track": "Underground Live Forever - ID 2 (ULF034)"
+        },
+        {
+          "time": 2856,
+          "timeLabel": "47:36",
+          "track": "Sagou & Du more - Biophonic (MiekeJames Remix)"
+        },
+        {
+          "time": 3132,
+          "timeLabel": "52:12",
+          "track": "Qubiko - Desire"
+        },
+        {
+          "time": 3180,
+          "timeLabel": "53:00",
+          "track": "Give It Up (Extended Mix) - Max Styler, Kyle Walker"
+        },
+        {
+          "time": 3396,
+          "timeLabel": "56:36",
+          "track": "Björk - Violently Happy"
+        },
+        {
+          "time": 3660,
+          "timeLabel": "1:01:00",
+          "track": "Nicolas Rada - Moonrise"
+        },
+        {
+          "time": 4066,
+          "timeLabel": "1:07:46",
+          "track": "Iban Mendoza - Unknown track of Charlestone"
+        },
+        {
+          "time": 4343,
+          "timeLabel": "1:12:23",
+          "track": "Thilo Rohleder - Carousel"
+        },
+        {
+          "time": 4788,
+          "timeLabel": "1:19:48",
+          "track": "Josh Charm - Trust"
+        },
+        {
+          "time": 4872,
+          "timeLabel": "1:21:12",
+          "track": "New World Order - Elektrodrei"
+        },
+        {
+          "time": 5028,
+          "timeLabel": "1:23:48",
+          "track": "CIVA - Into the Orbital"
+        },
+        {
+          "time": 5316,
+          "timeLabel": "1:28:36",
+          "track": "84 Avenue - Augmented"
+        },
+        {
+          "time": 5760,
+          "timeLabel": "1:36:00",
+          "track": "Jou Nielsen & Paul Ikky - Law Of One (Redspace, Niqla Remix)"
+        },
+        {
+          "time": 6084,
+          "timeLabel": "1:41:24",
+          "track": "Andre Moret, D'nox & Beckers - Gaxyda (D-Nox & Beckers Remix)"
+        },
+        {
+          "time": 6396,
+          "timeLabel": "1:46:36",
+          "track": "Distant World"
+        }
+      ]
+    },
+    "dbUFAdSM6MA": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/hernan-cattaneo-live-balance-croatia",
+      "tracks": [
+        {
+          "time": 72,
+          "timeLabel": "01:12",
+          "track": "AJ Cotton - Life Decisions"
+        },
+        {
+          "time": 660,
+          "timeLabel": "11:00",
+          "track": "Ash Mellor & Steve Fokas - Back in Love (Steve Fokas Remix)"
+        },
+        {
+          "time": 972,
+          "timeLabel": "16:12",
+          "track": "Kamilo Sanclemente & Mauro Aguirre - Goldes Eyes"
+        },
+        {
+          "time": 1284,
+          "timeLabel": "21:24",
+          "track": "Hobin Rude - Prism"
+        },
+        {
+          "time": 1536,
+          "timeLabel": "25:36",
+          "track": "Jamie Stevens & Meeting Molly - Illusionist (Kasey Taylor Remix)"
+        },
+        {
+          "time": 1848,
+          "timeLabel": "30:48",
+          "track": "Gero Pellizzon - Sonar (Cipriani & Hans Gerd)"
+        },
+        {
+          "time": 2028,
+          "timeLabel": "33:48",
+          "track": "Mike Rish - Dope Riddim"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Subandrio & Boniface - Affirmation"
+        },
+        {
+          "time": 2568,
+          "timeLabel": "42:48",
+          "track": "Ziger - Feel the Bass"
+        },
+        {
+          "time": 2736,
+          "timeLabel": "45:36",
+          "track": "Sound Fusion & E.F.G. - Sonic Passage (E.F.G. Mix)"
+        },
+        {
+          "time": 3096,
+          "timeLabel": "51:36",
+          "track": "Tim Engelhardt - Reach! (Mixed)"
+        },
+        {
+          "time": 3240,
+          "timeLabel": "54:00",
+          "track": "J Lauda - Lifeline (Hernan Cattaneo & Simply City Extended Remix)"
+        },
+        {
+          "time": 3528,
+          "timeLabel": "58:48",
+          "track": "Cendryma - Fortress"
+        },
+        {
+          "time": 3852,
+          "timeLabel": "1:04:12",
+          "track": "Iovino & Tom Pavicich - Seamless"
+        },
+        {
+          "time": 4199,
+          "timeLabel": "1:09:59",
+          "track": "Rolasoul - Morpheus (Weird Sounding Dude Extended Remix)"
+        },
+        {
+          "time": 4331,
+          "timeLabel": "1:12:11",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 4440,
+          "timeLabel": "1:14:00",
+          "track": "Rezident - It's All On You (feat. Malou) [Ezequiel Arias Remix]"
+        },
+        {
+          "time": 4668,
+          "timeLabel": "1:17:48",
+          "track": "Juan Pablo Torrez & Kamilo Sanclemente - Deep Truth (Hernan Cattaneo & Marcelo Vasami Extended Mix)"
+        },
+        {
+          "time": 4956,
+          "timeLabel": "1:22:36",
+          "track": "Hernán Cattáneo & Mercurio - 2009 (Mixed)"
+        },
+        {
+          "time": 5040,
+          "timeLabel": "1:24:00",
+          "track": "Solee - Shanti"
+        },
+        {
+          "time": 5376,
+          "timeLabel": "1:29:36",
+          "track": "Cass - Gothamania (Hernan Cattaneo X Mercurio Remix)"
+        },
+        {
+          "time": 5496,
+          "timeLabel": "1:31:36",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 5880,
+          "timeLabel": "1:38:00",
+          "track": "Baunder & Cass - Anger Management (Baunder Dark Mix)"
+        },
+        {
+          "time": 6240,
+          "timeLabel": "1:44:00",
+          "track": "Nick Stoynoff - Famous Last Words"
+        },
+        {
+          "time": 6780,
+          "timeLabel": "1:53:00",
+          "track": "Aubrey Fry & Tim French - Stompaphunker"
+        },
+        {
+          "time": 7092,
+          "timeLabel": "1:58:12",
+          "track": "Kasey Taylor & Gai Barone - Spiral"
+        },
+        {
+          "time": 7452,
+          "timeLabel": "2:04:12",
+          "track": "Cass & Baunder - NotKansas (Baunder Remix)"
+        },
+        {
+          "time": 8015,
+          "timeLabel": "2:13:35",
+          "track": "Moshic - Mars Needs Women (No Vox Mix)"
+        },
+        {
+          "time": 8387,
+          "timeLabel": "2:19:47",
+          "track": "Zuccasam - Inspo"
+        },
+        {
+          "time": 8856,
+          "timeLabel": "2:27:36",
+          "track": "Axwell - Feel the Vibe (Mixed)"
+        },
+        {
+          "time": 9360,
+          "timeLabel": "2:36:00",
+          "track": "Robin S. - Show Me Love"
+        },
+        {
+          "time": 9528,
+          "timeLabel": "2:38:48",
+          "track": "Pryda vs Empire of The Sun   Mirage  We Are People Official Tomorrowland Video"
+        },
+        {
+          "time": 9948,
+          "timeLabel": "2:45:48",
+          "track": "El Nino - Dnem i tmou (feat. Lucie Vondráčková & Taifun) [Remix]"
+        },
+        {
+          "time": 10092,
+          "timeLabel": "2:48:12",
+          "track": "Sasha - Bring on the Night-Time (Stet Remix)"
+        },
+        {
+          "time": 10476,
+          "timeLabel": "2:54:36",
+          "track": "Cass & Slide & Cass - Perception (Cass Is Broken Mix)"
+        }
+      ]
+    },
+    "Duv5xvkVrC0": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/guy-mantzur-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 228,
+          "timeLabel": "03:48",
+          "track": "Томас Шумахер & Victor Ruiz - Apollo"
+        },
+        {
+          "time": 660,
+          "timeLabel": "11:00",
+          "track": "Томас Шумахер & Victor Ruiz - Apollo"
+        },
+        {
+          "time": 876,
+          "timeLabel": "14:36",
+          "track": "Khen - Homeboy (Mixed)"
+        },
+        {
+          "time": 1440,
+          "timeLabel": "24:00",
+          "track": "Redspace & Al Park - Singularity"
+        },
+        {
+          "time": 1680,
+          "timeLabel": "28:00",
+          "track": "Guy Mantzur & Khen - Nothing Lasts"
+        },
+        {
+          "time": 2016,
+          "timeLabel": "33:36",
+          "track": "Simon Vuarambon - Diafana"
+        },
+        {
+          "time": 2244,
+          "timeLabel": "37:24",
+          "track": "Guy Mantzur & Kamilo Sanclemente - The Future is in the Past"
+        },
+        {
+          "time": 2652,
+          "timeLabel": "44:12",
+          "track": "Greg Ochman - Gravitate"
+        },
+        {
+          "time": 3156,
+          "timeLabel": "52:36",
+          "track": "Chase the Sun (Makebo Remix) - Planet Funk"
+        },
+        {
+          "time": 3348,
+          "timeLabel": "55:48",
+          "track": "Alex O'Rion - Lucida"
+        },
+        {
+          "time": 3612,
+          "timeLabel": "1:00:12",
+          "track": "Tomash Kofa - FZV"
+        },
+        {
+          "time": 3684,
+          "timeLabel": "1:01:24",
+          "track": "Guy Mantzur & Khen - Shine Tomorrow"
+        },
+        {
+          "time": 3732,
+          "timeLabel": "1:02:12",
+          "track": "Tomash Kofa - FZV"
+        },
+        {
+          "time": 3900,
+          "timeLabel": "1:05:00",
+          "track": "Guy Mantzur & Khen - Shine Tomorrow"
+        },
+        {
+          "time": 3970,
+          "timeLabel": "1:06:10",
+          "track": "Nat Monday & Jay Welsh - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 3994,
+          "timeLabel": "1:06:34",
+          "track": "Nat Monday - Waiting (John Creamer & Stephane K Remix)"
+        },
+        {
+          "time": 4114,
+          "timeLabel": "1:08:34",
+          "track": "Nat Monday & Jay Welsh - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 4367,
+          "timeLabel": "1:12:47",
+          "track": "Томас Шумахер & Victor Ruiz - Apollo"
+        },
+        {
+          "time": 4428,
+          "timeLabel": "1:13:48",
+          "track": "Z2 - I Want You (Volen Sentir Remix)"
+        },
+        {
+          "time": 4620,
+          "timeLabel": "1:17:00",
+          "track": "Volen Sentir & PROFF - Heidence"
+        },
+        {
+          "time": 4860,
+          "timeLabel": "1:21:00",
+          "track": "Guy Mantzur & Tamir Regev - Mystica"
+        },
+        {
+          "time": 5184,
+          "timeLabel": "1:26:24",
+          "track": "Dylan Deck & Lem - The Other Side (Redspace Remix)"
+        },
+        {
+          "time": 5436,
+          "timeLabel": "1:30:36",
+          "track": "Samim - Heater (Tube & Berger Remix)"
+        },
+        {
+          "time": 5496,
+          "timeLabel": "1:31:36",
+          "track": "Will DeKeizer - Dixieland"
+        },
+        {
+          "time": 5724,
+          "timeLabel": "1:35:24",
+          "track": "Alex O'Rion - Lucida"
+        },
+        {
+          "time": 5940,
+          "timeLabel": "1:39:00",
+          "track": "Guy Mantzur & Kamilo Sanclemente - Nectar"
+        },
+        {
+          "time": 6240,
+          "timeLabel": "1:44:00",
+          "track": "Eli Nissan - In The Smoke"
+        },
+        {
+          "time": 6492,
+          "timeLabel": "1:48:12",
+          "track": "Guy Mantzur & Chicola - Neon Bible"
+        },
+        {
+          "time": 6840,
+          "timeLabel": "1:54:00",
+          "track": "Benjamin Fröhlich - Love Loop"
+        }
+      ]
+    },
+    "DPOBdOw-gvE": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-danny-howells",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Matthew Dekay - Fangtango"
+        },
+        {
+          "time": 312,
+          "timeLabel": "05:12",
+          "track": "By : Them - Unknown track of Never Too Old to Dance"
+        },
+        {
+          "time": 960,
+          "timeLabel": "16:00",
+          "track": "By:Them & Hermanez - Never Too Old to Dance (Hermanez Remix)"
+        },
+        {
+          "time": 2160,
+          "timeLabel": "36:00",
+          "track": "Pig&Dan & Ariel Eliaz - French Lesson"
+        },
+        {
+          "time": 2388,
+          "timeLabel": "39:48",
+          "track": "Chris Drifter - Flashback (Matt Time Remix)"
+        },
+        {
+          "time": 2472,
+          "timeLabel": "41:12",
+          "track": "Regina Picone - The Shift"
+        },
+        {
+          "time": 2688,
+          "timeLabel": "44:48",
+          "track": "Jonny Calypso - Teenager 2K15"
+        },
+        {
+          "time": 3420,
+          "timeLabel": "57:00",
+          "track": "Ion Ludwig - Classilion"
+        },
+        {
+          "time": 4319,
+          "timeLabel": "1:11:59",
+          "track": "Makebo & Volen Sentir - Alchemist (Mixed)"
+        },
+        {
+          "time": 4404,
+          "timeLabel": "1:13:24",
+          "track": "Michael Kruck- Transposer (Originall mix) [ ACHROMATIQ RECORDS]"
+        },
+        {
+          "time": 4488,
+          "timeLabel": "1:14:48",
+          "track": "Makebo & Volen Sentir - Alchemist (Mixed)"
+        },
+        {
+          "time": 5316,
+          "timeLabel": "1:28:36",
+          "track": "Pawel Kobak - Deep Up (Mangotronique Dub)"
+        },
+        {
+          "time": 5652,
+          "timeLabel": "1:34:12",
+          "track": "Reset Robot - Breathless"
+        },
+        {
+          "time": 6096,
+          "timeLabel": "1:41:36",
+          "track": "The DangerFeel Newbies - What Am I Here for? (Ndatl Vocal - Danny Krivit Edit)"
+        },
+        {
+          "time": 6228,
+          "timeLabel": "1:43:48",
+          "track": "Morgan Page - The Longest Road (feat. Lissie) [Deadmau5 Remix] [Mixed]"
+        },
+        {
+          "time": 6480,
+          "timeLabel": "1:48:00",
+          "track": "Todd Terry - Jumpin Original"
+        },
+        {
+          "time": 6552,
+          "timeLabel": "1:49:12",
+          "track": "Robin S. - Show Me Love (Extended Mix)"
+        },
+        {
+          "time": 6684,
+          "timeLabel": "1:51:24",
+          "track": "Avicii - Unknown track of Fade Into Darkness ( Club Mix )"
+        }
+      ]
+    },
+    "E56-UyIvkF8": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-armen-miran",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "GESPONA & Djolee - Check Check"
+        },
+        {
+          "time": 252,
+          "timeLabel": "04:12",
+          "track": "Mayro - Chimi"
+        },
+        {
+          "time": 504,
+          "timeLabel": "08:24",
+          "track": "Ruben Karapetyan - Perceptual Isolation"
+        },
+        {
+          "time": 672,
+          "timeLabel": "11:12",
+          "track": "The Shapeshifters - Lola's Theme (Vip)"
+        },
+        {
+          "time": 792,
+          "timeLabel": "13:12",
+          "track": "GMJ & Matter - Telomeres"
+        },
+        {
+          "time": 1044,
+          "timeLabel": "17:24",
+          "track": "Nicolas Viana & Anonimat - Endgame"
+        },
+        {
+          "time": 1092,
+          "timeLabel": "18:12",
+          "track": "Nina Kraviz - Tarde (Melchior Productions Ltd Late Mix)"
+        },
+        {
+          "time": 1140,
+          "timeLabel": "19:00",
+          "track": "Nicolas Viana & Anonimat - Endgame"
+        },
+        {
+          "time": 1416,
+          "timeLabel": "23:36",
+          "track": "Ivan Lozano - Burn Sequence"
+        },
+        {
+          "time": 1692,
+          "timeLabel": "28:12",
+          "track": "Planet Funk & Makebo - Chase the Sun (Makebo Remix - Extended MIX)"
+        },
+        {
+          "time": 1836,
+          "timeLabel": "30:36",
+          "track": "foglight - Gridlock"
+        },
+        {
+          "time": 2016,
+          "timeLabel": "33:36",
+          "track": "Seyah - Nebula"
+        },
+        {
+          "time": 2280,
+          "timeLabel": "38:00",
+          "track": "PASINDU - Magical of Drums"
+        },
+        {
+          "time": 2592,
+          "timeLabel": "43:12",
+          "track": "Mariano Montori - Roots (Oliver & Tom Remix)"
+        },
+        {
+          "time": 2892,
+          "timeLabel": "48:12",
+          "track": "Foletto & HOO - Make Me Feel (Kamilo Sanclemente Remix)"
+        },
+        {
+          "time": 3192,
+          "timeLabel": "53:12",
+          "track": "John Cosani - Only One"
+        },
+        {
+          "time": 3540,
+          "timeLabel": "59:00",
+          "track": "Dowden - Pacifist"
+        },
+        {
+          "time": 3828,
+          "timeLabel": "1:03:48",
+          "track": "Digital Mess - Bad Tape (D-MICE Remix)"
+        },
+        {
+          "time": 4138,
+          "timeLabel": "1:08:58",
+          "track": "Don Creek - The Journey"
+        },
+        {
+          "time": 4355,
+          "timeLabel": "1:12:35",
+          "track": "Andrés Moris - Crusher (Diego R Remix) [Mixed]"
+        },
+        {
+          "time": 4560,
+          "timeLabel": "1:16:00",
+          "track": "Ivan Lozano - Redshift"
+        },
+        {
+          "time": 4884,
+          "timeLabel": "1:21:24",
+          "track": "GMJ & Matter - Naxxar"
+        },
+        {
+          "time": 5220,
+          "timeLabel": "1:27:00",
+          "track": "Yomal - Beyond the Horizon (HAFT Remix)"
+        },
+        {
+          "time": 5472,
+          "timeLabel": "1:31:12",
+          "track": "Amaare, Monojoke & Zankee Gulati - One Note (Zankee Gulati Remix)"
+        },
+        {
+          "time": 5748,
+          "timeLabel": "1:35:48",
+          "track": "Erich LH & Nicholas Van Orton - Humans vs AI (Nicholas Van Orton Remix)"
+        },
+        {
+          "time": 6036,
+          "timeLabel": "1:40:36",
+          "track": "Luis Damora & Dave Walker - Luna"
+        },
+        {
+          "time": 6348,
+          "timeLabel": "1:45:48",
+          "track": "Depeche Mode - I Feel Loved (Armen Miran Edit)"
+        },
+        {
+          "time": 6672,
+          "timeLabel": "1:51:12",
+          "track": "Return To Saturn - Purple Haze"
+        }
+      ]
+    },
+    "0IkskdXyTsk": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/dave-seaman-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 36,
+          "timeLabel": "00:36",
+          "track": "Steve Parry - Turn Up The Juice (Dilby Remix)"
+        },
+        {
+          "time": 336,
+          "timeLabel": "05:36",
+          "track": "Anthony Pappa & Fauxplay - See Me (feat. Leo Wood) [Club Mix]"
+        },
+        {
+          "time": 624,
+          "timeLabel": "10:24",
+          "track": "Maezbi & Nicolas Viana - Smooth"
+        },
+        {
+          "time": 1248,
+          "timeLabel": "20:48",
+          "track": "Elio Riso & Lucio Spain - Breaking Minds"
+        },
+        {
+          "time": 1452,
+          "timeLabel": "24:12",
+          "track": "KINTAR & Randoree - People in the Back (Extended Mix)"
+        },
+        {
+          "time": 1692,
+          "timeLabel": "28:12",
+          "track": "Timelapse - Unfold"
+        },
+        {
+          "time": 2052,
+          "timeLabel": "34:12",
+          "track": "Franky Wah - Riptide"
+        },
+        {
+          "time": 2844,
+          "timeLabel": "47:24",
+          "track": "Everything Is Recorded - Porcupine Tattoo (feat. Noah Cyrus & Bill Callahan) [DJ Koze Remix]"
+        },
+        {
+          "time": 3084,
+          "timeLabel": "51:24",
+          "track": "Ezequiel Arias - Perfect Dream"
+        },
+        {
+          "time": 3708,
+          "timeLabel": "1:01:48",
+          "track": "Siphe Tebeka - Fungweni"
+        },
+        {
+          "time": 3970,
+          "timeLabel": "1:06:10",
+          "track": "Guy Mantzur & Kamilo Sanclemente - The Future is in the Past (Mixed)"
+        },
+        {
+          "time": 4428,
+          "timeLabel": "1:13:48",
+          "track": "Quivver & Dave Seaman - Cowbells of Nuneaton"
+        },
+        {
+          "time": 4596,
+          "timeLabel": "1:16:36",
+          "track": "Maga & Emanuel Satie - Save Your Soul"
+        },
+        {
+          "time": 4752,
+          "timeLabel": "1:19:12",
+          "track": "Robert Babicz - Dark Flower (Joris Voorn Magnolia Mix)"
+        }
+      ]
+    },
+    "BD30K4fMs84": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-anthony-pappa",
+      "tracks": [
+        {
+          "time": 48,
+          "timeLabel": "00:48",
+          "track": "Floorplan - Ritual"
+        },
+        {
+          "time": 192,
+          "timeLabel": "03:12",
+          "track": "The Dualz - Berlin"
+        },
+        {
+          "time": 444,
+          "timeLabel": "07:24",
+          "track": "Tomash Kofa - FZV"
+        },
+        {
+          "time": 672,
+          "timeLabel": "11:12",
+          "track": "Jamie Stevens - Tidings (Nick Warren & Nicolas Rada Remix)"
+        },
+        {
+          "time": 948,
+          "timeLabel": "15:48",
+          "track": "Island Hill & Panthera Krause - Landslide (Braxton Remix)"
+        },
+        {
+          "time": 1356,
+          "timeLabel": "22:36",
+          "track": "You Take My Hand (Extended Mix) - Tinlicker"
+        },
+        {
+          "time": 1500,
+          "timeLabel": "25:00",
+          "track": "Cortona - Tempesta"
+        },
+        {
+          "time": 1764,
+          "timeLabel": "29:24",
+          "track": "Hernán Cattáneo & Mercurio - 2009"
+        },
+        {
+          "time": 1908,
+          "timeLabel": "31:48",
+          "track": "Fade - All I Got (Chris Fortier 20yr Dub)"
+        },
+        {
+          "time": 1920,
+          "timeLabel": "32:00",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 2196,
+          "timeLabel": "36:36",
+          "track": "Rolasoul - Spectral (Extended Mix)"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Rolasoul - Morpheus (Weird Sounding Dude Extended Remix)"
+        },
+        {
+          "time": 2916,
+          "timeLabel": "48:36",
+          "track": "Anjunadeep - Reanimation (Abgt640) [Mixed]"
+        },
+        {
+          "time": 3492,
+          "timeLabel": "58:12",
+          "track": "Oden & Fatzo & Camden Cox - Unknown track of Lady Love"
+        },
+        {
+          "time": 3504,
+          "timeLabel": "58:24",
+          "track": "Dave Seaman & Thomas Gandey - Heavyweight (Cortona Remix)"
+        },
+        {
+          "time": 3660,
+          "timeLabel": "1:01:00",
+          "track": "Oden & Fatzo & Camden Cox - Unknown track of Lady Love"
+        },
+        {
+          "time": 3852,
+          "timeLabel": "1:04:12",
+          "track": "Tiësto - Lay Low (Extended Mix)"
+        },
+        {
+          "time": 4512,
+          "timeLabel": "1:15:12",
+          "track": "Kamilo Sanclemente, Ernesto Romeo & Nattier - Eclareon"
+        },
+        {
+          "time": 5004,
+          "timeLabel": "1:23:24",
+          "track": "Randall Jones & Nick Stoynoff - Panama Red"
+        },
+        {
+          "time": 5040,
+          "timeLabel": "1:24:00",
+          "track": "Daily - Kalavalier"
+        },
+        {
+          "time": 5088,
+          "timeLabel": "1:24:48",
+          "track": "Randall Jones & Nick Stoynoff - Panama Red"
+        }
+      ]
+    },
+    "v04nj7rk7Y0": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-petar-dundov",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Gaston Ponte - Dark Side (Petar Dundov Remix)"
+        },
+        {
+          "time": 276,
+          "timeLabel": "04:36",
+          "track": "Petar Dundov - Salvation (Trilucid & Phil Martyn Remix)"
+        },
+        {
+          "time": 612,
+          "timeLabel": "10:12",
+          "track": "Simos Tagias - Audacity (Petar Dundov Remix)"
+        },
+        {
+          "time": 1008,
+          "timeLabel": "16:48",
+          "track": "Madloch & Subnode - A Short Moment (Petar Dundov Remix)"
+        },
+        {
+          "time": 1380,
+          "timeLabel": "23:00",
+          "track": "Petar Dundov - Iva Diva"
+        },
+        {
+          "time": 1764,
+          "timeLabel": "29:24",
+          "track": "Dr. Kucho! - Nexus (Danny Freakazoid Remix)"
+        },
+        {
+          "time": 1848,
+          "timeLabel": "30:48",
+          "track": "Verche - Into the Light (Petar Dundov Remix)"
+        },
+        {
+          "time": 2172,
+          "timeLabel": "36:12",
+          "track": "Petar Dundov - Terca"
+        },
+        {
+          "time": 2664,
+          "timeLabel": "44:24",
+          "track": "Hunter/Game - Voices (Petar Dundov Remix)"
+        },
+        {
+          "time": 3084,
+          "timeLabel": "51:24",
+          "track": "Petar Dundov - Lunar Eclipse"
+        },
+        {
+          "time": 3564,
+          "timeLabel": "59:24",
+          "track": "Petar Dundov & Henry Saiz - Infinite Promises"
+        },
+        {
+          "time": 3876,
+          "timeLabel": "1:04:36",
+          "track": "Petar Dundov - Nature of Nature"
+        },
+        {
+          "time": 4247,
+          "timeLabel": "1:10:47",
+          "track": "Public Service Broadcasting - Sputnik (Petar Dundov Remix)"
+        },
+        {
+          "time": 4536,
+          "timeLabel": "1:15:36",
+          "track": "Quivver - The Dark Side of Pleasure"
+        },
+        {
+          "time": 4908,
+          "timeLabel": "1:21:48",
+          "track": "Petar Dundov - Realm of St Stephen"
+        },
+        {
+          "time": 5184,
+          "timeLabel": "1:26:24",
+          "track": "Томас Шумахер & Victor Ruiz - Apollo"
+        },
+        {
+          "time": 5400,
+          "timeLabel": "1:30:00",
+          "track": "Alan Fitpatrick - Reflections (Petar Dundov Remix)"
+        },
+        {
+          "time": 6048,
+          "timeLabel": "1:40:48",
+          "track": "Mario Più, Ricky Fobis & Lady Brian - Hal 9000 (Brusca Remix)"
+        },
+        {
+          "time": 6444,
+          "timeLabel": "1:47:24",
+          "track": "Petar Dundov - Opus I"
+        },
+        {
+          "time": 6744,
+          "timeLabel": "1:52:24",
+          "track": "DVBBS & Borgeous - Tsunami"
+        },
+        {
+          "time": 6840,
+          "timeLabel": "1:54:00",
+          "track": "Axwell - Feel the Vibe (Mixed)"
+        },
+        {
+          "time": 6936,
+          "timeLabel": "1:55:36",
+          "track": "Petar Dundov - Opus I"
+        }
+      ]
+    },
+    "8pTtzQkoi5k": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/peter-makto-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Deep Lo - Stayin High"
+        },
+        {
+          "time": 444,
+          "timeLabel": "07:24",
+          "track": "Wassu - You Make Me Feel (Extended Mix)"
+        },
+        {
+          "time": 780,
+          "timeLabel": "13:00",
+          "track": "Beije - Azimuth (GMJ Remix)"
+        },
+        {
+          "time": 1212,
+          "timeLabel": "20:12",
+          "track": "Nohan - Poets of the Night (Eli Nissan Remix)"
+        },
+        {
+          "time": 1728,
+          "timeLabel": "28:48",
+          "track": "@RelaxWithShaky - Desert Echoes: ( A Fusion of Arabic/Hebrew Vocal Techno & Serene Grooves)"
+        },
+        {
+          "time": 2028,
+          "timeLabel": "33:48",
+          "track": "Jonny Calypso - Teenager 2K15"
+        },
+        {
+          "time": 2196,
+          "timeLabel": "36:36",
+          "track": "Emrat - Meridian"
+        },
+        {
+          "time": 2448,
+          "timeLabel": "40:48",
+          "track": "Hraach - Pigments"
+        },
+        {
+          "time": 2616,
+          "timeLabel": "43:36",
+          "track": "Lavie Au Soleil & Oreiente - Suivi"
+        },
+        {
+          "time": 3156,
+          "timeLabel": "52:36",
+          "track": "Gaetano C & DePandis - Saw"
+        },
+        {
+          "time": 3240,
+          "timeLabel": "54:00",
+          "track": "Haft - Stardust"
+        },
+        {
+          "time": 3540,
+          "timeLabel": "59:00",
+          "track": "Dosem - All Locations (Edit)"
+        },
+        {
+          "time": 3720,
+          "timeLabel": "1:02:00",
+          "track": "Heaven inc - The Darkest Night"
+        },
+        {
+          "time": 4126,
+          "timeLabel": "1:08:46",
+          "track": "Golan Zocher, Gux Jimenez & Mango - Only a Shadow (Dowden Remix)"
+        },
+        {
+          "time": 4884,
+          "timeLabel": "1:21:24",
+          "track": "Hernan Cerbello - Between Mountains"
+        },
+        {
+          "time": 5208,
+          "timeLabel": "1:26:48",
+          "track": "Little Helper 341-2"
+        },
+        {
+          "time": 5364,
+          "timeLabel": "1:29:24",
+          "track": "Lifelike & Kris Menace - Discopolis"
+        },
+        {
+          "time": 5664,
+          "timeLabel": "1:34:24",
+          "track": "Thom Rich & Peter Makto - Falling for You (Peter Makto Remix)"
+        },
+        {
+          "time": 6024,
+          "timeLabel": "1:40:24",
+          "track": "Rich Curtis & Dowden - A Different World (Peter Makto Remix)"
+        },
+        {
+          "time": 6324,
+          "timeLabel": "1:45:24",
+          "track": "Boral Kibil & TVM - Mario (Peter Makto Remix)"
+        },
+        {
+          "time": 6708,
+          "timeLabel": "1:51:48",
+          "track": "Nihil Young & Less Hate - Visions"
+        }
+      ]
+    },
+    "4YKxr0e5h60": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-simply-city",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Dowden & Mazayr - Avalon"
+        },
+        {
+          "time": 384,
+          "timeLabel": "06:24",
+          "track": "Anton Borin (RU) & ARTN - JP Flowers (ARTN Remix)"
+        },
+        {
+          "time": 840,
+          "timeLabel": "14:00",
+          "track": "Tomas Dabarno & Manu Pavez - Noches De Verano"
+        },
+        {
+          "time": 1176,
+          "timeLabel": "19:36",
+          "track": "Jayy Vibes - Rising Sun (Juan Ibañez Remix)"
+        },
+        {
+          "time": 1632,
+          "timeLabel": "27:12",
+          "track": "Solis - Astraea"
+        },
+        {
+          "time": 1884,
+          "timeLabel": "31:24",
+          "track": "ANix JAy & Juan Ibanez - Crazy (Juan Ibanez Remix)"
+        },
+        {
+          "time": 2280,
+          "timeLabel": "38:00",
+          "track": "Volen Sentir & Makebo — Alchemist"
+        },
+        {
+          "time": 2676,
+          "timeLabel": "44:36",
+          "track": "Anton Make - Pilar (Extended Mix)"
+        },
+        {
+          "time": 3432,
+          "timeLabel": "57:12",
+          "track": "Marcos Barrios, Len Mora & Joaquin Postigo - Tribaile (Len Mora & Joaquin Postigo)"
+        },
+        {
+          "time": 3480,
+          "timeLabel": "58:00",
+          "track": "Brian David & Solis [US] - Voopret (Solis [US] Remix)"
+        },
+        {
+          "time": 3672,
+          "timeLabel": "1:01:12",
+          "track": "Marcos Barrios, Len Mora & Joaquin Postigo - Tribaile (Len Mora & Joaquin Postigo)"
+        },
+        {
+          "time": 4138,
+          "timeLabel": "1:08:58",
+          "track": "LOGGANN - Polygons"
+        },
+        {
+          "time": 4186,
+          "timeLabel": "1:09:46",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 4343,
+          "timeLabel": "1:12:23",
+          "track": "SolyMar & Megamen - All I Need"
+        },
+        {
+          "time": 4380,
+          "timeLabel": "1:13:00",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 4680,
+          "timeLabel": "1:18:00",
+          "track": "Madness Ba - Anywhere"
+        },
+        {
+          "time": 5784,
+          "timeLabel": "1:36:24",
+          "track": "Gai Barone - Fractals (Haft Extended Remix)"
+        },
+        {
+          "time": 6060,
+          "timeLabel": "1:41:00",
+          "track": "J Lauda - Lifeline (Hernan Cattaneo & Simply City Extended Remix)"
+        },
+        {
+          "time": 6576,
+          "timeLabel": "1:49:36",
+          "track": "Nat Monday & Jay Welsh - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 6912,
+          "timeLabel": "1:55:12",
+          "track": "Gesaffelstein - Control Movement"
+        },
+        {
+          "time": 7068,
+          "timeLabel": "1:57:48",
+          "track": "Kalletti Klub - Polarlicht (Drauf & Dran Remix)"
+        },
+        {
+          "time": 7116,
+          "timeLabel": "1:58:36",
+          "track": "Gesaffelstein - Control Movement"
+        }
+      ]
+    },
+    "bxkTEwwoijM": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/forty-cats-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 372,
+          "timeLabel": "06:12",
+          "track": "Yuvee - Cross Culture (Extended Mix)"
+        },
+        {
+          "time": 732,
+          "timeLabel": "12:12",
+          "track": "Steve Foulds - Vanishing Point Revisited (Alfonso Muchacho Remix)"
+        },
+        {
+          "time": 1008,
+          "timeLabel": "16:48",
+          "track": "Digital Mess & Forty Cats - Faraday Cage"
+        },
+        {
+          "time": 1404,
+          "timeLabel": "23:24",
+          "track": "Tato Seco - Boba Fett (Montw Remix)"
+        },
+        {
+          "time": 1692,
+          "timeLabel": "28:12",
+          "track": "Anton Make - Catollopa"
+        },
+        {
+          "time": 2052,
+          "timeLabel": "34:12",
+          "track": "Fjl - Multicore"
+        },
+        {
+          "time": 2292,
+          "timeLabel": "38:12",
+          "track": "Fran Garay - Devoto"
+        },
+        {
+          "time": 2616,
+          "timeLabel": "43:36",
+          "track": "Mr. Mojo (DE), MiekeJames & Hello Shadow - Spiro (Anton Make Extended Remix)"
+        },
+        {
+          "time": 2928,
+          "timeLabel": "48:48",
+          "track": "Masaaki & Anonimat - Behind Lies"
+        },
+        {
+          "time": 3336,
+          "timeLabel": "55:36",
+          "track": "Federico Epis - Xxv (Michael a Remix)"
+        },
+        {
+          "time": 3612,
+          "timeLabel": "1:00:12",
+          "track": "foglight - Secret Temple"
+        },
+        {
+          "time": 3924,
+          "timeLabel": "1:05:24",
+          "track": "Federico Epis - Beyond (Mixed)"
+        },
+        {
+          "time": 4380,
+          "timeLabel": "1:13:00",
+          "track": "Matt Oliver & Teclas - Closed Body"
+        },
+        {
+          "time": 4560,
+          "timeLabel": "1:16:00",
+          "track": "Forty Cats - Flashback (Chris Micali Extended Remix)"
+        },
+        {
+          "time": 5268,
+          "timeLabel": "1:27:48",
+          "track": "Digital Mess - Outlands"
+        },
+        {
+          "time": 5628,
+          "timeLabel": "1:33:48",
+          "track": "Montw - Contact"
+        },
+        {
+          "time": 5880,
+          "timeLabel": "1:38:00",
+          "track": "Forty Cats - Rotate (NO̶I̶Y̶S̶E PROJECT Remix)"
+        },
+        {
+          "time": 6264,
+          "timeLabel": "1:44:24",
+          "track": "Amháin & Covsky - Salamander (Juan Ibañez Remix)"
+        },
+        {
+          "time": 6612,
+          "timeLabel": "1:50:12",
+          "track": "Andre Moret - Endless Line (Andrés Moris 'The End' Remix)"
+        },
+        {
+          "time": 6864,
+          "timeLabel": "1:54:24",
+          "track": "Paul Thomas - Emotional Landscapes"
+        },
+        {
+          "time": 7176,
+          "timeLabel": "1:59:36",
+          "track": "Sunlounger - Lost (feat. Zara Taylor & Forty Cats) [Extended Mix]"
+        }
+      ]
+    },
+    "YguX93WEKbM": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/d-nox-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 360,
+          "timeLabel": "06:00",
+          "track": "Ezequiel Arias - Reanimation"
+        },
+        {
+          "time": 792,
+          "timeLabel": "13:12",
+          "track": "The DangerFeel Newbies - What Am I Here for? (Ndatl Vocal - Danny Krivit Edit)"
+        },
+        {
+          "time": 1464,
+          "timeLabel": "24:24",
+          "track": "D'nox & Andre Moret - Six"
+        },
+        {
+          "time": 1872,
+          "timeLabel": "31:12",
+          "track": "Kamilo Sanclemente & Andre Moret - Spectre (D-Nox & Beckers Extended Mix)"
+        },
+        {
+          "time": 2064,
+          "timeLabel": "34:24",
+          "track": "ZAC & Bhaskar - Inner Eye"
+        },
+        {
+          "time": 2448,
+          "timeLabel": "40:48",
+          "track": "Dosem - Heart Of Courage (Extended Mix)"
+        },
+        {
+          "time": 3024,
+          "timeLabel": "50:24",
+          "track": "Enamour - Zizzy"
+        },
+        {
+          "time": 3708,
+          "timeLabel": "1:01:48",
+          "track": "Bodyrox - Yeah Yeah (D Ramirez Vocal Radio Edit)"
+        },
+        {
+          "time": 3780,
+          "timeLabel": "1:03:00",
+          "track": "Max Blade - Rules Of Thoughts (André Moret Remix)"
+        },
+        {
+          "time": 3828,
+          "timeLabel": "1:03:48",
+          "track": "You Take My Hand (Extended Mix) - Tinlicker"
+        },
+        {
+          "time": 3888,
+          "timeLabel": "1:04:48",
+          "track": "Max Blade - Rules Of Thoughts (André Moret Remix)"
+        },
+        {
+          "time": 4126,
+          "timeLabel": "1:08:46",
+          "track": "RÜFÜS DU SOL - Music is Better (Mixed)"
+        },
+        {
+          "time": 4476,
+          "timeLabel": "1:14:36",
+          "track": "D'nox & Andre Moret - Shine"
+        },
+        {
+          "time": 4908,
+          "timeLabel": "1:21:48",
+          "track": "Ramiro Alvarez, Luciano Capomassi & Andre Moret - Obsidian (feat. Lucio Mancilla) [Andre Moret Remix]"
+        },
+        {
+          "time": 5160,
+          "timeLabel": "1:26:00",
+          "track": "Andre Moret - Generator (Extended Mix)"
+        },
+        {
+          "time": 5652,
+          "timeLabel": "1:34:12",
+          "track": "Solis [US] - Darshan (Extended Mix)"
+        },
+        {
+          "time": 5832,
+          "timeLabel": "1:37:12",
+          "track": "Gai Barone & Luke Brancaccio - Got to Get it Started (Michael A Remix)"
+        },
+        {
+          "time": 5856,
+          "timeLabel": "1:37:36",
+          "track": "Mike Rish - GT (Kasper Koman Remix)"
+        },
+        {
+          "time": 5868,
+          "timeLabel": "1:37:48",
+          "track": "Gai Barone & Luke Brancaccio - Got to Get it Started (Michael A Remix)"
+        },
+        {
+          "time": 5988,
+          "timeLabel": "1:39:48",
+          "track": "Mike Rish - GT (Kasper Koman Remix)"
+        },
+        {
+          "time": 6288,
+          "timeLabel": "1:44:48",
+          "track": "Rikfell, D'nox & Kamilo Sanclemente - Cold (D-Nox, Kamilo Sanclemente Remix)"
+        },
+        {
+          "time": 6612,
+          "timeLabel": "1:50:12",
+          "track": "D'nox & Elan Myles - Love It"
+        },
+        {
+          "time": 7164,
+          "timeLabel": "1:59:24",
+          "track": "Vintage Culture - Space (Mixed)"
+        },
+        {
+          "time": 7248,
+          "timeLabel": "2:00:48",
+          "track": "Mont Rouge & Sasson (FR) - War Cry"
+        }
+      ]
+    },
+    "-2yq74q_sI8": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-danny-bonnici",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Luke Chable & Danny Bonnici - Colours (Danny Bonnici Breaks Remix)"
+        },
+        {
+          "time": 384,
+          "timeLabel": "06:24",
+          "track": "Jamie Stevens - Unknown track of With You"
+        },
+        {
+          "time": 756,
+          "timeLabel": "12:36",
+          "track": "Freestylers - Happiness"
+        },
+        {
+          "time": 1116,
+          "timeLabel": "18:36",
+          "track": "OLING - Aves (Edit) [Mixed]"
+        },
+        {
+          "time": 1740,
+          "timeLabel": "29:00",
+          "track": "Dachshund - Distingt"
+        },
+        {
+          "time": 2016,
+          "timeLabel": "33:36",
+          "track": "Gai Barone - In This World"
+        },
+        {
+          "time": 2340,
+          "timeLabel": "39:00",
+          "track": "Patrice Bäumel & Cioz - Clair (Cioz Neapolis Remix)"
+        },
+        {
+          "time": 2580,
+          "timeLabel": "43:00",
+          "track": "Rhye - Black Rain (Âme Remix)"
+        },
+        {
+          "time": 3036,
+          "timeLabel": "50:36",
+          "track": "Quest & Dirty Fours - Bass Trap"
+        },
+        {
+          "time": 3228,
+          "timeLabel": "53:48",
+          "track": "Lello B. - L.O.V.E (Lello B Remix)"
+        },
+        {
+          "time": 3624,
+          "timeLabel": "1:00:24",
+          "track": "Paul Fakos - Sirens"
+        },
+        {
+          "time": 4090,
+          "timeLabel": "1:08:10",
+          "track": "Federico Epis & Danny Bonnici - Once Again (Danny Bonnici Remix)"
+        },
+        {
+          "time": 4355,
+          "timeLabel": "1:12:35",
+          "track": "George X - Uncensored Feeling"
+        },
+        {
+          "time": 5184,
+          "timeLabel": "1:26:24",
+          "track": "Austin Leeds Feat. Amalia L & Dirty Fours & DJ Amalia - Submarine (Original Mix)"
+        },
+        {
+          "time": 5424,
+          "timeLabel": "1:30:24",
+          "track": "Danny Bonnici - Silver Waters"
+        },
+        {
+          "time": 5724,
+          "timeLabel": "1:35:24",
+          "track": "Oniris - All Over Me"
+        },
+        {
+          "time": 6072,
+          "timeLabel": "1:41:12",
+          "track": "Danny Bonnici - Sweet Dreams"
+        },
+        {
+          "time": 6444,
+          "timeLabel": "1:47:24",
+          "track": "Danjo (ITA) - You've Got to Fly"
+        },
+        {
+          "time": 6816,
+          "timeLabel": "1:53:36",
+          "track": "Ivan Gough & Marc Edwards - Believe (Luke Chable's Bliss Abyss Remix)"
+        }
+      ]
+    },
+    "t7qBKhGadA0": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-martin-fredes",
+      "tracks": [
+        {
+          "time": 132,
+          "timeLabel": "02:12",
+          "track": "XAVI st - 31o32"
+        },
+        {
+          "time": 336,
+          "timeLabel": "05:36",
+          "track": "M.O.S. & Roger Martinez - Nanda (Roger Martinez Remix)"
+        },
+        {
+          "time": 648,
+          "timeLabel": "10:48",
+          "track": "Ekis Ekis & Juani Ramirez - Cosmological"
+        },
+        {
+          "time": 888,
+          "timeLabel": "14:48",
+          "track": "Rockka - Spinner (Leandro Murua Remix)"
+        },
+        {
+          "time": 1176,
+          "timeLabel": "19:36",
+          "track": "Solis [US] - Lumina (Extended Mix)"
+        },
+        {
+          "time": 1452,
+          "timeLabel": "24:12",
+          "track": "Rockka - Amnesia (Fuenka Remix)"
+        },
+        {
+          "time": 1668,
+          "timeLabel": "27:48",
+          "track": "J Lauda - Waves (Kebin Van Reeken Extended Remix)"
+        },
+        {
+          "time": 2028,
+          "timeLabel": "33:48",
+          "track": "Tomas Garcia - Iridescent"
+        },
+        {
+          "time": 2208,
+          "timeLabel": "36:48",
+          "track": "Lipa Tazzioli - Complex Society"
+        },
+        {
+          "time": 2424,
+          "timeLabel": "40:24",
+          "track": "Rikfell, D'nox & Kamilo Sanclemente - Cold (D-Nox, Kamilo Sanclemente Remix)"
+        },
+        {
+          "time": 3156,
+          "timeLabel": "52:36",
+          "track": "24 H - Full Control (Extended Mix)"
+        },
+        {
+          "time": 3264,
+          "timeLabel": "54:24",
+          "track": "Cyantist & Rob Hes - Fragments of Her (Radio Edit)"
+        }
+      ]
+    },
+    "GNhwvgmb7Ck": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/hicky-kalo-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Hicky & Kalo - Luminous Path (Makebo Remix)"
+        },
+        {
+          "time": 168,
+          "timeLabel": "02:48",
+          "track": "Anonimat & Basaar - Ocean Full of Life"
+        },
+        {
+          "time": 864,
+          "timeLabel": "14:24",
+          "track": "Nicolas Viana - Coral"
+        },
+        {
+          "time": 1152,
+          "timeLabel": "19:12",
+          "track": "Federico Monachesi & Nicolas Viana - Golden Flight"
+        },
+        {
+          "time": 1428,
+          "timeLabel": "23:48",
+          "track": "Night Life (Radio Edit)"
+        },
+        {
+          "time": 1524,
+          "timeLabel": "25:24",
+          "track": "Molac - Sacred Hoop"
+        },
+        {
+          "time": 2004,
+          "timeLabel": "33:24",
+          "track": "Trentemøller - Take Me Into Your Skin"
+        },
+        {
+          "time": 2292,
+          "timeLabel": "38:12",
+          "track": "Anonimat & Nicolas Viana - What It Takes (Extended Mix)"
+        },
+        {
+          "time": 2652,
+          "timeLabel": "44:12",
+          "track": "Greg Ochman - Belle"
+        },
+        {
+          "time": 2664,
+          "timeLabel": "44:24",
+          "track": "Anonimat & Nicolas Viana - What It Takes (Extended Mix)"
+        },
+        {
+          "time": 2676,
+          "timeLabel": "44:36",
+          "track": "Greg Ochman - Belle"
+        },
+        {
+          "time": 2700,
+          "timeLabel": "45:00",
+          "track": "Anonimat & Nicolas Viana - What It Takes (Extended Mix)"
+        },
+        {
+          "time": 2796,
+          "timeLabel": "46:36",
+          "track": "Greg Ochman - Belle"
+        },
+        {
+          "time": 2952,
+          "timeLabel": "49:12",
+          "track": "Barberio & Echo Daft - Tide (Extended Mix)"
+        },
+        {
+          "time": 5004,
+          "timeLabel": "1:23:24",
+          "track": "Jamie Stevens, Meeting Molly & Hicky & Kalo - Illusionist (Hicky & Kalo 'Stereo 6AM' Remix)"
+        },
+        {
+          "time": 5100,
+          "timeLabel": "1:25:00",
+          "track": "Donny Carr - Zenith"
+        },
+        {
+          "time": 5352,
+          "timeLabel": "1:29:12",
+          "track": "Nick Holder - Summer Daze"
+        },
+        {
+          "time": 6072,
+          "timeLabel": "1:41:12",
+          "track": "Huminal - Mountainside (Hicky & Kalo Remix)"
+        },
+        {
+          "time": 6324,
+          "timeLabel": "1:45:24",
+          "track": "Maezbi - Wonderland"
+        },
+        {
+          "time": 6636,
+          "timeLabel": "1:50:36",
+          "track": "Hernán Cattáneo & Hicky & Kalo - Distant Memories"
+        }
+      ]
+    },
+    "xFXy5Bfa2-Y": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-dj-ruby",
+      "tracks": [
+        {
+          "time": 48,
+          "timeLabel": "00:48",
+          "track": "Lavie Au Soleil - Beaute"
+        },
+        {
+          "time": 492,
+          "timeLabel": "08:12",
+          "track": "Jamie Stevens & Meeting Molly - Unknown track of Illusionist"
+        },
+        {
+          "time": 828,
+          "timeLabel": "13:48",
+          "track": "Chris Fortier & Neil Kolo - All I Got (Chris Fortier 20yr Dub)"
+        },
+        {
+          "time": 840,
+          "timeLabel": "14:00",
+          "track": "Luca Lozano & Mr. Ho - Different Circles (Nicson Remix)"
+        },
+        {
+          "time": 1608,
+          "timeLabel": "26:48",
+          "track": "Chris Fortier & Neil Kolo - All I Got (Chris Fortier 20yr Dub)"
+        },
+        {
+          "time": 1980,
+          "timeLabel": "33:00",
+          "track": "Ivan Lozano - Volantis"
+        },
+        {
+          "time": 2292,
+          "timeLabel": "38:12",
+          "track": "Little Helper 341-2"
+        },
+        {
+          "time": 2604,
+          "timeLabel": "43:24",
+          "track": "DJ Ruby - God Sigma"
+        },
+        {
+          "time": 3540,
+          "timeLabel": "59:00",
+          "track": "IGCIØ - Eternal"
+        },
+        {
+          "time": 3828,
+          "timeLabel": "1:03:48",
+          "track": "Cloaked - Hypervisor (Extended Mix)"
+        },
+        {
+          "time": 4114,
+          "timeLabel": "1:08:34",
+          "track": "Lean Robotti - Voodoo Man"
+        },
+        {
+          "time": 4896,
+          "timeLabel": "1:21:36",
+          "track": "Zuccasam - Rainmaker"
+        },
+        {
+          "time": 5556,
+          "timeLabel": "1:32:36",
+          "track": "DJ Ruby - Mazinga"
+        },
+        {
+          "time": 6648,
+          "timeLabel": "1:50:48",
+          "track": "Zairi Torrez - Trinity"
+        }
+      ]
     }
   },
   "soundcloud": {
@@ -3813,40 +6378,53 @@
       ]
     },
     "bodai": {
-      "source": "soundcloud_description",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/manual-music/manual-movement-october-2026",
       "tracks": [
         {
-          "track": "Depart - Rewind [Not Quite My Tempo Records]"
+          "time": 24,
+          "timeLabel": "00:24",
+          "track": "Depart - Rewind"
         },
         {
-          "track": "Omeria - All Around [Not Quite My Tempo Records]"
+          "time": 348,
+          "timeLabel": "05:48",
+          "track": "Unknown track of All Around -"
         },
         {
-          "track": "MALEN & STICX - All Around (Extended Mix) [CAMPHAUS]"
+          "time": 792,
+          "timeLabel": "13:12",
+          "track": "Madness Ba - Anywhere"
         },
         {
-          "track": "ID [AMITABHA]"
+          "time": 1020,
+          "timeLabel": "17:00",
+          "track": "Callecat & Bodai - The Balance of Being"
         },
         {
-          "track": "Callecat & Bodai - The Balance Of Being [Manual Music]"
+          "time": 1296,
+          "timeLabel": "21:36",
+          "track": "Abity & Bodai - Desire"
         },
         {
-          "track": "James Hype - Start The Dance (Extended Mix) [STEREOHYPE]"
+          "time": 1872,
+          "timeLabel": "31:12",
+          "track": "Ricordi & Henri (BR) - Give Me the Funk"
         },
         {
-          "track": "Ricordi & Henri (BR) - Give Me The Funk [RITIM]"
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Dosem - I Got You (Extended Mix)"
         },
         {
-          "track": "Dosem feat. SOHMI - Answer (Abdul Raeva Extended Remix) [Anjunadeep]"
+          "time": 2556,
+          "timeLabel": "42:36",
+          "track": "Redspace & Dj Meoz - Fly Agaric"
         },
         {
-          "track": "Dosem - I Got You (Extended Mix) [Anjunadeep]"
-        },
-        {
-          "track": "Redspace & DJ Meoz - Fly Agaric [MNL]"
-        },
-        {
-          "track": "Audible Thought - Upside Down (Astro Pleasure's Dub Edition) [Stone Seed]"
+          "time": 2976,
+          "timeLabel": "49:36",
+          "track": "Krankbrother - Dreamscape (Fort Romeau Remix)"
         }
       ]
     },
@@ -3886,42 +6464,67 @@
       ]
     },
     "budakid-vrznb": {
-      "source": "soundcloud_description",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/skorpio_ofc/skorpio-radio-show-by-budakid",
       "tracks": [
         {
+          "time": 0,
+          "timeLabel": "00:00",
           "track": "Budakid - Igls"
         },
         {
-          "track": "Re.you - Higher"
+          "time": 276,
+          "timeLabel": "04:36",
+          "track": "Re.You - Higher (Radio Edit)"
         },
         {
+          "time": 444,
+          "timeLabel": "07:24",
           "track": "Applescal - Take Me Back"
         },
         {
-          "track": "Sasha - Hollow Sun"
+          "time": 720,
+          "timeLabel": "12:00",
+          "track": "Sasha - Hollow Sun 24"
         },
         {
+          "time": 1056,
+          "timeLabel": "17:36",
           "track": "Ian O'Donovan - Equinox"
         },
         {
+          "time": 1380,
+          "timeLabel": "23:00",
           "track": "Budakid - Chromium"
         },
         {
+          "time": 1716,
+          "timeLabel": "28:36",
           "track": "OLING - Motor"
         },
         {
+          "time": 1968,
+          "timeLabel": "32:48",
           "track": "Cinthie - Diva"
         },
         {
+          "time": 2232,
+          "timeLabel": "37:12",
           "track": "Wally Lopez - Two Full Moons"
         },
         {
-          "track": "Ben Summers - It Ain't Right (Barone Closing Times Remix)"
+          "time": 2568,
+          "timeLabel": "42:48",
+          "track": "Ben Summers - It Ain't Right (Gai Barone Closing Times Remix)"
         },
         {
+          "time": 3012,
+          "timeLabel": "50:12",
           "track": "Budakid - Tannenheim"
         },
         {
+          "time": 3312,
+          "timeLabel": "55:12",
           "track": "Lake Turner - Centre"
         }
       ]
@@ -3971,94 +6574,133 @@
       ]
     },
     "dj-ruby": {
-      "source": "soundcloud_description",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/djruby/live_terrace_sp_brazil",
       "tracks": [
         {
-          "track": "Meeting Molly, Maze 28 - Oceans in Between (Maze 28 Pres. Futura City Rework)"
+          "time": 600,
+          "timeLabel": "10:00",
+          "track": "Sinan Arsan - Unknown track of Vigilant"
         },
         {
-          "track": "Benja Molina, Gorkiz - Pushing"
+          "time": 864,
+          "timeLabel": "14:24",
+          "track": "Influence - 300"
         },
         {
-          "track": "Sinan Arsan - Vigilant (Bacco (BR) remix)"
+          "time": 876,
+          "timeLabel": "14:36",
+          "track": "Madness Ba - Anywhere"
         },
         {
-          "track": "INFLUENCE (IN) - 300"
+          "time": 912,
+          "timeLabel": "15:12",
+          "track": "Influence - 300"
         },
         {
-          "track": "Foglight - Gridlock"
+          "time": 1080,
+          "timeLabel": "18:00",
+          "track": "Madness Ba - Anywhere"
         },
         {
-          "track": "Praise (BR) - Mavie"
+          "time": 1308,
+          "timeLabel": "21:48",
+          "track": "foglight - Gridlock"
         },
         {
-          "track": "INFLUENCE (IN) - Reach Out"
+          "time": 1764,
+          "timeLabel": "29:24",
+          "track": "Influence - Reach Out"
         },
         {
-          "track": "Dhany g and Hayan (PK) - ID"
+          "time": 2220,
+          "timeLabel": "37:00",
+          "track": "Morgan Page - The Longest Road (feat. Lissie) [Deadmau5 Remix] [Mixed]"
         },
         {
-          "track": "Luke Santos - I Am Human (Kasper Koman & Alex O Rion Remix)"
+          "time": 2592,
+          "timeLabel": "43:12",
+          "track": "Kasey Taylor & Amega - Impressions (GMJ & Matter Remix)"
         },
         {
-          "track": "Kasey Taylor feat. Amega - Impressions (GMJ & Matter Remix)"
+          "time": 2952,
+          "timeLabel": "49:12",
+          "track": "Dj At - Undisturbed"
         },
         {
-          "track": "Soney - Forbidden Voices"
+          "time": 3108,
+          "timeLabel": "51:48",
+          "track": "Rob Rhythm - My Bed (Keyapella) [feat. DH]"
         },
         {
-          "track": "Yohai Mor - Keep It Dark"
-        },
-        {
-          "track": "MakhmuriaN - Burning Man"
-        },
-        {
+          "time": 3696,
+          "timeLabel": "1:01:36",
           "track": "Deepfire - Cosmic Dreamscape"
         },
         {
-          "track": "Carla Cimino - Undone"
+          "time": 4018,
+          "timeLabel": "1:06:58",
+          "track": "Carla Cimino - Halara"
         },
         {
-          "track": "Kyotto - Angry AI"
+          "time": 4380,
+          "timeLabel": "1:13:00",
+          "track": "KYOTTO - Angry AI"
         },
         {
-          "track": "Martin Di Sciascia - Stoned"
+          "time": 4704,
+          "timeLabel": "1:18:24",
+          "track": "Carl Cox - I Want You (Forever) [Josh Butler Remix - Mixed]"
         },
         {
-          "track": "CHIRUKA - Town of Zoonar"
+          "time": 4800,
+          "timeLabel": "1:20:00",
+          "track": "Martin Di Sciascio - Stoned"
         },
         {
+          "time": 5472,
+          "timeLabel": "1:31:12",
           "track": "Gero Pellizzon - Faze Out"
         },
         {
+          "time": 5772,
+          "timeLabel": "1:36:12",
           "track": "Pierre Sebastiano - Duende (K Loveski Remix)"
         },
         {
-          "track": "ANix JAy, Noise Generation - Impact 21 (Rivvo Remix)"
+          "time": 6060,
+          "timeLabel": "1:41:00",
+          "track": "ANix JAy & Noise Generation - Impact 21 (Rivvo Remix)"
         },
         {
-          "track": "Dove City - Purple & White (Zuccasam Remix)"
+          "time": 6336,
+          "timeLabel": "1:45:36",
+          "track": "Dove City - Purple & White (Zuccasam)"
         },
         {
+          "time": 6852,
+          "timeLabel": "1:54:12",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 6912,
+          "timeLabel": "1:55:12",
           "track": "Zuccasam - Feeling Twisted"
         },
         {
-          "track": "Melodiam (AR) - Words are Weapons"
+          "time": 6984,
+          "timeLabel": "1:56:24",
+          "track": "Andy Compton - That Acid Track"
         },
         {
-          "track": "Gux Jimenez , Juan Diazo, Orly Peñata - Near & Far"
+          "time": 8087,
+          "timeLabel": "2:14:47",
+          "track": "Love Decade - So Real (Massive Mix)"
         },
         {
-          "track": "Chanu - Ilsusion"
-        },
-        {
-          "track": "Haen - Is This Jazz (André Moret Remix)"
-        },
-        {
-          "track": "Guy J - In Oblivion (Will DeKeizer Interpretation Remix)"
-        },
-        {
-          "track": "Sasha - Bloodlock (DJ Ruby Remix)"
+          "time": 8940,
+          "timeLabel": "2:29:00",
+          "track": "Anti-Slam & W.E.A.P.O.N. - Bang (Live)"
         }
       ]
     },
@@ -4586,82 +7228,113 @@
       ]
     },
     "niki-sadeki": {
-      "source": "soundcloud_description",
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/nikisadeki/niki-sadeki-fusion-festival-2024-palapa-stage",
       "tracks": [
         {
-          "track": "Fernando Olaya - Morphosis"
+          "time": 93,
+          "timeLabel": "01:33",
+          "track": "Apollo"
         },
         {
-          "track": "Xinobi & Margarida Encarnação - Amor Cego (Chambord Remix)"
+          "time": 362,
+          "timeLabel": "06:02",
+          "track": "Xinobi - Amor Cego (Chambord Remix)"
         },
         {
-          "track": "Reset Robot - High Note"
+          "time": 743,
+          "timeLabel": "12:23",
+          "track": "Pryda - Animal"
         },
         {
-          "track": "Cipy - Let’s Try Different"
+          "time": 941,
+          "timeLabel": "15:41",
+          "track": "Cipy - Let's Try Different"
         },
         {
+          "time": 1163,
+          "timeLabel": "19:23",
           "track": "Kon Faber - Vortex"
         },
         {
+          "time": 1556,
+          "timeLabel": "25:56",
           "track": "Althoff - Neblina"
         },
         {
+          "time": 1805,
+          "timeLabel": "30:05",
           "track": "Frankey - Sing"
         },
         {
-          "track": "ReiRei & Minoas Cirillo - Alf Youm"
+          "time": 2146,
+          "timeLabel": "35:46",
+          "track": "REIREI & Minoas Cirillo - Alf Youm"
         },
         {
-          "track": "Althoff & Ivan Pugliares - The Drums"
+          "time": 2617,
+          "timeLabel": "43:37",
+          "track": "Find U | Siamese Records - Disfreq"
         },
         {
-          "track": "SHARE - Bubbles"
-        },
-        {
-          "track": "Arutani feat. AVEM - ID"
-        },
-        {
+          "time": 3090,
+          "timeLabel": "51:30",
           "track": "Manucho - Mazuma"
         },
         {
-          "track": "Daniel Helmstedt - Shadows"
+          "time": 3470,
+          "timeLabel": "57:50",
+          "track": "Offshore (Extended Mix) [house] - Armin van Buuren & AVIRA vs. Chicane"
         },
         {
-          "track": "Manucho - Idea Reset"
+          "time": 3854,
+          "timeLabel": "1:04:14",
+          "track": "Dan Bay & Chill Sander - JeBoDa (feat. Between Machines) [Kon Faber Remix]"
         },
         {
-          "track": "Dan Bay - JeBoDa (Kon Faber Remix)"
+          "time": 4149,
+          "timeLabel": "1:09:09",
+          "track": "REIREI & Minoas Cirillo - Cairo"
         },
         {
-          "track": "ReiRei & Minoas Cirillo - Cairo"
+          "time": 4247,
+          "timeLabel": "1:10:47",
+          "track": "Always The Same Eyes (Andres Luque Remix) - Erre"
         },
         {
-          "track": "Moraze - Cobo"
+          "time": 4319,
+          "timeLabel": "1:11:59",
+          "track": "Moraze - Unknown track of Cobo"
         },
         {
-          "track": "Colle - Something to Believe"
+          "time": 4595,
+          "timeLabel": "1:16:35",
+          "track": "Collé - Something to Believe"
         },
         {
-          "track": "Henri Bergman - Vision"
+          "time": 4846,
+          "timeLabel": "1:20:46",
+          "track": "Henri Bergmann - Vision"
         },
         {
-          "track": "Manucho - Uni"
+          "time": 5140,
+          "timeLabel": "1:25:40",
+          "track": "Animal - Pryda"
         },
         {
-          "track": "HunterGame - New Moon"
+          "time": 5337,
+          "timeLabel": "1:28:57",
+          "track": "Apollo"
         },
         {
-          "track": "Afar - The Trap (Patrice Bäumel Remix)"
+          "time": 5760,
+          "timeLabel": "1:36:00",
+          "track": "A-f-a-r - The Trap (Patrice Bäumel's Closer Remix)"
         },
         {
-          "track": "Abrao, Ayala (IT) - Mente Delira (Musumeci Remix)"
-        },
-        {
-          "track": "Niki Sadeki - El Ganzo"
-        },
-        {
-          "track": "REj x Niki Sadeki - Normality"
+          "time": 6148,
+          "timeLabel": "1:42:28",
+          "track": "Ayala & Abrão - Unknown track of A Mente Delira"
         }
       ]
     },
@@ -5143,6 +7816,2015 @@
         },
         {
           "track": "Ric Niels – ID"
+        }
+      ]
+    },
+    "anthony-pappa": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/balance-extra-anthony-pappa-20-years-of-balance-006",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Circulation - Eos"
+        },
+        {
+          "time": 300,
+          "timeLabel": "05:00",
+          "track": "Static Guru - Endless Cycles (Muzvio Remix)"
+        },
+        {
+          "time": 492,
+          "timeLabel": "08:12",
+          "track": "Zero Ocho - Sins"
+        },
+        {
+          "time": 774,
+          "timeLabel": "12:54",
+          "track": "Brent Lawson - Sonic Horizons (Framewerk Remix)"
+        },
+        {
+          "time": 1049,
+          "timeLabel": "17:29",
+          "track": "Matteo Bruscagin & Angelmoon & Visnadi - Rain (feat. Danny Losito) (Framewerk Rewerk)"
+        },
+        {
+          "time": 1248,
+          "timeLabel": "20:48",
+          "track": "Motor"
+        },
+        {
+          "time": 1392,
+          "timeLabel": "23:12",
+          "track": "Gai Barone - Unknown track of Via Fermi ( feat . Giancly Nativo )"
+        },
+        {
+          "time": 1656,
+          "timeLabel": "27:36",
+          "track": "Wolfframm - Control"
+        },
+        {
+          "time": 2112,
+          "timeLabel": "35:12",
+          "track": "James Beetham & Bill Hunter - Blindsight (Fourthstate Remix)"
+        },
+        {
+          "time": 2340,
+          "timeLabel": "39:00",
+          "track": "Four Candles - Two Birds"
+        },
+        {
+          "time": 2664,
+          "timeLabel": "44:24",
+          "track": "Denis Kenzo - Call My Name"
+        },
+        {
+          "time": 3048,
+          "timeLabel": "50:48",
+          "track": "Soulfinder - Snow Leopard (Framewerk Remix)"
+        },
+        {
+          "time": 3312,
+          "timeLabel": "55:12",
+          "track": "FOTN & Yeadon - La Danza (Extended Mix)"
+        },
+        {
+          "time": 3696,
+          "timeLabel": "1:01:36",
+          "track": "Circulation - Viking Rodeo"
+        },
+        {
+          "time": 3888,
+          "timeLabel": "1:04:48",
+          "track": "Sean Harvey - Spacialised"
+        },
+        {
+          "time": 4223,
+          "timeLabel": "1:10:23",
+          "track": "Essco - Jah"
+        },
+        {
+          "time": 4572,
+          "timeLabel": "1:16:12",
+          "track": "Zankee Gulati - Mind Opener"
+        },
+        {
+          "time": 5028,
+          "timeLabel": "1:23:48",
+          "track": "Kamilo Sanclemente & Sebastian Valencia ( COL ) - Unknown track of"
+        },
+        {
+          "time": 5520,
+          "timeLabel": "1:32:00",
+          "track": "Cristoph, Pete Tong & Paul Rogers - Where's the Music Gone"
+        },
+        {
+          "time": 5916,
+          "timeLabel": "1:38:36",
+          "track": "Punknown - Fall in Luv"
+        },
+        {
+          "time": 6000,
+          "timeLabel": "1:40:00",
+          "track": "JPA - Stand For (feat. Kate Watts)"
+        },
+        {
+          "time": 6312,
+          "timeLabel": "1:45:12",
+          "track": "Sasha - Belfunk"
+        },
+        {
+          "time": 6420,
+          "timeLabel": "1:47:00",
+          "track": "Sasha & Sentre - Glastacy (Extended)"
+        }
+      ]
+    },
+    "cid-inc": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/cid-inc/lost-found-echos-presents-cid-inc-020520",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "The World Doesn't Care - ~-(_DΔZED MΔRROW_)-~ / Dazed Marrow"
+        },
+        {
+          "time": 240,
+          "timeLabel": "04:00",
+          "track": "Hermanez & Eran Aviner - Storyteller"
+        },
+        {
+          "time": 588,
+          "timeLabel": "09:48",
+          "track": "Garance & Qlons - Ice Motion"
+        },
+        {
+          "time": 684,
+          "timeLabel": "11:24",
+          "track": "Donny Carr - Merlin's Oath (GMJ & Matter Remix)"
+        },
+        {
+          "time": 948,
+          "timeLabel": "15:48",
+          "track": "Alex O'Rion - Around Us"
+        },
+        {
+          "time": 1176,
+          "timeLabel": "19:36",
+          "track": "Weird Sounding Dude - Embarkment"
+        },
+        {
+          "time": 1572,
+          "timeLabel": "26:12",
+          "track": "Ezequiel Arias & Artfaq - Varial"
+        },
+        {
+          "time": 1788,
+          "timeLabel": "29:48",
+          "track": "Antrim & Interaxxis - Isolation"
+        },
+        {
+          "time": 2160,
+          "timeLabel": "36:00",
+          "track": "D'nox & Beckers - Bitter Rain (Cid Inc Remix)"
+        },
+        {
+          "time": 2412,
+          "timeLabel": "40:12",
+          "track": "Foals - Late Night"
+        },
+        {
+          "time": 2496,
+          "timeLabel": "41:36",
+          "track": "2hz - Modest (Remastered)"
+        },
+        {
+          "time": 2544,
+          "timeLabel": "42:24",
+          "track": "Kamilo Sanclemente & David Barragan - Unknown track of"
+        },
+        {
+          "time": 2760,
+          "timeLabel": "46:00",
+          "track": "Томас Шумахер & Victor Ruiz - Apollo"
+        },
+        {
+          "time": 2964,
+          "timeLabel": "49:24",
+          "track": "Cid Inc. & ORSEN - A Blessing in Disguise"
+        },
+        {
+          "time": 3108,
+          "timeLabel": "51:48",
+          "track": "Tinlicker & Robert Miles - Children (Edit Mix)"
+        },
+        {
+          "time": 3216,
+          "timeLabel": "53:36",
+          "track": "Cid Inc. & ORSEN - A Blessing in Disguise"
+        },
+        {
+          "time": 3384,
+          "timeLabel": "56:24",
+          "track": "Cid Inc. & Dmitry Molosh - Impending Storm"
+        },
+        {
+          "time": 3540,
+          "timeLabel": "59:00",
+          "track": "Sudhaus & The Wash - Meridian"
+        },
+        {
+          "time": 3744,
+          "timeLabel": "1:02:24",
+          "track": "Emi Galvan - Crabo"
+        },
+        {
+          "time": 4223,
+          "timeLabel": "1:10:23",
+          "track": "Ezequiel Arias & Artfaq - Duality"
+        },
+        {
+          "time": 4271,
+          "timeLabel": "1:11:11",
+          "track": "Can You Feel The Night feat  Sauli Harper (One Opinion Remix) - Munir Amastha, Sauli Harper"
+        },
+        {
+          "time": 4343,
+          "timeLabel": "1:12:23",
+          "track": "Kamilo Sanclemente & Dabeat - Magma"
+        },
+        {
+          "time": 4596,
+          "timeLabel": "1:16:36",
+          "track": "Michael & Levan & Stiven Rivic - Dangerous"
+        },
+        {
+          "time": 5280,
+          "timeLabel": "1:28:00",
+          "track": "The Beloved - Sweet Harmony (Northern People Remix - Cid Inc. Re-Edit)"
+        },
+        {
+          "time": 5772,
+          "timeLabel": "1:36:12",
+          "track": "Parov Stelar - Gringo"
+        },
+        {
+          "time": 5868,
+          "timeLabel": "1:37:48",
+          "track": "Michael A - Shade of Purple"
+        },
+        {
+          "time": 6156,
+          "timeLabel": "1:42:36",
+          "track": "Weska - Don't Leave"
+        }
+      ]
+    },
+    "eelke-kleijn": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/eelke-kleijn-live-from-balance-croatia-2025",
+      "tracks": [
+        {
+          "time": 48,
+          "timeLabel": "00:48",
+          "track": "VORTEX - Circuit (Set Live)"
+        },
+        {
+          "time": 420,
+          "timeLabel": "07:00",
+          "track": "Tim Engelhardt - Don't Stop"
+        },
+        {
+          "time": 672,
+          "timeLabel": "11:12",
+          "track": "Tomash Kofa - FZV"
+        },
+        {
+          "time": 900,
+          "timeLabel": "15:00",
+          "track": "Ezequiel Arias & Durante - Dream Controller"
+        },
+        {
+          "time": 1308,
+          "timeLabel": "21:48",
+          "track": "Eelke Kleijn - Rauwdouwer"
+        },
+        {
+          "time": 1512,
+          "timeLabel": "25:12",
+          "track": "Franky Wah - Off The Wall (feat. Kuuda) [Mixed]"
+        },
+        {
+          "time": 1884,
+          "timeLabel": "31:24",
+          "track": "Doorly & Hauswerks - The Illusionist"
+        },
+        {
+          "time": 2040,
+          "timeLabel": "34:00",
+          "track": "Tinlicker & Robert Miles - Children (Edit Mix)"
+        },
+        {
+          "time": 2160,
+          "timeLabel": "36:00",
+          "track": "David Guetta & Cedric Gervais - A Better World (Cedric Gervais & Alexander Orue Remix)"
+        },
+        {
+          "time": 2352,
+          "timeLabel": "39:12",
+          "track": "Lloyd Barwood - Into the Portal (Extended Mix)"
+        },
+        {
+          "time": 2700,
+          "timeLabel": "45:00",
+          "track": "Tinlicker & Robert Miles - Unknown track of Children ( )"
+        },
+        {
+          "time": 2916,
+          "timeLabel": "48:36",
+          "track": "Fahlberg - My Confusion"
+        },
+        {
+          "time": 3120,
+          "timeLabel": "52:00",
+          "track": "Eelke Kleijn - Beg You (feat. Leo Wood) [DC Club Mix]"
+        },
+        {
+          "time": 3492,
+          "timeLabel": "58:12",
+          "track": "Kaz James - Rocker In The Disco (Extended)"
+        },
+        {
+          "time": 3840,
+          "timeLabel": "1:04:00",
+          "track": "Acrobat & Vakabular - High Heat"
+        },
+        {
+          "time": 4162,
+          "timeLabel": "1:09:22",
+          "track": "Albuquerque - Permission"
+        },
+        {
+          "time": 4644,
+          "timeLabel": "1:17:24",
+          "track": "Joe Mesmar - Born Free"
+        },
+        {
+          "time": 4728,
+          "timeLabel": "1:18:48",
+          "track": "Eelke Kleijn - Levensgenieter"
+        },
+        {
+          "time": 5064,
+          "timeLabel": "1:24:24",
+          "track": "Javi Colors & Oscar Mula - Unknown track of Keep Movin On -"
+        },
+        {
+          "time": 5256,
+          "timeLabel": "1:27:36",
+          "track": "Yöurr - Grit and Grind (Thodoris Triantafillou Remix)"
+        },
+        {
+          "time": 5664,
+          "timeLabel": "1:34:24",
+          "track": "Alexander Delanois - Bits and Pieces"
+        },
+        {
+          "time": 6132,
+          "timeLabel": "1:42:12",
+          "track": "Eelke Kleijn - Stranger's Town (feat. ZOE ASKA) [Lost Strings Version]"
+        },
+        {
+          "time": 6456,
+          "timeLabel": "1:47:36",
+          "track": "Enamour - Hippy Flip (Extended)"
+        },
+        {
+          "time": 6792,
+          "timeLabel": "1:53:12",
+          "track": "Dosem - Sunsetter"
+        },
+        {
+          "time": 6912,
+          "timeLabel": "1:55:12",
+          "track": "Axwell - Feel the Vibe (Mixed)"
+        },
+        {
+          "time": 7020,
+          "timeLabel": "1:57:00",
+          "track": "Toca me (Inpetto 2008 remix) HIGH DEFINITION - Fragma"
+        }
+      ]
+    },
+    "eli-nissan": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/eli-nissan-live-balance-croatia",
+      "tracks": [
+        {
+          "time": 204,
+          "timeLabel": "03:24",
+          "track": "Eli Nissan - Hedonism"
+        },
+        {
+          "time": 504,
+          "timeLabel": "08:24",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 996,
+          "timeLabel": "16:36",
+          "track": "DJ Abyss - Only This Time (Edit)"
+        },
+        {
+          "time": 1092,
+          "timeLabel": "18:12",
+          "track": "Kevin Yair & Gero Pellizzon - Airport (Gero Pellizzon Remix)"
+        },
+        {
+          "time": 1824,
+          "timeLabel": "30:24",
+          "track": "Roy Rosenfeld - Seven Three Eight"
+        },
+        {
+          "time": 2088,
+          "timeLabel": "34:48",
+          "track": "Eli Nissan - Limbo (Audio Junkies Remix)"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Eli Nissan - Euphoria"
+        },
+        {
+          "time": 2952,
+          "timeLabel": "49:12",
+          "track": "Eli Nissan & Emi Galvan - Northern Star"
+        },
+        {
+          "time": 3300,
+          "timeLabel": "55:00",
+          "track": "Eli Nissan - Karnaval"
+        },
+        {
+          "time": 3768,
+          "timeLabel": "1:02:48",
+          "track": "Lopez - Giorgio (Ibiza Club Mix)"
+        },
+        {
+          "time": 4680,
+          "timeLabel": "1:18:00",
+          "track": "Eli Nissan & Emi Galvan - Padua"
+        },
+        {
+          "time": 5076,
+          "timeLabel": "1:24:36",
+          "track": "Jesuan M - Mambo"
+        },
+        {
+          "time": 5436,
+          "timeLabel": "1:30:36",
+          "track": "Makebo - Your Voice (Mixed)"
+        },
+        {
+          "time": 5712,
+          "timeLabel": "1:35:12",
+          "track": "Eli Nissan - Insanity"
+        },
+        {
+          "time": 6036,
+          "timeLabel": "1:40:36",
+          "track": "Gorge - Tiago"
+        },
+        {
+          "time": 6360,
+          "timeLabel": "1:46:00",
+          "track": "Kölsch - Unknown track of All That Matters ( feat . Troels Abrahamsen )"
+        },
+        {
+          "time": 6768,
+          "timeLabel": "1:52:48",
+          "track": "Eli Nissan - Empty Sky"
+        }
+      ]
+    },
+    "greg-wilson": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/gregwilson/roller-rink-we-out-here",
+      "tracks": [
+        {
+          "time": 36,
+          "timeLabel": "00:36",
+          "track": "J.B Boogie & C. Da Afro - Spaced Disco"
+        },
+        {
+          "time": 372,
+          "timeLabel": "06:12",
+          "track": "Unknown track of Walk -"
+        },
+        {
+          "time": 756,
+          "timeLabel": "12:36",
+          "track": "Neşe Karaböcek - Yali Yali (Todd Terje Edit)"
+        },
+        {
+          "time": 1140,
+          "timeLabel": "19:00",
+          "track": "Shocking Blue - Love Buzz"
+        },
+        {
+          "time": 1572,
+          "timeLabel": "26:12",
+          "track": "Kool & The Gang - Unknown track of Open Sesame"
+        },
+        {
+          "time": 1872,
+          "timeLabel": "31:12",
+          "track": "The Winners - Get Ready for the Future"
+        },
+        {
+          "time": 2532,
+          "timeLabel": "42:12",
+          "track": "James Ingram - Yah Mo B There"
+        },
+        {
+          "time": 2856,
+          "timeLabel": "47:36",
+          "track": "Jee - - Unknown track of K"
+        },
+        {
+          "time": 3312,
+          "timeLabel": "55:12",
+          "track": "Disco Incorporated - That Soul Feeling (Funky Disco Mix)"
+        },
+        {
+          "time": 3396,
+          "timeLabel": "56:36",
+          "track": "Modesti - Stereo Love"
+        },
+        {
+          "time": 3672,
+          "timeLabel": "1:01:12",
+          "track": "Björk - Big Time Sensuality"
+        },
+        {
+          "time": 3970,
+          "timeLabel": "1:06:10",
+          "track": "Sadistic Mika Band - Silver Child"
+        },
+        {
+          "time": 4560,
+          "timeLabel": "1:16:00",
+          "track": "Blue Feathers - Let's Funk Tonight (Original Extended)"
+        },
+        {
+          "time": 4788,
+          "timeLabel": "1:19:48",
+          "track": "Solanar - Let's Go"
+        },
+        {
+          "time": 5160,
+          "timeLabel": "1:26:00",
+          "track": "Idris Muhammad - Could Heaven Ever Be Like This"
+        },
+        {
+          "time": 5640,
+          "timeLabel": "1:34:00",
+          "track": "Schmoov! - Destination"
+        },
+        {
+          "time": 6024,
+          "timeLabel": "1:40:24",
+          "track": "Crooked Man - Don't Leave Me This Way (Extended Mix)"
+        },
+        {
+          "time": 6420,
+          "timeLabel": "1:47:00",
+          "track": "Atmosfear - Dancing in Outer Space"
+        },
+        {
+          "time": 6840,
+          "timeLabel": "1:54:00",
+          "track": "Harry Thumann - Underwater Original Version 1979"
+        }
+      ]
+    },
+    "guy-j": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/guy-j/guy-j-may-into-the-rhythm-mix",
+      "tracks": [
+        {
+          "time": 48,
+          "timeLabel": "00:48",
+          "track": "Miguel Matoz & Westseven - Brainchild (Mono Electric Orchestra Ambient Mix)"
+        },
+        {
+          "time": 396,
+          "timeLabel": "06:36",
+          "track": "Pantha du Prince - Heaven Is Where You Are (Dave DK Remix)"
+        },
+        {
+          "time": 636,
+          "timeLabel": "10:36",
+          "track": "Arodes & Fahlberg - She Asked Me to Dance (Extended Mix)"
+        },
+        {
+          "time": 984,
+          "timeLabel": "16:24",
+          "track": "Mike Rish - Shokl"
+        },
+        {
+          "time": 1308,
+          "timeLabel": "21:48",
+          "track": "Roger Martinez - Shunyata"
+        },
+        {
+          "time": 1320,
+          "timeLabel": "22:00",
+          "track": "Mike Rish - Shokl"
+        },
+        {
+          "time": 1332,
+          "timeLabel": "22:12",
+          "track": "Roger Martinez - Shunyata"
+        },
+        {
+          "time": 1560,
+          "timeLabel": "26:00",
+          "track": "Mike Rish - Shokl"
+        },
+        {
+          "time": 1836,
+          "timeLabel": "30:36",
+          "track": "Ellroy - That Was Patricia"
+        },
+        {
+          "time": 2088,
+          "timeLabel": "34:48",
+          "track": "Mike Rish - Shokl"
+        },
+        {
+          "time": 2100,
+          "timeLabel": "35:00",
+          "track": "Ellroy - That Was Patricia"
+        },
+        {
+          "time": 2148,
+          "timeLabel": "35:48",
+          "track": "Mike Rish - Shokl"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Fjl - Rare Wizards"
+        },
+        {
+          "time": 2544,
+          "timeLabel": "42:24",
+          "track": "Kebin van Reeken - Monster"
+        },
+        {
+          "time": 2916,
+          "timeLabel": "48:36",
+          "track": "Chicola - Samerano"
+        },
+        {
+          "time": 3192,
+          "timeLabel": "53:12",
+          "track": "Blomfelt - An Ending"
+        }
+      ]
+    },
+    "guy-mantzur": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/balance-croatia-037-guy-mantzur",
+      "tracks": [
+        {
+          "time": 660,
+          "timeLabel": "11:00",
+          "track": "Greg Ochman - Gravitate"
+        },
+        {
+          "time": 1308,
+          "timeLabel": "21:48",
+          "track": "Paperclip People - Throw (Slam's RTM Remix)"
+        },
+        {
+          "time": 1752,
+          "timeLabel": "29:12",
+          "track": "Alex O'Rion - Lucida"
+        },
+        {
+          "time": 2088,
+          "timeLabel": "34:48",
+          "track": "Sinca & Monblaire - Don't Depend"
+        },
+        {
+          "time": 2568,
+          "timeLabel": "42:48",
+          "track": "Jay Welsh & Nat Monday - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 2580,
+          "timeLabel": "43:00",
+          "track": "Nat Monday - Waiting (John Creamer & Stephane K Remix)"
+        },
+        {
+          "time": 2592,
+          "timeLabel": "43:12",
+          "track": "Jay Welsh & Nat Monday - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 2604,
+          "timeLabel": "43:24",
+          "track": "Nat Monday - Waiting (John Creamer & Stephane K Remix)"
+        },
+        {
+          "time": 2628,
+          "timeLabel": "43:48",
+          "track": "Jay Welsh & Nat Monday - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 2664,
+          "timeLabel": "44:24",
+          "track": "Nat Monday - Waiting (John Creamer & Stephane K Remix)"
+        },
+        {
+          "time": 2676,
+          "timeLabel": "44:36",
+          "track": "Jay Welsh & Nat Monday - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 2688,
+          "timeLabel": "44:48",
+          "track": "Nat Monday - Waiting (John Creamer & Stephane K Remix)"
+        },
+        {
+          "time": 3156,
+          "timeLabel": "52:36",
+          "track": "Jerome Isma-Ae - Baharat (Ruben Karapetyan Remix)"
+        },
+        {
+          "time": 3360,
+          "timeLabel": "56:00",
+          "track": "Tomash Kofa - FZV"
+        },
+        {
+          "time": 4066,
+          "timeLabel": "1:07:46",
+          "track": "Kölsch & Neon Capital - KIDS (Undercatt Remix)"
+        }
+      ]
+    },
+    "hernan-cattaneo": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/hernan-cattaneo-live-balance-croatia",
+      "tracks": [
+        {
+          "time": 72,
+          "timeLabel": "01:12",
+          "track": "AJ Cotton - Life Decisions"
+        },
+        {
+          "time": 660,
+          "timeLabel": "11:00",
+          "track": "Ash Mellor & Steve Fokas - Back in Love (Steve Fokas Remix)"
+        },
+        {
+          "time": 972,
+          "timeLabel": "16:12",
+          "track": "Kamilo Sanclemente & Mauro Aguirre - Goldes Eyes"
+        },
+        {
+          "time": 1284,
+          "timeLabel": "21:24",
+          "track": "Hobin Rude - Prism"
+        },
+        {
+          "time": 1536,
+          "timeLabel": "25:36",
+          "track": "Jamie Stevens & Meeting Molly - Illusionist (Kasey Taylor Remix)"
+        },
+        {
+          "time": 1848,
+          "timeLabel": "30:48",
+          "track": "Gero Pellizzon - Sonar (Cipriani & Hans Gerd)"
+        },
+        {
+          "time": 2028,
+          "timeLabel": "33:48",
+          "track": "Mike Rish - Dope Riddim"
+        },
+        {
+          "time": 2376,
+          "timeLabel": "39:36",
+          "track": "Subandrio & Boniface - Affirmation"
+        },
+        {
+          "time": 2568,
+          "timeLabel": "42:48",
+          "track": "Ziger - Feel the Bass"
+        },
+        {
+          "time": 2736,
+          "timeLabel": "45:36",
+          "track": "Sound Fusion & E.F.G. - Sonic Passage (E.F.G. Mix)"
+        },
+        {
+          "time": 3096,
+          "timeLabel": "51:36",
+          "track": "Tim Engelhardt - Reach! (Mixed)"
+        },
+        {
+          "time": 3240,
+          "timeLabel": "54:00",
+          "track": "J Lauda - Lifeline (Hernan Cattaneo & Simply City Extended Remix)"
+        },
+        {
+          "time": 3528,
+          "timeLabel": "58:48",
+          "track": "Cendryma - Fortress"
+        },
+        {
+          "time": 3852,
+          "timeLabel": "1:04:12",
+          "track": "Iovino & Tom Pavicich - Seamless"
+        },
+        {
+          "time": 4199,
+          "timeLabel": "1:09:59",
+          "track": "Rolasoul - Morpheus (Weird Sounding Dude Extended Remix)"
+        },
+        {
+          "time": 4331,
+          "timeLabel": "1:12:11",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 4440,
+          "timeLabel": "1:14:00",
+          "track": "Rezident - It's All On You (feat. Malou) [Ezequiel Arias Remix]"
+        },
+        {
+          "time": 4668,
+          "timeLabel": "1:17:48",
+          "track": "Juan Pablo Torrez & Kamilo Sanclemente - Deep Truth (Hernan Cattaneo & Marcelo Vasami Extended Mix)"
+        },
+        {
+          "time": 4956,
+          "timeLabel": "1:22:36",
+          "track": "Hernán Cattáneo & Mercurio - 2009 (Mixed)"
+        },
+        {
+          "time": 5040,
+          "timeLabel": "1:24:00",
+          "track": "Solee - Shanti"
+        },
+        {
+          "time": 5376,
+          "timeLabel": "1:29:36",
+          "track": "Cass - Gothamania (Hernan Cattaneo X Mercurio Remix)"
+        },
+        {
+          "time": 5496,
+          "timeLabel": "1:31:36",
+          "track": "Starkato - Python"
+        },
+        {
+          "time": 5880,
+          "timeLabel": "1:38:00",
+          "track": "Baunder & Cass - Anger Management (Baunder Dark Mix)"
+        },
+        {
+          "time": 6240,
+          "timeLabel": "1:44:00",
+          "track": "Nick Stoynoff - Famous Last Words"
+        },
+        {
+          "time": 6780,
+          "timeLabel": "1:53:00",
+          "track": "Aubrey Fry & Tim French - Stompaphunker"
+        },
+        {
+          "time": 7092,
+          "timeLabel": "1:58:12",
+          "track": "Kasey Taylor & Gai Barone - Spiral"
+        },
+        {
+          "time": 7452,
+          "timeLabel": "2:04:12",
+          "track": "Cass & Baunder - NotKansas (Baunder Remix)"
+        },
+        {
+          "time": 8015,
+          "timeLabel": "2:13:35",
+          "track": "Moshic - Mars Needs Women (No Vox Mix)"
+        },
+        {
+          "time": 8387,
+          "timeLabel": "2:19:47",
+          "track": "Zuccasam - Inspo"
+        },
+        {
+          "time": 8856,
+          "timeLabel": "2:27:36",
+          "track": "Axwell - Feel the Vibe (Mixed)"
+        },
+        {
+          "time": 9360,
+          "timeLabel": "2:36:00",
+          "track": "Robin S. - Show Me Love"
+        },
+        {
+          "time": 9528,
+          "timeLabel": "2:38:48",
+          "track": "Pryda vs Empire of The Sun   Mirage  We Are People Official Tomorrowland Video"
+        },
+        {
+          "time": 9948,
+          "timeLabel": "2:45:48",
+          "track": "El Nino - Dnem i tmou (feat. Lucie Vondráčková & Taifun) [Remix]"
+        },
+        {
+          "time": 10092,
+          "timeLabel": "2:48:12",
+          "track": "Sasha - Bring on the Night-Time (Stet Remix)"
+        },
+        {
+          "time": 10476,
+          "timeLabel": "2:54:36",
+          "track": "Cass & Slide & Cass - Perception (Cass Is Broken Mix)"
+        }
+      ]
+    },
+    "jamie-stevens": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/balance-selections-019-jamie",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Miss Melera - Silk"
+        },
+        {
+          "time": 60,
+          "timeLabel": "01:00",
+          "track": "Dauwd - Macadam Therapy (Vakula Remix)"
+        },
+        {
+          "time": 348,
+          "timeLabel": "05:48",
+          "track": "Espen - Late Night Snack"
+        },
+        {
+          "time": 780,
+          "timeLabel": "13:00",
+          "track": "Klartraum - Pain Relief (Silicone Soul's Darkroom Dub)"
+        },
+        {
+          "time": 1172,
+          "timeLabel": "19:32",
+          "track": "Doors [Suara] - Dosem, Prok & Fitch"
+        },
+        {
+          "time": 1764,
+          "timeLabel": "29:24",
+          "track": "Festiva - Cerberus"
+        },
+        {
+          "time": 2544,
+          "timeLabel": "42:24",
+          "track": "Terrik Mode - Mars People"
+        },
+        {
+          "time": 2628,
+          "timeLabel": "43:48",
+          "track": "Mondragon - Vertigo"
+        },
+        {
+          "time": 2964,
+          "timeLabel": "49:24",
+          "track": "Jaceo - Ho-Up"
+        },
+        {
+          "time": 3768,
+          "timeLabel": "1:02:48",
+          "track": "Wigbert - Balance"
+        },
+        {
+          "time": 3816,
+          "timeLabel": "1:03:36",
+          "track": "Planet Funk & Makebo - Chase the Sun (Makebo Remix - Extended Mix)"
+        },
+        {
+          "time": 3960,
+          "timeLabel": "1:06:00",
+          "track": "Wigbert - Balance"
+        }
+      ]
+    },
+    "kasey-taylor": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/kaseytaylor/kasey-taylor-live-from-dragon-dreaming-festival-closing-set-monday-29092025",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Save Your Atoll - Stella Marea"
+        },
+        {
+          "time": 240,
+          "timeLabel": "04:00",
+          "track": "Ness - Sidereal Cycle (A Sacred Geometry Remix)"
+        },
+        {
+          "time": 552,
+          "timeLabel": "09:12",
+          "track": "Deepbass - Diffraction"
+        },
+        {
+          "time": 828,
+          "timeLabel": "13:48",
+          "track": "Alexskyspirit - Fundamental #2"
+        },
+        {
+          "time": 1068,
+          "timeLabel": "17:48",
+          "track": "Save Your Atoll - Reality Check"
+        },
+        {
+          "time": 1452,
+          "timeLabel": "24:12",
+          "track": "VANTA - Apnea"
+        },
+        {
+          "time": 1716,
+          "timeLabel": "28:36",
+          "track": "Patrice Bäumel - The Cave"
+        },
+        {
+          "time": 2112,
+          "timeLabel": "35:12",
+          "track": "Kasey Taylor - Kerfuffle"
+        },
+        {
+          "time": 2448,
+          "timeLabel": "40:48",
+          "track": "Michael & Levan & Stiven Rivic - Stardust (Jerome Isma-Ae Remix)"
+        },
+        {
+          "time": 2844,
+          "timeLabel": "47:24",
+          "track": "Tannko & Caballero - Electric Movers (Jamie Stevens & Kasey Taylor Remix)"
+        },
+        {
+          "time": 3168,
+          "timeLabel": "52:48",
+          "track": "Cass - Gothamania (Jamie Stevens Remix)"
+        },
+        {
+          "time": 3504,
+          "timeLabel": "58:24",
+          "track": "Jamie Stevens - Neofine"
+        },
+        {
+          "time": 3852,
+          "timeLabel": "1:04:12",
+          "track": "Patch Park - Spells (Jamie Stevens Remix)"
+        },
+        {
+          "time": 4572,
+          "timeLabel": "1:16:12",
+          "track": "Frankie M. & Luke Hunter - Distant Ocean (Jerome Isma-Ae Remix)"
+        },
+        {
+          "time": 5028,
+          "timeLabel": "1:23:48",
+          "track": "Davide Mazzilli - The Beat"
+        },
+        {
+          "time": 5340,
+          "timeLabel": "1:29:00",
+          "track": "Tantum - It Has To Be Like This"
+        },
+        {
+          "time": 5688,
+          "timeLabel": "1:34:48",
+          "track": "Marcos Barrios, Len Mora & Joaquin Postigo - Tribaile (Len Mora & Joaquin Postigo)"
+        },
+        {
+          "time": 6048,
+          "timeLabel": "1:40:48",
+          "track": "DOPPEL & Jamie Stevens - Dragon (Jamie Stevens Remix)"
+        },
+        {
+          "time": 6480,
+          "timeLabel": "1:48:00",
+          "track": "Kasey Taylor - Fangled"
+        },
+        {
+          "time": 6876,
+          "timeLabel": "1:54:36",
+          "track": "Gai Barone - Love Stimulation"
+        },
+        {
+          "time": 7332,
+          "timeLabel": "2:02:12",
+          "track": "Jamie Stevens - Tassolem (Don't Worry 'bout Me) [Guy J Remix]"
+        },
+        {
+          "time": 8135,
+          "timeLabel": "2:15:35",
+          "track": "Guy J - Worlds Apart"
+        },
+        {
+          "time": 8183,
+          "timeLabel": "2:16:23",
+          "track": "Oden & Fatzo & Camden Cox - Lady Love (Extended Mix)"
+        },
+        {
+          "time": 8207,
+          "timeLabel": "2:16:47",
+          "track": "Guy J - Worlds Apart"
+        }
+      ]
+    },
+    "patrice-baumel": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/patrice-baumel/halo-podcast-live-at-stereo-montreal-september-28-2024",
+      "tracks": [
+        {
+          "time": 24,
+          "timeLabel": "00:24",
+          "track": "Paris Green - Amsterdam Gets Physical 2017 (Continuous Mix)"
+        },
+        {
+          "time": 468,
+          "timeLabel": "07:48",
+          "track": "Unholded - Unlad (Bruno Pronsato Remix)"
+        },
+        {
+          "time": 768,
+          "timeLabel": "12:48",
+          "track": "Stelios Vassiloudis & Sasse - The Z"
+        },
+        {
+          "time": 1416,
+          "timeLabel": "23:36",
+          "track": "Volen Sentir & Makebo — Alchemist"
+        },
+        {
+          "time": 1476,
+          "timeLabel": "24:36",
+          "track": "Donato Dozzy - Cassandra"
+        },
+        {
+          "time": 1944,
+          "timeLabel": "32:24",
+          "track": "DJ Koze - Mariposa"
+        },
+        {
+          "time": 2232,
+          "timeLabel": "37:12",
+          "track": "Afrilounge - Lux Dementia"
+        },
+        {
+          "time": 2724,
+          "timeLabel": "45:24",
+          "track": "Frankey - Sing"
+        },
+        {
+          "time": 3120,
+          "timeLabel": "52:00",
+          "track": "Henry Saiz - In The Distance"
+        },
+        {
+          "time": 3528,
+          "timeLabel": "58:48",
+          "track": "Silat Beksi - Dna"
+        },
+        {
+          "time": 3936,
+          "timeLabel": "1:05:36",
+          "track": "Lello B. - L.O.V.E (Lello B Remix)"
+        },
+        {
+          "time": 4090,
+          "timeLabel": "1:08:10",
+          "track": "Trances - 5 (Clarian Remix)"
+        },
+        {
+          "time": 4572,
+          "timeLabel": "1:16:12",
+          "track": "Raw District - Addicted (feat. Aquarius Heaven) [Rampa Remix]"
+        },
+        {
+          "time": 4812,
+          "timeLabel": "1:20:12",
+          "track": "Gareth Stirling Wallop Original Mix"
+        },
+        {
+          "time": 4860,
+          "timeLabel": "1:21:00",
+          "track": "Marc Molina - More Than Physical (Manuel Palmitesta Remix)"
+        },
+        {
+          "time": 4872,
+          "timeLabel": "1:21:12",
+          "track": "Magit Cacoon - Soul Motion (&ME Remix)"
+        },
+        {
+          "time": 4884,
+          "timeLabel": "1:21:24",
+          "track": "Marc Molina - More Than Physical (Manuel Palmitesta Remix)"
+        },
+        {
+          "time": 5028,
+          "timeLabel": "1:23:48",
+          "track": "Magit Cacoon - Soul Motion (&ME Remix)"
+        },
+        {
+          "time": 5148,
+          "timeLabel": "1:25:48",
+          "track": "Marc Molina - More Than Physical (Manuel Palmitesta Remix)"
+        },
+        {
+          "time": 5232,
+          "timeLabel": "1:27:12",
+          "track": "Tim Penner - Counting Sails"
+        },
+        {
+          "time": 5688,
+          "timeLabel": "1:34:48",
+          "track": "Nu Zau - Drum De Foc"
+        },
+        {
+          "time": 5904,
+          "timeLabel": "1:38:24",
+          "track": "Ness - Mutant Vision"
+        },
+        {
+          "time": 6132,
+          "timeLabel": "1:42:12",
+          "track": "Qeel - Lmaall"
+        },
+        {
+          "time": 6420,
+          "timeLabel": "1:47:00",
+          "track": "Doubtingthomas - Take a Walk"
+        },
+        {
+          "time": 6624,
+          "timeLabel": "1:50:24",
+          "track": "Phonique - Worked It Out (feat. Volker Meitz & Ian Whitelaw) [Charles Webster's First Remix] [Charles Webster’s First Remix]"
+        },
+        {
+          "time": 6948,
+          "timeLabel": "1:55:48",
+          "track": "&ME - As Above so Below"
+        },
+        {
+          "time": 7356,
+          "timeLabel": "2:02:36",
+          "track": "Elio Riso & Lucio Spain - Breaking Minds"
+        },
+        {
+          "time": 7476,
+          "timeLabel": "2:04:36",
+          "track": "GONNO - Basic Operation"
+        },
+        {
+          "time": 7692,
+          "timeLabel": "2:08:12",
+          "track": "Djuma Soundsystem - Bipolar (Dop Morning Remix)"
+        },
+        {
+          "time": 8147,
+          "timeLabel": "2:15:47",
+          "track": "Eitan Reiter - Eat You"
+        },
+        {
+          "time": 8483,
+          "timeLabel": "2:21:23",
+          "track": "Juan Sapia - Radian (Navar Remix)"
+        },
+        {
+          "time": 8844,
+          "timeLabel": "2:27:24",
+          "track": "Alex O'Rion - Echium"
+        },
+        {
+          "time": 9096,
+          "timeLabel": "2:31:36",
+          "track": "Makebo & Volen Sentir - Alchemist (Mixed)"
+        },
+        {
+          "time": 9108,
+          "timeLabel": "2:31:48",
+          "track": "Alex O'Rion - Echium"
+        },
+        {
+          "time": 9180,
+          "timeLabel": "2:33:00",
+          "track": "Weird Sounding Dude - Metal Heart"
+        },
+        {
+          "time": 9552,
+          "timeLabel": "2:39:12",
+          "track": "Basti Grub - Lost Soul"
+        },
+        {
+          "time": 10008,
+          "timeLabel": "2:46:48",
+          "track": "Navar - Jereko"
+        },
+        {
+          "time": 10272,
+          "timeLabel": "2:51:12",
+          "track": "Makebo & Volen Sentir - Alchemist (Mixed)"
+        },
+        {
+          "time": 10932,
+          "timeLabel": "3:02:12",
+          "track": "Roger Martinez - Chinguarime (Simos Tagias Remix)"
+        },
+        {
+          "time": 11112,
+          "timeLabel": "3:05:12",
+          "track": "MUUI - Lore"
+        },
+        {
+          "time": 11340,
+          "timeLabel": "3:09:00",
+          "track": "Daniel Stefanik - Echoes"
+        },
+        {
+          "time": 11830,
+          "timeLabel": "3:17:10",
+          "track": "Klartraum - Orchidee (Extended Cinematic Mix)"
+        },
+        {
+          "time": 12659,
+          "timeLabel": "3:30:59",
+          "track": "Cid Inc. - Obsidian"
+        },
+        {
+          "time": 12995,
+          "timeLabel": "3:36:35",
+          "track": "Mind Against - Space Thru Me"
+        },
+        {
+          "time": 13284,
+          "timeLabel": "3:41:24",
+          "track": "Ranj Kaler - Last Sunset (feat. ASYN) [Gai Barone Dub]"
+        },
+        {
+          "time": 13752,
+          "timeLabel": "3:49:12",
+          "track": "Pysh - Ballada (Matias Chilano Remix)"
+        },
+        {
+          "time": 13968,
+          "timeLabel": "3:52:48",
+          "track": "Nōpi - Nature in Mountains After Mushrooms"
+        },
+        {
+          "time": 14340,
+          "timeLabel": "3:59:00",
+          "track": "Jamie Stevens - Storm Front"
+        },
+        {
+          "time": 14736,
+          "timeLabel": "4:05:36",
+          "track": "Underworld - Cowgirl"
+        },
+        {
+          "time": 15132,
+          "timeLabel": "4:12:12",
+          "track": "Sunshine and Disco Faith Choir - Here to Stay (Jamie Stevens Love Weapon Remix )"
+        },
+        {
+          "time": 15348,
+          "timeLabel": "4:15:48",
+          "track": "Bedouin - Love and Hate (Nandu Extended Remix) [Mixed]"
+        },
+        {
+          "time": 15755,
+          "timeLabel": "4:22:35",
+          "track": "Surt - Medium (Claudio Prc Remix)"
+        },
+        {
+          "time": 15899,
+          "timeLabel": "4:24:59",
+          "track": "Paul Fakos - Sirens"
+        },
+        {
+          "time": 16247,
+          "timeLabel": "4:30:47",
+          "track": "Marc Molina - More Than Physical (Manuel Palmitesta Remix)"
+        },
+        {
+          "time": 16595,
+          "timeLabel": "4:36:35",
+          "track": "Todd Terry - Jumpin Original"
+        },
+        {
+          "time": 16643,
+          "timeLabel": "4:37:23",
+          "track": "Diplo & SIDEPIECE - On My Mind"
+        },
+        {
+          "time": 16751,
+          "timeLabel": "4:39:11",
+          "track": "S.O.N. - Untitled A (S.a.M. Reshape)"
+        },
+        {
+          "time": 17111,
+          "timeLabel": "4:45:11",
+          "track": "VRIL - Psionik"
+        },
+        {
+          "time": 17483,
+          "timeLabel": "4:51:23",
+          "track": "Forest On Stasys - Alumen"
+        },
+        {
+          "time": 18252,
+          "timeLabel": "5:04:12",
+          "track": "Patrice Bäumel - The Woods"
+        },
+        {
+          "time": 18384,
+          "timeLabel": "5:06:24",
+          "track": "Spencer Parker - Shape Fascination (DJ Deep Dub)"
+        },
+        {
+          "time": 18528,
+          "timeLabel": "5:08:48",
+          "track": "Lello B. - L.O.V.E (Lello B Remix)"
+        },
+        {
+          "time": 18600,
+          "timeLabel": "5:10:00",
+          "track": "Jamie Lloyd - May I? (Quarion Remix)"
+        },
+        {
+          "time": 18744,
+          "timeLabel": "5:12:24",
+          "track": "Matthew Herbert - Fantasy (Floating Points Remix) [feat. Verushka & Floating Points] [Radio Edit]"
+        },
+        {
+          "time": 18948,
+          "timeLabel": "5:15:48",
+          "track": "Aluria - Individuation"
+        },
+        {
+          "time": 19211,
+          "timeLabel": "5:20:11",
+          "track": "GMJ & Matter - Metanoia"
+        },
+        {
+          "time": 19595,
+          "timeLabel": "5:26:35",
+          "track": "Paul Thomas - Summersault (Simos Tagias Remix)"
+        },
+        {
+          "time": 19907,
+          "timeLabel": "5:31:47",
+          "track": "Dj Akira Prophets Tribe - Why Listen Music (Paul Hamilton Rmx)"
+        },
+        {
+          "time": 20267,
+          "timeLabel": "5:37:47",
+          "track": "Groven & NAZ - Ozymandias (Blusoul Inside the Light Remix)"
+        },
+        {
+          "time": 20639,
+          "timeLabel": "5:43:59",
+          "track": "Kasper Koman - Loud Silence"
+        },
+        {
+          "time": 20987,
+          "timeLabel": "5:49:47",
+          "track": "Alex O'Rion - Melin"
+        },
+        {
+          "time": 21419,
+          "timeLabel": "5:56:59",
+          "track": "Navar - Herinneringen"
+        },
+        {
+          "time": 21839,
+          "timeLabel": "6:03:59",
+          "track": "Feral - Heruka 2"
+        },
+        {
+          "time": 22140,
+          "timeLabel": "6:09:00",
+          "track": "Nuiton - Flashback (feat. Diel)"
+        },
+        {
+          "time": 22512,
+          "timeLabel": "6:15:12",
+          "track": "Victor Vera - Pressure (Daniel Sbert Remix)"
+        },
+        {
+          "time": 22704,
+          "timeLabel": "6:18:24",
+          "track": "Floyd Lavine & Jessica Brankka - Lampião (Baris K Dub Mix) [feat. Mestre Barrao]"
+        },
+        {
+          "time": 23112,
+          "timeLabel": "6:25:12",
+          "track": "Feral - Mahakala Is Watching"
+        },
+        {
+          "time": 23253,
+          "timeLabel": "6:27:33",
+          "track": "Savvas - The Whale Dance (Weird Sounding Dude Remix)"
+        },
+        {
+          "time": 23603,
+          "timeLabel": "6:33:23",
+          "track": "Hernán Cattáneo & Soundexile - Solo (Future Mix)"
+        },
+        {
+          "time": 23903,
+          "timeLabel": "6:38:23",
+          "track": "Tigerskin - Peter’s Secret Weapon"
+        },
+        {
+          "time": 24383,
+          "timeLabel": "6:46:23",
+          "track": "Luigi Tozzi - Epica Del Ritorno (Digital Bonus)"
+        },
+        {
+          "time": 24503,
+          "timeLabel": "6:48:23",
+          "track": "Citizen Maze - Strange Array (feat. Hamish Mackay)"
+        },
+        {
+          "time": 24863,
+          "timeLabel": "6:54:23",
+          "track": "Fantastic Man - Diaspora"
+        },
+        {
+          "time": 25103,
+          "timeLabel": "6:58:23",
+          "track": "DJ LEXINGTON - Black Bird (Radio Edit)"
+        },
+        {
+          "time": 25547,
+          "timeLabel": "7:05:47",
+          "track": "Jimpster - Echoes in My Head"
+        },
+        {
+          "time": 25667,
+          "timeLabel": "7:07:47",
+          "track": "Morenas - Cuando Brilla la Luna (Mr. Marvin Tribal Mix)"
+        },
+        {
+          "time": 25727,
+          "timeLabel": "7:08:47",
+          "track": "Jimpster - Echoes in My Head"
+        },
+        {
+          "time": 25847,
+          "timeLabel": "7:10:47",
+          "track": "&ME, Rampa & Adam Port - Discoteca (feat. Sofie)"
+        },
+        {
+          "time": 26291,
+          "timeLabel": "7:18:11",
+          "track": "Marcos Salas - Obreros"
+        },
+        {
+          "time": 26351,
+          "timeLabel": "7:19:11",
+          "track": "Neil Flynn - Shon"
+        },
+        {
+          "time": 26471,
+          "timeLabel": "7:21:11",
+          "track": "Daniel Bortz - Steady Note"
+        },
+        {
+          "time": 26772,
+          "timeLabel": "7:26:12",
+          "track": "Chris Liebing & Ralf Hildenbeutel - No Regrets (The Friend, Pt. 2) [feat. Aleen]"
+        },
+        {
+          "time": 26832,
+          "timeLabel": "7:27:12",
+          "track": "Daniel Bortz - Steady Note"
+        },
+        {
+          "time": 26999,
+          "timeLabel": "7:29:59",
+          "track": "Jonathan Kaspar - Khaya"
+        },
+        {
+          "time": 27347,
+          "timeLabel": "7:35:47",
+          "track": "Da Mike & Lazarusman - The Thing (Original Mix)"
+        },
+        {
+          "time": 27899,
+          "timeLabel": "7:44:59",
+          "track": "Ron Flatter - Petibelle (Rodriguez Jr. Remix)"
+        },
+        {
+          "time": 28103,
+          "timeLabel": "7:48:23",
+          "track": "Tale Of Us & Vaal - Unknown track of Monument"
+        },
+        {
+          "time": 28487,
+          "timeLabel": "7:54:47",
+          "track": "Words of Niō - Beside the Fire (Patrice Bäumel Remix)"
+        },
+        {
+          "time": 28895,
+          "timeLabel": "8:01:35",
+          "track": "Yello - Oh Yeah (Mr. Bizz Remix)"
+        },
+        {
+          "time": 29219,
+          "timeLabel": "8:06:59",
+          "track": "Jamie Stevens & Zankee Gulati - Utveckla"
+        },
+        {
+          "time": 29639,
+          "timeLabel": "8:13:59",
+          "track": "Inger - No More Wars (Jamie Stevens Remix)"
+        },
+        {
+          "time": 29819,
+          "timeLabel": "8:16:59",
+          "track": "16BL - You Are High"
+        },
+        {
+          "time": 30119,
+          "timeLabel": "8:21:59",
+          "track": "Nouvelle Phénomène - Cruel Game (Vanzetti & Sacco Remix)"
+        },
+        {
+          "time": 30551,
+          "timeLabel": "8:29:11",
+          "track": "Terr - Dust"
+        },
+        {
+          "time": 30897,
+          "timeLabel": "8:34:57",
+          "track": "Grauzone - Eisbär"
+        },
+        {
+          "time": 31017,
+          "timeLabel": "8:36:57",
+          "track": "Benoit & Sergio - Dancing Shoes"
+        },
+        {
+          "time": 31391,
+          "timeLabel": "8:43:11",
+          "track": "Dionigi - Dancing (Damon Jee Remix)"
+        },
+        {
+          "time": 31859,
+          "timeLabel": "8:50:59",
+          "track": "Lana Del Rey - Blue Velvet (Lindstrom Remix)"
+        },
+        {
+          "time": 32075,
+          "timeLabel": "8:54:35",
+          "track": "Hercules & Love Affair - Blind (Frankie Knuckles Remix)"
+        },
+        {
+          "time": 32507,
+          "timeLabel": "9:01:47",
+          "track": "Metro Area - Miura"
+        },
+        {
+          "time": 32903,
+          "timeLabel": "9:08:23",
+          "track": "Oliver Dollar - Sophisticated Funk"
+        }
+      ]
+    },
+    "ricky-ryan": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/rickyryan/ricky-ryan-forsaken-october",
+      "tracks": [
+        {
+          "time": 276,
+          "timeLabel": "04:36",
+          "track": "Riko Forinson - South Center"
+        },
+        {
+          "time": 432,
+          "timeLabel": "07:12",
+          "track": "Gambusia - Changeup"
+        },
+        {
+          "time": 696,
+          "timeLabel": "11:36",
+          "track": "Nae:Tek & Roman Ridder - Dark Light (Mike Bentley Rmx)"
+        },
+        {
+          "time": 996,
+          "timeLabel": "16:36",
+          "track": "Dowden & Ric Niels - Coil"
+        },
+        {
+          "time": 1356,
+          "timeLabel": "22:36",
+          "track": "The Jargons & ZuluMafia - Sinday"
+        },
+        {
+          "time": 1440,
+          "timeLabel": "24:00",
+          "track": "Yonsh - Reincarnation"
+        },
+        {
+          "time": 1524,
+          "timeLabel": "25:24",
+          "track": "The Jargons & ZuluMafia - Sinday"
+        },
+        {
+          "time": 1704,
+          "timeLabel": "28:24",
+          "track": "Emrat - Silhouettes"
+        },
+        {
+          "time": 2052,
+          "timeLabel": "34:12",
+          "track": "Noe Bortolussi - Timelines (Nikko Mavridis Remix)"
+        },
+        {
+          "time": 2280,
+          "timeLabel": "38:00",
+          "track": "Not Demure - Core Memory"
+        },
+        {
+          "time": 2604,
+          "timeLabel": "43:24",
+          "track": "Baiana (Dawn Deep Remix) - Bakermat"
+        },
+        {
+          "time": 2712,
+          "timeLabel": "45:12",
+          "track": "Gai Barone & Mike Griego - Lumia (Mike Griego Remix)"
+        }
+      ]
+    },
+    "robag-wrumhe": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/robag_fm/robag-wruhme-dj-set-kater-berlin-1-dezember-2025",
+      "tracks": [
+        {
+          "time": 528,
+          "timeLabel": "08:48",
+          "track": "Die Vögel - Phantom of the Paradise"
+        },
+        {
+          "time": 672,
+          "timeLabel": "11:12",
+          "track": "Daily - Kalavalier"
+        },
+        {
+          "time": 852,
+          "timeLabel": "14:12",
+          "track": "Robag Wruhme - Wortkabular"
+        },
+        {
+          "time": 1236,
+          "timeLabel": "20:36",
+          "track": "Samvel T - Sunrise"
+        },
+        {
+          "time": 1548,
+          "timeLabel": "25:48",
+          "track": "Jonathan Kaspar - Her - Single"
+        },
+        {
+          "time": 2028,
+          "timeLabel": "33:48",
+          "track": "Microbots - Unknown track of Cosmic Evolution"
+        },
+        {
+          "time": 2364,
+          "timeLabel": "39:24",
+          "track": "Elio Riso & Lucio Spain - Breaking Minds"
+        },
+        {
+          "time": 2688,
+          "timeLabel": "44:48",
+          "track": "Hot ' n ' Juicy & Mousse T . - Unknown track of Horny )"
+        },
+        {
+          "time": 2940,
+          "timeLabel": "49:00",
+          "track": "Daniele Papini - Church Of Nonsense"
+        },
+        {
+          "time": 3240,
+          "timeLabel": "54:00",
+          "track": "Robag Wruhme - Starsow Total"
+        },
+        {
+          "time": 3612,
+          "timeLabel": "1:00:12",
+          "track": "Eden Burns - Vocal Tune"
+        },
+        {
+          "time": 3816,
+          "timeLabel": "1:03:36",
+          "track": "DJ Chrysalis - A Place Like a Place"
+        },
+        {
+          "time": 3970,
+          "timeLabel": "1:06:10",
+          "track": "Maetrik - The Entity"
+        },
+        {
+          "time": 4295,
+          "timeLabel": "1:11:35",
+          "track": "Oxia - Domino"
+        },
+        {
+          "time": 4500,
+          "timeLabel": "1:15:00",
+          "track": "Joeski - Blackbird"
+        },
+        {
+          "time": 4644,
+          "timeLabel": "1:17:24",
+          "track": "Kraftwerk - The Model"
+        },
+        {
+          "time": 4920,
+          "timeLabel": "1:22:00",
+          "track": "Cristoph - Rimshot (Original)"
+        },
+        {
+          "time": 5148,
+          "timeLabel": "1:25:48",
+          "track": "John Tejada - Mono On Mono (Robag Wruhme Remix)"
+        },
+        {
+          "time": 5484,
+          "timeLabel": "1:31:24",
+          "track": "Analog People In a Digital World - Rose Rouge (Vocal Edit)"
+        },
+        {
+          "time": 5868,
+          "timeLabel": "1:37:48",
+          "track": "Studio 1 - Silver"
+        },
+        {
+          "time": 6276,
+          "timeLabel": "1:44:36",
+          "track": "DJ K-SEXY - This Is My House"
+        },
+        {
+          "time": 6396,
+          "timeLabel": "1:46:36",
+          "track": "Robag Wruhme - Calma Calma"
+        },
+        {
+          "time": 6564,
+          "timeLabel": "1:49:24",
+          "track": "Robag Wruhme - Ratibor Numida - Single"
+        },
+        {
+          "time": 6840,
+          "timeLabel": "1:54:00",
+          "track": "Fred again.. & CA7RIEL & Paco Amoroso - Beto’s Horns (fred remix) [Mixed]"
+        },
+        {
+          "time": 7404,
+          "timeLabel": "2:03:24",
+          "track": "Barry Can't Swim - Different"
+        },
+        {
+          "time": 7680,
+          "timeLabel": "2:08:00",
+          "track": "Daphni - Waiting So Long"
+        }
+      ]
+    },
+    "simply-city": {
+      "source": "set79",
+      "sourceUrl": "https://set79.com/tracklist/soundcloud.com/balance-series/live-from-balance-croatia-2025-simply-city",
+      "tracks": [
+        {
+          "time": 0,
+          "timeLabel": "00:00",
+          "track": "Dowden & Mazayr - Avalon"
+        },
+        {
+          "time": 384,
+          "timeLabel": "06:24",
+          "track": "Anton Borin (RU) & ARTN - JP Flowers (ARTN Remix)"
+        },
+        {
+          "time": 840,
+          "timeLabel": "14:00",
+          "track": "Tomas Dabarno & Manu Pavez - Noches De Verano"
+        },
+        {
+          "time": 1176,
+          "timeLabel": "19:36",
+          "track": "Jayy Vibes - Rising Sun (Juan Ibañez Remix)"
+        },
+        {
+          "time": 1632,
+          "timeLabel": "27:12",
+          "track": "Solis - Astraea"
+        },
+        {
+          "time": 1884,
+          "timeLabel": "31:24",
+          "track": "ANix JAy & Juan Ibanez - Crazy (Juan Ibanez Remix)"
+        },
+        {
+          "time": 2280,
+          "timeLabel": "38:00",
+          "track": "Volen Sentir & Makebo — Alchemist"
+        },
+        {
+          "time": 2676,
+          "timeLabel": "44:36",
+          "track": "Anton Make - Pilar (Extended Mix)"
+        },
+        {
+          "time": 3432,
+          "timeLabel": "57:12",
+          "track": "Marcos Barrios, Len Mora & Joaquin Postigo - Tribaile (Len Mora & Joaquin Postigo)"
+        },
+        {
+          "time": 3480,
+          "timeLabel": "58:00",
+          "track": "Brian David & Solis [US] - Voopret (Solis [US] Remix)"
+        },
+        {
+          "time": 3672,
+          "timeLabel": "1:01:12",
+          "track": "Marcos Barrios, Len Mora & Joaquin Postigo - Tribaile (Len Mora & Joaquin Postigo)"
+        },
+        {
+          "time": 4138,
+          "timeLabel": "1:08:58",
+          "track": "LOGGANN - Polygons"
+        },
+        {
+          "time": 4186,
+          "timeLabel": "1:09:46",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 4343,
+          "timeLabel": "1:12:23",
+          "track": "SolyMar & Megamen - All I Need"
+        },
+        {
+          "time": 4380,
+          "timeLabel": "1:13:00",
+          "track": "Andy Compton - That Acid Track"
+        },
+        {
+          "time": 4680,
+          "timeLabel": "1:18:00",
+          "track": "Madness Ba - Anywhere"
+        },
+        {
+          "time": 5784,
+          "timeLabel": "1:36:24",
+          "track": "Gai Barone - Fractals (Haft Extended Remix)"
+        },
+        {
+          "time": 6060,
+          "timeLabel": "1:41:00",
+          "track": "J Lauda - Lifeline (Hernan Cattaneo & Simply City Extended Remix)"
+        },
+        {
+          "time": 6576,
+          "timeLabel": "1:49:36",
+          "track": "Nat Monday & Jay Welsh - Waiting (Ambient Mix)"
+        },
+        {
+          "time": 6912,
+          "timeLabel": "1:55:12",
+          "track": "Gesaffelstein - Control Movement"
+        },
+        {
+          "time": 7068,
+          "timeLabel": "1:57:48",
+          "track": "Kalletti Klub - Polarlicht (Drauf & Dran Remix)"
+        },
+        {
+          "time": 7116,
+          "timeLabel": "1:58:36",
+          "track": "Gesaffelstein - Control Movement"
         }
       ]
     }
