@@ -43,12 +43,14 @@ export function useYoutubeBridge(
   const [isPlaying, setIsPlaying] = useState(false);
   const readyRef = useRef(false);
   const isPlayingRef = useRef(false);
+  const playerStateRef = useRef(-1);
   const bootStartRef = useRef(initialStartSec);
 
   // Reset when video ID changes
   useEffect(() => {
     readyRef.current = false;
     isPlayingRef.current = false;
+    playerStateRef.current = -1;
     bootStartRef.current = initialStartSec;
     setReady(false);
     setIsPlaying(false);
@@ -119,34 +121,38 @@ export function useYoutubeBridge(
           if (info) {
             let nextPlaying = isPlayingRef.current;
             if (typeof info.playerState === 'number') {
-              // YT.PlayerState.PLAYING === 1
-              nextPlaying = info.playerState === 1;
+              // 1 = playing, 3 = buffering: buffering is not a pause, so an F5 while
+              // loading or right after a seek must still auto-resume
+              playerStateRef.current = info.playerState;
+              nextPlaying = info.playerState === 1 || info.playerState === 3;
               if (nextPlaying !== isPlayingRef.current) {
                 isPlayingRef.current = nextPlaying;
                 setIsPlaying(nextPlaying);
               }
             }
 
+            const st = playerStateRef.current;
+            // -1 (unstarted) / 5 (cued) say nothing about whether the user paused
+            const isUnstarted = st === -1 || st === 5;
+
             if (typeof info.currentTime === 'number' && isFinite(info.currentTime)) {
               const sec = Math.floor(info.currentTime);
               // Ignore cold-start 0s report while unstarted/cued if iframe booted with start >= 5
-              const st = typeof info.playerState === 'number' ? info.playerState : undefined;
               const isBogusZero =
                 sec < 2 &&
                 bootStartRef.current >= 5 &&
-                !nextPlaying &&
-                (st === undefined || st === -1 || st === 5);
+                (isUnstarted || st === 3);
 
               if (!isBogusZero) {
                 if (sec >= 2) {
                   bootStartRef.current = 0;
                 }
                 setCurrentSec((prev) => (prev === sec ? prev : sec));
-                if (sec > 0) {
+                if (sec > 0 && !isUnstarted) {
                   onPositionChangeRef.current?.(sec, nextPlaying, false);
                 }
               }
-            } else if (typeof info.playerState === 'number' && !nextPlaying) {
+            } else if (typeof info.playerState === 'number' && !nextPlaying && !isUnstarted) {
               // Flush pause state even if currentTime wasn't in this packet
               setCurrentSec((prev) => {
                 if (prev !== null && prev > 0) {
