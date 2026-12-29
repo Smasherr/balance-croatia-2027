@@ -2,6 +2,8 @@
 // The last-visit date stays in this browser and is never transmitted.
 const DAY_KEY = 'balance_croatia_2027_last_visit_day';
 const NETLIFY_HOST = 'balance-croatia-2027.netlify.app';
+// Functions-only draft deploy: hosts the counter without using a production deploy
+const COUNTER_URL = 'https://counter-test--balance-croatia-2027.netlify.app/api/hit';
 
 function visitSource(): string {
   if (!document.referrer) return 'direct';
@@ -31,7 +33,7 @@ export function countVisit(): void {
   } catch {
     // storage blocked: count as a new visitor
   }
-  fetch(onNetlify ? '/api/hit' : `https://${NETLIFY_HOST}/api/hit`, {
+  fetch(onNetlify ? '/api/hit' : COUNTER_URL, {
     method: 'POST',
     body: `${first ? 1 : 0},${visitSource()}`,
     keepalive: true,
