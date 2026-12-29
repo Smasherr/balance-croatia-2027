@@ -25,6 +25,11 @@ import { Lang, TDict, translateCountry } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
 import { useYoutubeBridge } from '../utils/useYoutubeBridge';
+import {
+  getSavedMediaPosition,
+  saveMediaPosition,
+  savePlayingState,
+} from '../utils/sessionState';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -118,16 +123,30 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
 }) => {
   const iframeRef = useRef<HTMLIFrameElement | null>(null);
   const widgetRef = useRef<SCWidget | null>(null);
+  const pendingResumeMsRef = useRef<number>(0);
+  const seekingGuardUntilRef = useRef<number>(0);
   const [scReady, setScReady] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [positionMs, setPositionMs] = useState(0);
+  const [positionMs, setPositionMs] = useState(() =>
+    artist && source === 'soundcloud' ? getSavedMediaPosition(`sc:${artist.id}`) * 1000 : 0
+  );
   const [durationMs, setDurationMs] = useState(0);
   const [bioExpanded, setBioExpanded] = useState(false);
 
+  const savedYtSec =
+    source === 'youtube' && artist?.ytId
+      ? getSavedMediaPosition(`yt:${artist.ytId}`) || artist.ytStart || 0
+      : artist?.ytStart || 0;
+
   const ytBridge = useYoutubeBridge(
     source === 'youtube' ? artist?.ytId : null,
-    artist?.ytStart || 0,
-    autoplay
+    savedYtSec,
+    autoplay,
+    (sec, playing, explicit) => {
+      if (artist?.ytId) {
+        saveMediaPosition(`yt:${artist.ytId}`, sec, playing, explicit);
+      }
+    }
   );
 
   useEffect(() => {
@@ -136,11 +155,15 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
     }
   }, [source, ytBridge.isPlaying, onPlayingStateChange]);
 
-  // Reset per-artist states
+  // Reset per-artist states & hydrate saved SoundCloud position
   useEffect(() => {
+    const savedScMs =
+      artist && source === 'soundcloud' ? getSavedMediaPosition(`sc:${artist.id}`) * 1000 : 0;
+    pendingResumeMsRef.current = savedScMs;
+    seekingGuardUntilRef.current = 0;
     setScReady(false);
     setIsPlaying(false);
-    setPositionMs(0);
+    setPositionMs(savedScMs);
     setDurationMs(0);
     setBioExpanded(false);
     widgetRef.current = null;
@@ -149,6 +172,7 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
 
   const bindSoundCloudWidget = useCallback(() => {
     if (!iframeRef.current || !window.SC?.Widget || source !== 'soundcloud') return;
+    const artistId = artist?.id;
     try {
       const widget = window.SC.Widget(iframeRef.current);
       widgetRef.current = widget;
@@ -167,30 +191,45 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
       widget.bind(Events.PLAY, () => {
         setIsPlaying(true);
         onPlayingStateChange(true);
+        savePlayingState(true);
         widget.getDuration((dur) => {
           if (dur > 0) setDurationMs(dur);
         });
+        if (pendingResumeMsRef.current > 0) {
+          const targetMs = pendingResumeMsRef.current;
+          pendingResumeMsRef.current = 0;
+          seekingGuardUntilRef.current = Date.now() + 1800;
+          widget.seekTo(targetMs);
+          setPositionMs(targetMs);
+        }
       });
 
       widget.bind(Events.PAUSE, () => {
         setIsPlaying(false);
         onPlayingStateChange(false);
+        savePlayingState(false);
       });
 
       widget.bind(Events.FINISH, () => {
         setIsPlaying(false);
         onPlayingStateChange(false);
+        savePlayingState(false);
       });
 
       widget.bind(Events.PLAY_PROGRESS, (e) => {
         if (e && typeof e.currentPosition === 'number') {
+          if (pendingResumeMsRef.current > 0) return;
+          if (Date.now() < seekingGuardUntilRef.current && e.currentPosition < 3000) return;
           setPositionMs(e.currentPosition);
+          if (artistId) {
+            saveMediaPosition(`sc:${artistId}`, Math.floor(e.currentPosition / 1000), true, false);
+          }
         }
       });
     } catch {
       // Fallback: native iframe remains fully usable
     }
-  }, [autoplay, onPlayingStateChange, source]);
+  }, [artist?.id, autoplay, onPlayingStateChange, source]);
 
   const handleTogglePlay = useCallback(() => {
     if (widgetRef.current && source === 'soundcloud') {
@@ -198,24 +237,42 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
     }
   }, [source]);
 
-  const handleSeekTo = useCallback((ms: number) => {
-    if (widgetRef.current && source === 'soundcloud') {
-      const clamped = durationMs > 0 ? Math.min(Math.max(0, ms), durationMs - 2000) : Math.max(0, ms);
-      widgetRef.current.seekTo(clamped);
-      widgetRef.current.play();
-      setPositionMs(clamped);
-    }
-  }, [durationMs, source]);
+  const handleSeekTo = useCallback(
+    (ms: number) => {
+      if (widgetRef.current && source === 'soundcloud') {
+        const clamped =
+          durationMs > 0 ? Math.min(Math.max(0, ms), durationMs - 2000) : Math.max(0, ms);
+        if (!isPlaying && clamped > 0) {
+          pendingResumeMsRef.current = clamped;
+        } else {
+          pendingResumeMsRef.current = 0;
+        }
+        seekingGuardUntilRef.current = clamped > 0 ? Date.now() + 1800 : 0;
+        widgetRef.current.seekTo(clamped);
+        widgetRef.current.play();
+        setPositionMs(clamped);
+        if (artist) {
+          saveMediaPosition(`sc:${artist.id}`, Math.floor(clamped / 1000), true, true);
+        }
+      }
+    },
+    [artist, durationMs, isPlaying, source]
+  );
 
   const handleSeekRelative = useCallback(
     (deltaMinutes: number) => {
       if (widgetRef.current && source === 'soundcloud') {
+        if (pendingResumeMsRef.current > 0 && !isPlaying) {
+          handleSeekTo(pendingResumeMsRef.current + deltaMinutes * 60 * 1000);
+          return;
+        }
         widgetRef.current.getPosition((pos) => {
-          handleSeekTo(pos + deltaMinutes * 60 * 1000);
+          const base = pos > 0 ? pos : positionMs;
+          handleSeekTo(base + deltaMinutes * 60 * 1000);
         });
       }
     },
-    [handleSeekTo, source]
+    [handleSeekTo, isPlaying, positionMs, source]
   );
 
   // Register keyboard shortcut hooks

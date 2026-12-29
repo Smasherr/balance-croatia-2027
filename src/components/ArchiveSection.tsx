@@ -1,4 +1,4 @@
-import React, { useMemo, useState, useCallback } from 'react';
+import React, { useMemo, useState, useCallback, useEffect } from 'react';
 import {
   Play,
   Search,
@@ -25,6 +25,13 @@ import { TDict } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
 import { useYoutubeBridge } from '../utils/useYoutubeBridge';
+import {
+  getSavedMediaPosition,
+  loadSessionState,
+  saveArchiveSession,
+  saveMediaPosition,
+  shouldAutoResumeOnReload,
+} from '../utils/sessionState';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -47,14 +54,39 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
   onStatusChange,
   onOpenInLineup,
 }) => {
-  const [yearFilter, setYearFilter] = useState<YearFilter>('all');
-  const [only2027, setOnly2027] = useState(false);
-  const [onlyTracklist, setOnlyTracklist] = useState(false);
-  const [search, setSearch] = useState('');
-  const [selectedSetId, setSelectedSetId] = useState<string>(sets[0]?.id ?? '');
-  const [autoplay, setAutoplay] = useState(false);
-  const [showScPlaylist, setShowScPlaylist] = useState(false);
+  const [yearFilter, setYearFilter] = useState<YearFilter>(
+    () => loadSessionState().archive.yearFilter
+  );
+  const [only2027, setOnly2027] = useState<boolean>(
+    () => loadSessionState().archive.only2027
+  );
+  const [onlyTracklist, setOnlyTracklist] = useState<boolean>(
+    () => loadSessionState().archive.onlyTracklist
+  );
+  const [search, setSearch] = useState<string>(() => loadSessionState().archive.search);
+  const [selectedSetId, setSelectedSetId] = useState<string>(() => {
+    const savedId = loadSessionState().archive.selectedSetId;
+    if (savedId && sets.some((s) => s.id === savedId)) return savedId;
+    return sets[0]?.id ?? '';
+  });
+  const [autoplay, setAutoplay] = useState<boolean>(
+    () => loadSessionState().activeTab === 'archive' && shouldAutoResumeOnReload()
+  );
+  const [showScPlaylist, setShowScPlaylist] = useState<boolean>(
+    () => loadSessionState().archive.showScPlaylist
+  );
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
+
+  useEffect(() => {
+    saveArchiveSession({
+      selectedSetId,
+      yearFilter,
+      only2027,
+      onlyTracklist,
+      search,
+      showScPlaylist,
+    });
+  }, [selectedSetId, yearFilter, only2027, onlyTracklist, search, showScPlaylist]);
 
   const count2026 = useMemo(() => sets.filter((s) => s.year === 2026).length, [sets]);
   const count2025 = useMemo(() => sets.filter((s) => s.year === 2025).length, [sets]);
@@ -86,7 +118,18 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
     [sets, selectedSetId, filteredSets]
   );
 
-  const ytBridge = useYoutubeBridge(activeSet?.ytId, 0, autoplay);
+  const savedYtSec = activeSet ? getSavedMediaPosition(`yt:${activeSet.ytId}`) : 0;
+
+  const ytBridge = useYoutubeBridge(
+    activeSet?.ytId,
+    savedYtSec,
+    autoplay,
+    (sec, playing, explicit) => {
+      if (activeSet) {
+        saveMediaPosition(`yt:${activeSet.ytId}`, sec, playing, explicit);
+      }
+    }
+  );
 
   const selectSet = useCallback(
     (item: ArchiveSet, openMobile = false) => {

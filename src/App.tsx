@@ -27,6 +27,14 @@ import { ExportModal } from './components/ExportModal';
 import { ArchiveSection } from './components/ArchiveSection';
 import { readSharedListFromUrl, SharedListData } from './utils/shareList';
 import {
+  flushSessionToStorage,
+  loadSessionState,
+  saveActiveTab,
+  saveLineupSession,
+  saveTabScrollY,
+  shouldAutoResumeOnReload,
+} from './utils/sessionState';
+import {
   detectInitialLang,
   Lang,
   LANG_STORAGE_KEY,
@@ -81,37 +89,162 @@ function useIsDesktop(): boolean {
   return isDesktop;
 }
 
+function resolveValidSource(artist: Artist | undefined, preferred: PlayerSource | null): PlayerSource {
+  if (!artist) return 'soundcloud';
+  if (preferred === 'soundcloud' && artist.scUrl) return 'soundcloud';
+  if (preferred === 'youtube' && artist.ytId) return 'youtube';
+  if (preferred === 'spotify' && artist.spEmbed) return 'spotify';
+  return artist.defaultSource;
+}
+
 export default function App() {
   const isDesktop = useIsDesktop();
   const [lang, setLang] = useState<Lang>(detectInitialLang);
   const t = TRANSLATIONS[lang];
-  const [activeTab, setActiveTab] = useState<'lineup' | 'archive'>('lineup');
+  const [activeTab, setActiveTab] = useState<'lineup' | 'archive'>(
+    () => loadSessionState().activeTab
+  );
   const [userState, setUserState] = useState<UserState>(loadUserState);
   const [sharedList, setSharedList] = useState<SharedListData | null>(() =>
     typeof window !== 'undefined' ? readSharedListFromUrl(ARTISTS) : null
   );
   const [compareFilter, setCompareFilter] = useState<CompareFilter>('all');
   const [confirmApplyShared, setConfirmApplyShared] = useState(false);
-  const [selectedId, setSelectedId] = useState<string | null>(ARTISTS[0]?.id ?? null);
-  const [shouldAutoplay, setShouldAutoplay] = useState(false);
-  const [playerSource, setPlayerSource] = useState<PlayerSource>(
-    ARTISTS[0]?.defaultSource ?? 'soundcloud'
+  const [selectedId, setSelectedId] = useState<string | null>(() => {
+    const savedId = loadSessionState().lineup.selectedId;
+    if (savedId && ARTISTS.some((a) => a.id === savedId)) return savedId;
+    return ARTISTS[0]?.id ?? null;
+  });
+  const [shouldAutoplay, setShouldAutoplay] = useState<boolean>(
+    () => loadSessionState().activeTab === 'lineup' && shouldAutoResumeOnReload()
   );
+  const [playerSource, setPlayerSource] = useState<PlayerSource>(() => {
+    const sess = loadSessionState();
+    const art =
+      (sess.lineup.selectedId && ARTISTS.find((a) => a.id === sess.lineup.selectedId)) ||
+      ARTISTS[0];
+    return resolveValidSource(art, sess.lineup.playerSource);
+  });
   const [isPlaying, setIsPlaying] = useState(false);
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
 
-  // Filters
-  const [search, setSearch] = useState('');
-  const [statusFilter, setStatusFilter] = useState<StatusFilter>('all');
-  const [tierFilter, setTierFilter] = useState<TierFilter>('all');
-  const [genreFilter, setGenreFilter] = useState<string>('all');
-  const [countryFilter, setCountryFilter] = useState<string>('all');
-  const [balanceMixOnly, setBalanceMixOnly] = useState(false);
-  const [sortMode, setSortMode] = useState<SortMode>('alpha');
-  const [shuffleSeed, setShuffleSeed] = useState(1);
-  const [showAdvancedFilters, setShowAdvancedFilters] = useState(false);
+  // Filters (hydrated from saved session)
+  const [search, setSearch] = useState<string>(() => loadSessionState().lineup.search);
+  const [statusFilter, setStatusFilter] = useState<StatusFilter>(
+    () => loadSessionState().lineup.statusFilter
+  );
+  const [tierFilter, setTierFilter] = useState<TierFilter>(
+    () => loadSessionState().lineup.tierFilter
+  );
+  const [genreFilter, setGenreFilter] = useState<string>(
+    () => loadSessionState().lineup.genreFilter
+  );
+  const [countryFilter, setCountryFilter] = useState<string>(
+    () => loadSessionState().lineup.countryFilter
+  );
+  const [balanceMixOnly, setBalanceMixOnly] = useState<boolean>(
+    () => loadSessionState().lineup.balanceMixOnly
+  );
+  const [sortMode, setSortMode] = useState<SortMode>(() => loadSessionState().lineup.sortMode);
+  const [shuffleSeed, setShuffleSeed] = useState<number>(
+    () => loadSessionState().lineup.shuffleSeed
+  );
+  const [showAdvancedFilters, setShowAdvancedFilters] = useState<boolean>(
+    () => loadSessionState().lineup.showAdvancedFilters
+  );
   const [showExportModal, setShowExportModal] = useState(false);
   const [showShortcuts, setShowShortcuts] = useState(false);
+
+  const activeTabRef = useRef(activeTab);
+  activeTabRef.current = activeTab;
+  const scrollRestoredRef = useRef(false);
+
+  // Persist lineup session state changes
+  useEffect(() => {
+    saveLineupSession({
+      selectedId,
+      playerSource,
+      search,
+      statusFilter,
+      tierFilter,
+      genreFilter,
+      countryFilter,
+      balanceMixOnly,
+      sortMode,
+      shuffleSeed,
+      showAdvancedFilters,
+    });
+  }, [
+    selectedId,
+    playerSource,
+    search,
+    statusFilter,
+    tierFilter,
+    genreFilter,
+    countryFilter,
+    balanceMixOnly,
+    sortMode,
+    shuffleSeed,
+    showAdvancedFilters,
+  ]);
+
+  // Restore scroll position on initial page load & persist scroll on F5 / browsing
+  useEffect(() => {
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+    const targetY = loadSessionState().scrollYByTab[activeTabRef.current] || 0;
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        if (targetY > 0) {
+          window.scrollTo({ top: targetY, behavior: 'auto' });
+        }
+        window.setTimeout(() => {
+          scrollRestoredRef.current = true;
+        }, 60);
+      });
+    });
+
+    const onScroll = () => {
+      if (!scrollRestoredRef.current) return;
+      saveTabScrollY(activeTabRef.current, window.scrollY);
+    };
+
+    const onUnload = () => {
+      if (scrollRestoredRef.current) {
+        saveTabScrollY(activeTabRef.current, window.scrollY);
+      }
+      flushSessionToStorage();
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('pagehide', onUnload);
+    window.addEventListener('beforeunload', onUnload);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('pagehide', onUnload);
+      window.removeEventListener('beforeunload', onUnload);
+    };
+  }, []);
+
+  const switchTab = useCallback((nextTab: 'lineup' | 'archive') => {
+    if (nextTab === activeTabRef.current) return;
+    if (scrollRestoredRef.current) {
+      saveTabScrollY(activeTabRef.current, window.scrollY);
+    }
+    scrollRestoredRef.current = false;
+    setActiveTab(nextTab);
+    saveActiveTab(nextTab);
+    const nextY = loadSessionState().scrollYByTab[nextTab] || 0;
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: nextY, behavior: 'auto' });
+        window.setTimeout(() => {
+          scrollRestoredRef.current = true;
+        }, 60);
+      });
+    });
+  }, []);
 
   const scWidgetActionsRef = useRef<{
     togglePlay: () => void;
@@ -365,6 +498,7 @@ export default function App() {
     if (pool.length === 0) return;
     const pick = pool[Math.floor(Math.random() * pool.length)];
     setActiveTab('lineup');
+    saveActiveTab('lineup');
     selectArtist(pick, true, window.innerWidth < 1024);
   }, [filteredArtists, getStatus, selectedId, selectArtist]);
 
@@ -533,7 +667,7 @@ export default function App() {
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={() => setActiveTab('lineup')}
+              onClick={() => switchTab('lineup')}
               className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold transition-all cursor-pointer ${
                 activeTab === 'lineup'
                   ? 'bg-[#f4ede2] text-[#0b0e12] shadow-md'
@@ -553,7 +687,7 @@ export default function App() {
 
             <button
               type="button"
-              onClick={() => setActiveTab('archive')}
+              onClick={() => switchTab('archive')}
               className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-bold transition-all cursor-pointer ${
                 activeTab === 'archive'
                   ? 'bg-[#f4ede2] text-[#0b0e12] shadow-md'
@@ -783,7 +917,7 @@ export default function App() {
             onStatusChange={handleStatusChange}
             onOpenInLineup={(artistId) => {
               const target = ARTISTS.find((a) => a.id === artistId);
-              setActiveTab('lineup');
+              switchTab('lineup');
               if (target) {
                 setSearch('');
                 setStatusFilter('all');

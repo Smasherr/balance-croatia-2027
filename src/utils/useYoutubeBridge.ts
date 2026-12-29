@@ -14,7 +14,8 @@ interface YoutubeBridgeResult {
 export function useYoutubeBridge(
   ytId: string | null | undefined,
   initialStartSec = 0,
-  autoplay = false
+  autoplay = false,
+  onPositionChange?: (sec: number, isPlaying: boolean, explicitSeek: boolean) => void
 ): YoutubeBridgeResult {
   const iframeRef = useRef<HTMLIFrameElement | null>(null);
   const bridgeIdRef = useRef<number>(0);
@@ -22,7 +23,9 @@ export function useYoutubeBridge(
     bridgeIdRef.current = nextBridgeId++;
   }
 
-  // Only changed when ytId changes or if seekTo is called before bridge connects
+  const onPositionChangeRef = useRef(onPositionChange);
+  onPositionChangeRef.current = onPositionChange;
+
   const [bootConfig, setBootConfig] = useState<{
     ytId: string | null | undefined;
     start: number;
@@ -39,10 +42,14 @@ export function useYoutubeBridge(
   );
   const [isPlaying, setIsPlaying] = useState(false);
   const readyRef = useRef(false);
+  const isPlayingRef = useRef(false);
+  const bootStartRef = useRef(initialStartSec);
 
   // Reset when video ID changes
   useEffect(() => {
     readyRef.current = false;
+    isPlayingRef.current = false;
+    bootStartRef.current = initialStartSec;
     setReady(false);
     setIsPlaying(false);
     setCurrentSec(initialStartSec > 0 ? initialStartSec : null);
@@ -110,13 +117,43 @@ export function useYoutubeBridge(
           }
           const info = data.info;
           if (info) {
-            if (typeof info.currentTime === 'number' && isFinite(info.currentTime)) {
-              const sec = Math.floor(info.currentTime);
-              setCurrentSec((prev) => (prev === sec ? prev : sec));
-            }
+            let nextPlaying = isPlayingRef.current;
             if (typeof info.playerState === 'number') {
               // YT.PlayerState.PLAYING === 1
-              setIsPlaying(info.playerState === 1);
+              nextPlaying = info.playerState === 1;
+              if (nextPlaying !== isPlayingRef.current) {
+                isPlayingRef.current = nextPlaying;
+                setIsPlaying(nextPlaying);
+              }
+            }
+
+            if (typeof info.currentTime === 'number' && isFinite(info.currentTime)) {
+              const sec = Math.floor(info.currentTime);
+              // Ignore cold-start 0s report while unstarted/cued if iframe booted with start >= 5
+              const st = typeof info.playerState === 'number' ? info.playerState : undefined;
+              const isBogusZero =
+                sec < 2 &&
+                bootStartRef.current >= 5 &&
+                !nextPlaying &&
+                (st === undefined || st === -1 || st === 5);
+
+              if (!isBogusZero) {
+                if (sec >= 2) {
+                  bootStartRef.current = 0;
+                }
+                setCurrentSec((prev) => (prev === sec ? prev : sec));
+                if (sec > 0) {
+                  onPositionChangeRef.current?.(sec, nextPlaying, false);
+                }
+              }
+            } else if (typeof info.playerState === 'number' && !nextPlaying) {
+              // Flush pause state even if currentTime wasn't in this packet
+              setCurrentSec((prev) => {
+                if (prev !== null && prev > 0) {
+                  onPositionChangeRef.current?.(prev, false, false);
+                }
+                return prev;
+              });
             }
           }
         }
@@ -131,7 +168,10 @@ export function useYoutubeBridge(
 
   const seekTo = useCallback((sec: number) => {
     const target = Math.max(0, Math.floor(sec));
+    bootStartRef.current = target;
     setCurrentSec(target);
+    onPositionChangeRef.current?.(target, true, true);
+
     const win = iframeRef.current?.contentWindow;
     if (win && readyRef.current) {
       try {
@@ -160,7 +200,6 @@ export function useYoutubeBridge(
         // fall through to URL reload fallback
       }
     }
-    // Fallback if bridge hasn't connected yet
     setBootConfig((prev) => ({
       ...prev,
       start: target,
