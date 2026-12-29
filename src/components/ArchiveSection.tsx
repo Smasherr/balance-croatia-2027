@@ -24,7 +24,6 @@ import { ArchiveSet, DiscoveryStatus, TracklistsBundle } from '../types';
 import { TDict } from '../i18n';
 import rawTracklists from '../data/tracklists.json';
 import { TracklistPanel } from './TracklistPanel';
-import { buildYoutubeEmbedUrl, useYoutubeNoCookie } from '../utils/ytEmbed';
 
 const TRACKLISTS = rawTracklists as TracklistsBundle;
 
@@ -56,7 +55,6 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
   const [startSec, setStartSec] = useState(0);
   const [showScPlaylist, setShowScPlaylist] = useState(false);
   const [mobileSheetOpen, setMobileSheetOpen] = useState(false);
-  const [ytNoCookie, toggleYtNoCookie] = useYoutubeNoCookie();
 
   const count2026 = useMemo(() => sets.filter((s) => s.year === 2026).length, [sets]);
   const count2025 = useMemo(() => sets.filter((s) => s.year === 2025).length, [sets]);
@@ -250,10 +248,12 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
         <div className="p-4 pt-3 space-y-2.5">
           <div className="aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black">
             <iframe
-              key={`arch-${activeSet.ytId}-${startSec}-${ytNoCookie ? 'nc' : 'std'}`}
+              key={`arch-${activeSet.ytId}-${startSec}`}
               title={activeSet.title}
               className="h-full w-full"
-              src={buildYoutubeEmbedUrl(activeSet.ytId, startSec, autoplay, ytNoCookie)}
+              src={`https://www.youtube.com/embed/${activeSet.ytId}?start=${startSec}&autoplay=${
+                autoplay ? 1 : 0
+              }&rel=0&playsinline=1`}
               referrerPolicy="strict-origin-when-cross-origin"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
@@ -283,28 +283,14 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
               </button>
             ))}
 
-            <div className="ml-auto flex items-center gap-2">
-              <button
-                type="button"
-                onClick={toggleYtNoCookie}
-                title={t.ytNoCookieHint}
-                className={`rounded-md border px-2 py-0.5 text-[10px] font-semibold transition-colors cursor-pointer ${
-                  ytNoCookie
-                    ? 'border-[#4fb8a9]/50 bg-[#4fb8a9]/15 text-[#6ad6c6]'
-                    : 'border-[#252f3d] bg-[#161c25] text-[#7f8a9b] hover:text-[#cbd3de]'
-                }`}
-              >
-                {t.ytNoCookieLabel}
-              </button>
-              <a
-                href={`https://www.youtube.com/watch?v=${activeSet.ytId}`}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#ef6a6a] hover:underline"
-              >
-                YouTube <ExternalLink className="h-3 w-3" />
-              </a>
-            </div>
+            <a
+              href={`https://www.youtube.com/watch?v=${activeSet.ytId}`}
+              target="_blank"
+              rel="noreferrer"
+              className="ml-auto inline-flex items-center gap-1 text-[11px] font-semibold text-[#ef6a6a] hover:underline"
+            >
+              YouTube <ExternalLink className="h-3 w-3" />
+            </a>
           </div>
 
           {/* Tracklist Panel (with clickable timestamps + raw copy) */}
