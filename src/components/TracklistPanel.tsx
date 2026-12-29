@@ -75,8 +75,16 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
     }
   };
 
-  const url1001 = `https://www.1001tracklists.com/search/result.php?main_search=${encodeURIComponent(
-    searchQuery
+  const cleanSearchQuery = useMemo(() => {
+    return searchQuery
+      .replace(/\s+by\s+Balance\s+Music$/i, '')
+      .replace(/[:|()[\]]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }, [searchQuery]);
+
+  const url1001 = `https://www.google.com/search?q=${encodeURIComponent(
+    `site:1001tracklists.com ${cleanSearchQuery}`
   )}`;
 
   const sourceLabel = useMemo(() => {
