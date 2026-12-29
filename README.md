@@ -15,7 +15,7 @@ Interactive web app to discover and listen to **all 96 announced artists** of **
 - **“Discover Unknown” shuffle** + keyboard shortcuts (`Space`, `←/→`, `R`, `J`, `1–4`)
 - **Share & Compare with friends:** generate a compact `#s=...` URL to compare Must-See lists and see mutual matches without overwriting each other’s ratings
 - **2025 & 2026 Live Sets Archive:** 81 verified live sets recorded at The Garden Resort (Tisno), cross-linked with the 2027 lineup (`Playing in 2027` filter + official 2026 SoundCloud playlist)
-- **Built-in Tracklists (2,000+ tracks across 102 sets):** clickable timestamp cues to jump straight to any track in YouTube/SoundCloud sets (55/81 Balance Croatia live sets + 54/96 2027 artists), full-text track search in the Archive, 1-click **Copy raw** / **Download all raw tracklists (`.txt`)**, and direct **1001Tracklists** search links
+- **Built-in Tracklists (2,750+ tracks across 133 sets):** clickable timestamp cues to jump straight to any track in YouTube/SoundCloud sets (**80/81** Balance Croatia 2025/2026 live sets + **61/96** 2027 artists), full-text track search in the Archive, 1-click **Copy raw** / **Download all raw tracklists (`.txt`)**, and direct **1001Tracklists** search links
 - **Multi-language UI:** English (`EN`), German (`DE`), and Russian (`RU`) with auto-detection
 
 ## Run Locally

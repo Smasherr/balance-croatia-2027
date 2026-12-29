@@ -183,6 +183,7 @@ export const TRANSLATIONS = {
     tlSrcScDesc: 'Описание SoundCloud',
     tlSrcBalance: 'Balance Music',
     tlSrcSet79: 'set79',
+    tlSrcMixesDb: 'MixesDB',
     ytNoCookieLabel: 'No-cookie (если чёрный экран)',
     ytNoCookieHint: 'Выключено по умолчанию, чтобы работал YouTube Premium без рекламы. Включи, если видео сворачивается в чёрный экран.',
     // Export / Share modal
@@ -337,6 +338,7 @@ export const TRANSLATIONS = {
     tlSrcScDesc: 'SoundCloud Description',
     tlSrcBalance: 'Balance Music',
     tlSrcSet79: 'set79',
+    tlSrcMixesDb: 'MixesDB',
     ytNoCookieLabel: 'No-cookie (fix black screen)',
     ytNoCookieHint: 'Off by default so YouTube Premium plays ad-free. Toggle on if YouTube embeds turn black in your browser.',
     // Export / Share modal
@@ -491,6 +493,7 @@ export const TRANSLATIONS = {
     tlSrcScDesc: 'SoundCloud-Beschreibung',
     tlSrcBalance: 'Balance Music',
     tlSrcSet79: 'set79',
+    tlSrcMixesDb: 'MixesDB',
     ytNoCookieLabel: 'No-Cookie (bei Schwarzbild)',
     ytNoCookieHint: 'Standardmäßig aus, damit YouTube Premium werbefrei läuft. Aktivieren, falls Videos schwarz werden.',
     // Export / Share modal

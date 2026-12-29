@@ -102,6 +102,8 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
         return t.tlSrcBalance;
       case 'set79':
         return t.tlSrcSet79;
+      case 'mixesdb':
+        return t.tlSrcMixesDb;
     }
   }, [tracklist, t]);
 
