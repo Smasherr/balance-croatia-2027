@@ -87,7 +87,7 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
 
     const cTop = container.scrollTop;
     const cBottom = cTop + container.clientHeight;
-    const iTop = item.offsetTop - container.offsetTop;
+    const iTop = item.offsetTop;
     const iBottom = iTop + item.offsetHeight;
 
     if (iTop < cTop + 12 || iBottom > cBottom - 12) {
