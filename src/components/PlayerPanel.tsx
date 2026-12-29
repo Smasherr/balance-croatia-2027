@@ -247,9 +247,9 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
 
   const activeYtStart = ytStartOverride !== null ? ytStartOverride : artist.ytStart || 0;
   const ytIframeSrc = artist.ytId
-    ? `https://www.youtube.com/embed/${artist.ytId}?start=${activeYtStart}&autoplay=${
+    ? `https://www.youtube-nocookie.com/embed/${artist.ytId}?start=${activeYtStart}&autoplay=${
         autoplay || ytStartOverride !== null ? 1 : 0
-      }&rel=0`
+      }&rel=0&playsinline=1`
     : null;
 
   const progressPct = durationMs > 0 ? Math.min(100, (positionMs / durationMs) * 100) : 0;
@@ -541,7 +541,7 @@ export const PlayerPanel: React.FC<PlayerPanelProps> = ({
                 className="h-full w-full"
                 src={ytIframeSrc}
                 referrerPolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
               />
             </div>

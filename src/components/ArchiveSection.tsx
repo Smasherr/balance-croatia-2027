@@ -206,11 +206,11 @@ export const ArchiveSection: React.FC<ArchiveSectionProps> = ({
               key={`arch-${activeSet.ytId}-${startSec}`}
               title={activeSet.title}
               className="h-full w-full"
-              src={`https://www.youtube.com/embed/${activeSet.ytId}?start=${startSec}&autoplay=${
+              src={`https://www.youtube-nocookie.com/embed/${activeSet.ytId}?start=${startSec}&autoplay=${
                 autoplay ? 1 : 0
-              }&rel=0`}
+              }&rel=0&playsinline=1`}
               referrerPolicy="strict-origin-when-cross-origin"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
             />
           </div>
