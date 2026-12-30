@@ -47,12 +47,14 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
 }) => {
   const [open, setOpen] = useState(defaultOpen);
   const [copied, setCopied] = useState(false);
+  const [copiedCurrent, setCopiedCurrent] = useState(false);
   const listRef = useRef<HTMLOListElement | null>(null);
   const activeItemRef = useRef<HTMLLIElement | null>(null);
 
   useEffect(() => {
     setOpen(defaultOpen);
     setCopied(false);
+    setCopiedCurrent(false);
   }, [tracklist, defaultOpen]);
 
   const hasTimestamps = useMemo(
@@ -107,24 +109,38 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
       .join('\n');
   }, [tracklist]);
 
-  const handleCopy = async (e: React.MouseEvent) => {
-    e.stopPropagation();
-    if (!rawText) return;
+  const copyToClipboard = async (text: string) => {
     try {
-      await navigator.clipboard.writeText(rawText);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      await navigator.clipboard.writeText(text);
     } catch {
       const ta = document.createElement('textarea');
-      ta.value = rawText;
+      ta.value = text;
       document.body.appendChild(ta);
       ta.select();
       document.execCommand('copy');
       document.body.removeChild(ta);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
     }
   };
+
+  const handleCopy = async (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (!rawText) return;
+    await copyToClipboard(rawText);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleCopyCurrent = async (e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (!currentTrack) return;
+    await copyToClipboard(currentTrack.track);
+    setCopiedCurrent(true);
+    setTimeout(() => setCopiedCurrent(false), 1500);
+  };
+
+  useEffect(() => {
+    setCopiedCurrent(false);
+  }, [currentTrackIndex]);
 
   const cleanSearchQuery = useMemo(() => {
     return searchQuery
@@ -249,27 +265,48 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
           onClick={() => {
             if (!open) setOpen(true);
           }}
-          className={`flex items-center gap-2 border-t border-[#e57348]/25 bg-gradient-to-r from-[#e57348]/18 via-[#e57348]/10 to-transparent px-3 py-1.5 ${
+          className={`flex items-start gap-2 border-t border-[#e57348]/25 bg-gradient-to-r from-[#e57348]/18 via-[#e57348]/10 to-transparent px-3 py-2 ${
             !open ? 'cursor-pointer hover:from-[#e57348]/25' : ''
           }`}
         >
           <Disc3
-            className={`h-3.5 w-3.5 shrink-0 text-[#ff9c6e] ${
+            className={`mt-0.5 h-3.5 w-3.5 shrink-0 text-[#ff9c6e] ${
               isPlaying ? 'animate-spin' : ''
             }`}
             style={{ animationDuration: '4s' }}
           />
-          <span className="shrink-0 text-[10px] font-bold uppercase tracking-wider text-[#ff9c6e]">
-            {t.tlNowPlaying}:
-          </span>
-          <span className="truncate text-[11px] font-semibold text-[#fff5ec]">
-            {currentTrack.track}
-          </span>
-          {activeSec !== null && (
-            <span className="ml-auto shrink-0 font-mono text-[10px] text-[#ffb894]">
-              {formatClock(activeSec)}
+          <div className="min-w-0 flex-1 leading-snug" title={currentTrack.track}>
+            <span className="mr-1.5 text-[10px] font-bold uppercase tracking-wider text-[#ff9c6e]">
+              {t.tlNowPlaying}:
             </span>
-          )}
+            <span className="break-words text-[11px] font-semibold text-[#fff5ec]">
+              {currentTrack.track}
+            </span>
+          </div>
+          <div className="ml-auto flex shrink-0 items-center gap-1.5">
+            {activeSec !== null && (
+              <span className="sm:hidden font-mono text-[10px] text-[#ffb894]">
+                {formatClock(activeSec)}
+              </span>
+            )}
+            <button
+              type="button"
+              onClick={handleCopyCurrent}
+              title={copiedCurrent ? t.tlCopied : `${t.tlCopyRaw}: ${currentTrack.track}`}
+              aria-label={copiedCurrent ? t.tlCopied : `${t.tlCopyRaw}: ${currentTrack.track}`}
+              className={`inline-flex items-center justify-center rounded-md p-1 transition-colors cursor-pointer ${
+                copiedCurrent
+                  ? 'bg-[#4fb8a9]/25 text-[#6ad6c6]'
+                  : 'bg-[#1d2532]/80 text-[#ffb894] hover:bg-[#e57348]/25 hover:text-white'
+              }`}
+            >
+              {copiedCurrent ? (
+                <Check className="h-3 w-3" />
+              ) : (
+                <Copy className="h-3 w-3" />
+              )}
+            </button>
+          </div>
         </div>
       )}
 
@@ -351,14 +388,16 @@ export const TracklistPanel: React.FC<TracklistPanelProps> = ({
                 sourceLabel
               )}
             </span>
-            <a
-              href={url1001}
-              target="_blank"
-              rel="noreferrer"
-              className="shrink-0 inline-flex items-center gap-0.5 text-[#8f9cae] hover:text-[#ff9c6e] transition-colors"
-            >
-              1001Tracklists <ExternalLink className="h-2.5 w-2.5" />
-            </a>
+            {tracklist.source !== '1001tracklists' && (
+              <a
+                href={url1001}
+                target="_blank"
+                rel="noreferrer"
+                className="shrink-0 inline-flex items-center gap-0.5 text-[#8f9cae] hover:text-[#ff9c6e] transition-colors"
+              >
+                1001Tracklists <ExternalLink className="h-2.5 w-2.5" />
+              </a>
+            )}
           </div>
         </div>
       )}
