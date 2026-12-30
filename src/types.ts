@@ -69,6 +69,7 @@ export type TracklistSource =
   | 'youtube_comment'
   | 'soundcloud_description'
   | 'balancemusic'
+  | '1001tracklists'
   | 'set79'
   | 'mixesdb';
 

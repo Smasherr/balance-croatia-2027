@@ -183,6 +183,7 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `Комментарий YouTube (@${user})` : 'Комментарий YouTube'),
     tlSrcScDesc: 'Описание SoundCloud',
     tlSrcBalance: 'Balance Music',
+    tlSrc1001: '1001Tracklists',
     tlSrcSet79: 'set79',
     tlSrcMixesDb: 'MixesDB',
     // Export / Share modal
@@ -337,6 +338,7 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `YouTube community (@${user})` : 'YouTube community'),
     tlSrcScDesc: 'SoundCloud Description',
     tlSrcBalance: 'Balance Music',
+    tlSrc1001: '1001Tracklists',
     tlSrcSet79: 'set79',
     tlSrcMixesDb: 'MixesDB',
     // Export / Share modal
@@ -491,6 +493,7 @@ export const TRANSLATIONS = {
     tlSrcYtComment: (user?: string) => (user ? `YouTube-Community (@${user})` : 'YouTube-Community'),
     tlSrcScDesc: 'SoundCloud-Beschreibung',
     tlSrcBalance: 'Balance Music',
+    tlSrc1001: '1001Tracklists',
     tlSrcSet79: 'set79',
     tlSrcMixesDb: 'MixesDB',
     // Export / Share modal
